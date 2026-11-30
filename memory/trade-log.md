@@ -15573,3 +15573,44 @@ None. No cuts, no stop tightening, no new entries.
 - ⚠️ ~8-10 trading days left before Dec 12 pre-blackout window
 
 ---
+
+## 2026-11-30 - Market-Open Session
+
+**Portfolio:** $92,691.97 equity | **Cash:** $48,402.75 (52.2%) | **Deployed:** <1% stocks | **Trades this week:** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No overnight stops triggered.
+
+### Step 1b — Live Price Re-verification (9:34 AM ET)
+| Ticker | Entry | Live Ask | P&L% | -7% Floor | Buffer | Status |
+|--------|-------|----------|------|-----------|--------|--------|
+| WFC | $78.38 | $82.34 | +5.1% | $72.89 | +$9.45 (+12.1%) | HOLD ✓ |
+| JPM | $328.17 | ~$323 mid | −1.5% | $305.25 | +$17.75 (+5.5%) | HOLD ✓ |
+
+JPM: wide spread at open ($306.87 bid / $340 ask, midpoint ~$323); no cut trigger.
+
+### Step 3 — VIX Gate Check
+- VIX 23.81 (Nov 27 close) — gate **CLOSED** (needs confirmed daily close <20)
+- Dec 12 pre-blackout in ~8 trading days (Rule 16 extension)
+- No actionable setups in research log
+
+### Execution Status
+- **Orders placed: 0 (NO TRADES)**
+- Reasons: (1) VIX gate CLOSED at 23.81; (2) no catalyst setups; (3) Dec 12 pre-blackout approaching; (4) no politician signals
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $82.34 | +5.1% | none (fractional) | HOLD |
+| 2 | JPM | 0.620 frac | $328.17 | ~$323 mid | −1.5% | none (fractional) | HOLD |
+
+- Trades this week: 0/7
+- Phase P&L: ~−$7,308 (−7.31% vs $100K start; equity $92,691.97)
+- Next gate: VIX confirmed daily close <20 AND before Dec 12 → energy (XOM/COP) primary setup
+
