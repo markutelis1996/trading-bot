@@ -16979,3 +16979,90 @@ No new stock entries. No politician signals. No stops to manage (fractional dust
 ⚠️ Monitor JPM on Nov 27 open: cut if ≤ $305.25. Thin liquidity — do not trade for trading's sake.
 Next gate trigger: VIX confirmed daily close <20 → energy (XOM/COP) or healthcare entry before Dec 12 pre-blackout.
 
+
+---
+
+## 2026-11-30 Pre-Market Research
+
+**Account State (as of open):**
+- Equity: $93,353.13 | Cash: $48,402.75 (51.8%) | Phase P&L: −$6,647 (−6.65% vs $100K start)
+- Open stocks: WFC 0.619 frac (entry $78.38), JPM 0.620 frac (entry $328.17) — both fractional dust, no GTC stops
+- Open orders: none
+- Trades this week: 0/7
+
+**Reconciliation (STEP 0):** CLEAN — WFC 0.619/broker 0.618780, JPM 0.620/broker 0.619794 (fractional rounding only). No overnight stops triggered over Thanksgiving weekend.
+
+### Market Context
+- **VIX:** 23.81 (Nov 27 close); IMPROVING from 28.29 Nov 25 spike but gate still CLOSED (needs confirmed daily close <20)
+- **S&P 500:** Best week since April 2025 (+5.6% week); futures settled +1.6% Friday to ~7,308; Nasdaq +2.6%, Dow +1.18%; month-end buying today (Nov 30)
+- **Oil:** WTI $83.89 (-0.3% today), Brent ~$91.72. Oil pulled back from Nov 3-4 highs (~$95/$102); OPEC+ met Sunday Nov 29 (outcome not yet fully reported)
+- **Key catalyst today (Nov 30):** CrowdStrike acquiring Zscaler $43.9B all-stock deal (cybersecurity consolidation); Dollar Tree +11% (raised guidance); AI trade rebounding; month-end rebalancing
+
+### Economic Calendar (this week)
+- Mon Nov 30: Chicago PMI, Dallas Fed Manufacturing
+- Tue Dec 1: ISM Manufacturing PMI, JOLTS job openings
+- Wed Dec 2: ADP private payrolls
+- Thu Dec 3: Jobless claims
+- Fri Dec 4: NFP (most important data point; market-moving)
+
+### Earnings This Week
+- Today (Nov 30): RBRK AMC only
+- Tue Dec 1: MRVL AMC (semiconductor — sector-relevant)
+- Wed Dec 2: CRM, SNOW, MDB AMC
+- Thu Dec 3: DG, KR BMO
+- Fri Dec 4: —
+
+### Position Check (live Alpaca quotes — Nov 27-29 close)
+| Ticker | Shares | Entry | Last Price | P&L% | -7% Floor | Buffer | Stop |
+|--------|--------|-------|-----------|------|-----------|--------|------|
+| WFC | 0.619 frac | $78.38 | $82.42 | +5.15% | $72.89 | $9.53 (+11.6%) | none (frac) |
+| JPM | 0.620 frac | $328.17 | $322.96 | −1.59% | $305.25 | $17.71 (+5.5%) | none (frac) |
+
+**JPM notes:** RSI moved out of oversold Nov 23 (86% hist. odds of move higher); but still below 50-day MA; buffer improved to 5.5% vs 3.6% last read. Nov 29 all bank stocks traded higher (+$6.22 for JPM to $322.96). Watch.
+
+**WFC notes:** BofA reiterated Buy PT $100 (current $82.42 → 21% upside). Hiring JPM exec Allison Beer as next COO — positive signal for transformation story. 52-week range $72.78–$97.76. Buffer healthy at 11.6%.
+
+### Politician Signals (45-day window Oct 16 – Nov 30, $25K+ threshold)
+| Politician | Last Qualifying Buy | Trade Date | Days Old | Signal Level |
+|------------|---------------------|------------|----------|--------------|
+| Pelosi | Intel calls / Bloom Energy | Jul 2026 | >90 days | EXPIRED |
+| McCaul | Last active Aug 2026 | — | >45 days | EXPIRED |
+| Khanna | Multiple small buys Oct 23-30 | Oct 23-30 | 31-38 days | In window but ALL below $25K minimum |
+| Gottheimer | AMAT/NVDA buys Oct 23-26 | Oct 23-26 | 35-38 days | In window but ALL below $25K minimum |
+| Tuberville / Mast | Nothing qualifying | — | — | — |
+
+**→ NO actionable politician signals.** Zero whitelist politicians with confirmed $25K+ qualifying buys within 45-day window.
+
+### Sector Momentum (YTD 2026, as of Nov 27)
+| Sector | YTD | Note |
+|--------|-----|------|
+| Energy (XLE) | +40.7% | 🔥 Best sector; oil elevated; OPEC+ support |
+| Consumer Staples (XLP) | +21.6% | Defensive rotation; strong |
+| Health Care (XLV) | +20.5% | Strong; LLY/UNH thesis intact |
+| Materials (XLB) | +16.5% | Solid |
+| Real Estate (XLRE) | +12.0% | Rate-sensitive; watch NFP |
+| Info Tech (XLK) | +11.6% | Recovery from Oct selloff |
+| SPY | +7.6% | Benchmark |
+| Industrials (XLI) | +7.6% | In-line |
+| Financials (XLF) | +5.6% | Underperforming (rate + regulatory headwind) |
+| Utilities (XLU) | +4.6% | Lagging |
+| Consumer Disc (XLY) | +1.1% | Weak |
+| Comm Services (XLC) | −7.9% | ⚠️ Worst sector; avoid |
+
+### Trade Ideas
+**NONE.** VIX gate still CLOSED at 23.81. No new stock entries permissible until VIX confirms daily close below 20.
+
+**Watchlist for VIX <20 (do NOT enter until gate opens AND before Dec 12 pre-blackout):**
+1. **Energy (XOM or COP)**: XLE +40.7% YTD; OPEC+ ongoing support; WTI $83 still elevated; need VIX <20 + live quote — only ~8 trading days before Dec 12 pre-blackout
+2. **Healthcare (LLY or UNH)**: XLV +20.5% YTD; second-strongest sector; identify catalyst + setup
+3. **WFC add** (expand existing fractional): BofA Buy PT $100; COO hire positive; asset cap removed → 12% loan growth; +5.15% unrealized; hold into PT
+
+### Risk Factors
+1. **VIX 23.81** — improved but still closed; needs daily close <20 to unlock new entries
+2. **Dec 12 pre-blackout in ~8 trading days** — Rule 16 extension; very tight window for new entries even if VIX opens
+3. **NFP Fri Dec 4** — could spike VIX if hot; re-rates rate hike path
+4. **XLF underperformance** — WFC/JPM in weakest major sector; both fractional dust with no stops
+5. **JPM below 50-day MA** — bearish cross Nov 18; watch for continued weakness; cut if ≤ $305.25
+
+### Decision: **HOLD. No new entries.**
+VIX gate closed at 23.81. No politician signals. Dec 12 pre-blackout approaching. Monitor VIX daily — if confirmed <20 AND before Dec 12, energy (XOM/COP) is primary setup. Watch NFP Fri Dec 4.
