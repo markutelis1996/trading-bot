@@ -17010,7 +17010,9 @@ Next gate trigger: VIX confirmed daily close <20 → energy (XOM/COP) or healthc
 - Tue Dec 1: MRVL AMC (semiconductor — sector-relevant)
 - Wed Dec 2: CRM, SNOW, MDB AMC
 - Thu Dec 3: DG, KR BMO
-- Fri Dec 4: —
+- Fri Dec 4: NFP
+- Tue Dec 9: **FOMC rate decision** ⚠️ (3 trading days before Dec 12 pre-blackout)
+- Wed Dec 10: CPI
 
 ### Position Check (live Alpaca quotes — Nov 27-29 close)
 | Ticker | Shares | Entry | Last Price | P&L% | -7% Floor | Buffer | Stop |
