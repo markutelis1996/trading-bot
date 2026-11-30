@@ -15614,3 +15614,41 @@ JPM: wide spread at open ($306.87 bid / $340 ask, midpoint ~$323); no cut trigge
 - Phase P&L: ~−$7,308 (−7.31% vs $100K start; equity $92,691.97)
 - Next gate: VIX confirmed daily close <20 AND before Dec 12 → energy (XOM/COP) primary setup
 
+
+## 2026-11-30 - Midday Scan
+
+**Portfolio:** $92,691.97 equity (est) | **Cash:** $48,402.75 | **Positions:** 2 fractional stocks + crypto DCA sleeve (off-limits)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No stop triggers since market-open.
+
+### Step 3 — Cut Check (stocks only)
+| Ticker | Entry | Current | P&L% | -7% Floor | Action |
+|--------|-------|---------|------|-----------|--------|
+| WFC | $78.38 | $82.25 | +4.94% | $72.89 | HOLD ✓ |
+| JPM | $328.17 | $324.87 | −1.01% | $305.25 | HOLD ✓ |
+
+### Step 4 — Stop Tightening
+Both fractional (no GTC stops). Neither position at +15/+20% threshold. No action.
+
+### Step 5 — Thesis Check
+- **WFC**: +4.94% unrealized; BofA Buy PT $100; COO hire positive; thesis intact.
+- **JPM**: −1.01%; RSI recovering from oversold; buffer $17.72 (+5.4%) above -7% floor; thesis intact.
+- No intraday thesis breaks identified.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $82.25 | +4.94% | none (fractional) | HOLD |
+| 2 | JPM | 0.620 frac | $328.17 | $324.87 | −1.01% | none (fractional) | HOLD |
+
+- **Actions: NONE** — no cuts, no tightening, no new entries (VIX gate closed)
+- Trades this week: 0/7
+- VIX gate: CLOSED (23.81 Nov 27 close) — monitor for confirmed daily close <20
+- Dec 12 pre-blackout in ~8 trading days
