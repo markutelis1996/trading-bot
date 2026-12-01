@@ -15666,3 +15666,50 @@ Both fractional (no GTC stops). Neither position at +15/+20% threshold. No actio
 **Crypto DCA sleeve (read-only):** BTC MV $21,004 (+0.33%), ETH MV $10,474 (−0.42%), SOL MV $6,838 (−0.42%), LINK MV $6,594 (−2.20%).
 
 **Notes:** No trades today (0/3 week slots used). Both stock positions are fractional dust — WFC +4.45% unrealized, JPM −1.23% — with no GTC stop coverage possible. Day P&L −$194.69 driven by crypto DCA sleeve (LINK −2.20% the main drag). VIX gate CLOSED (23.81 Nov 27 close, needs confirmed daily close <20); no new stock entries permissible. Dec 12 pre-blackout in ~7 trading days — need VIX <20 to deploy before window closes. Watch for VIX break below 20 → energy (XOM/COP) or healthcare (LLY/UNH/ISRG) as primary setups.
+
+---
+
+## 2026-12-01 - Midday Scan
+
+**Portfolio:** $93,563.86 equity | **Day P&L:** −$194.47 (−0.21%) | **Cash:** $48,402.75 | **Stocks deployed:** <1% | **Phase P&L:** −$6,436.14 (−6.44%)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No active GTC stop orders. No overnight or intraday stops triggered.
+
+### Step 3 — Cut Check (stocks only)
+| Ticker | Entry | Current | P&L% | -7% Floor | Buffer | Action |
+|--------|-------|---------|------|-----------|--------|--------|
+| WFC | $78.38 | $81.87 | +4.45% | $72.89 | +$8.98 (+11.0%) | HOLD ✓ |
+| JPM | $328.17 | $324.14 | -1.23% | $305.25 | +$18.89 (+5.8%) | HOLD ✓ |
+
+### Step 4 — Stop Tightening
+Both fractional (no GTC stops possible). Neither position at +15/+20% threshold. No action.
+
+### Step 5 — Thesis Check
+- **WFC**: +4.45% unrealized; BofA Buy PT $100; COO hire (Allison Beer from JPM) positive; asset cap removed → 12% loan growth; thesis intact. HOLD.
+- **JPM**: -1.23% unrealized; buffer $18.89 (+5.8%) above -7% floor $305.25; RSI recovering from oversold; thesis intact. HOLD.
+- No intraday thesis breaks identified.
+
+### Step 6 — Research
+No sharp unexplained moves in stock positions. Perplexity unavailable (key not set). No afternoon addendum warranted.
+
+### Actions
+**NONE.** No cuts, no stop changes, no new entries.
+- VIX gate: last confirmed 23.81 (Nov 27 close) — CLOSED; no new stock entries permissible until VIX confirms daily close below 20
+- Dec 12 pre-blackout in ~7 trading days — window tightening
+- MRVL reports AMC tonight (semiconductor sector — monitor for pre-market relevance Dec 2)
+- Dec 9 FOMC + Dec 10 CPI both upcoming; elevated event risk
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $81.87 | +4.45% | none (fractional) | HOLD |
+| 2 | JPM | 0.620 frac | $328.17 | $324.14 | -1.23% | none (fractional) | HOLD |
+
+- Trades this week: 0/7
