@@ -15713,3 +15713,45 @@ No sharp unexplained moves in stock positions. Perplexity unavailable (key not s
 | 2 | JPM | 0.620 frac | $328.17 | $324.14 | -1.23% | none (fractional) | HOLD |
 
 - Trades this week: 0/7
+
+## 2026-12-01 - Market-Open Session
+
+**Portfolio:** $93,563.64 equity | **Cash:** $48,402.75 (51.8%) | **Deployed:** <1% stocks | **Trades this week:** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No overnight stops triggered.
+
+### Step 1b — Live Price Re-verification (EOD Dec 1)
+| Ticker | Entry | Last Price | P&L% | -7% Floor | Buffer | Status |
+|--------|-------|------------|------|-----------|--------|--------|
+| WFC | $78.38 | $81.87 | +4.45% | $72.89 | $8.98 (+11.5%) | HOLD ✓ |
+| JPM | $328.17 | $324.14 | -1.23% | $305.25 | $18.89 (+5.8%) | HOLD ✓ |
+
+### Step 3 — VIX Gate Check
+- **VIX ~19.39-19.57 (Dec 1 close) — gate NOW OPEN for first time** ✅
+- Previous: 23.81 (Nov 27), improvement trajectory confirmed
+- Dec 12 pre-blackout in 8 trading days (Dec 2, 3, 4, 7, 8, 9, 10, 11)
+- Macro today: ISM Manufacturing PMI + JOLTS (likely aided VIX drop)
+- S&P 500 6,644.31 (-0.15%) — mild pullback, stable market
+
+### Execution Status
+- **Orders placed: 0 (NO TRADES)**
+- Reasons: (1) Market already closed when workflow executed; (2) No Dec 1 catalyst research on file; (3) Cannot place DAY TIF orders post-close
+- **⚠️ VIX gate OPEN — first time — prioritize Dec 2 pre-market research**
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $81.87 | +4.45% | none (fractional) | HOLD |
+| 2 | JPM | 0.620 frac | $328.17 | $324.14 | -1.23% | none (fractional) | HOLD |
+
+- Trades this week: 0/7
+- Phase P&L: ~−$6,436 (−6.44% vs $100K start; equity $93,563.64)
+- **VIX gate OPEN → Dec 2 pre-market: research energy (XOM/COP) or healthcare (LLY/UNH); 8 trading days before Dec 12 blackout**
+
