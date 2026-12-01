@@ -15652,3 +15652,17 @@ Both fractional (no GTC stops). Neither position at +15/+20% threshold. No actio
 - Trades this week: 0/7
 - VIX gate: CLOSED (23.81 Nov 27 close) — monitor for confirmed daily close <20
 - Dec 12 pre-blackout in ~8 trading days
+
+---
+
+### Dec 01 - EOD Snapshot (Day 165, Tuesday)
+**Portfolio:** $93,563.64 | **Cash:** $48,402.75 (51.7%) | **Day P&L:** −$194.69 (−0.21%) | **Phase P&L:** −$6,436.36 (−6.44%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $81.87 | +$0.48 (+0.59%) | +$2.17 (+4.45%) | none (fractional) |
+| JPM | 0.620 frac | $328.17 | $324.14 | +$1.83 (+0.57%) | −$2.50 (−1.23%) | none (fractional) |
+
+**Crypto DCA sleeve (read-only):** BTC MV $21,004 (+0.33%), ETH MV $10,474 (−0.42%), SOL MV $6,838 (−0.42%), LINK MV $6,594 (−2.20%).
+
+**Notes:** No trades today (0/3 week slots used). Both stock positions are fractional dust — WFC +4.45% unrealized, JPM −1.23% — with no GTC stop coverage possible. Day P&L −$194.69 driven by crypto DCA sleeve (LINK −2.20% the main drag). VIX gate CLOSED (23.81 Nov 27 close, needs confirmed daily close <20); no new stock entries permissible. Dec 12 pre-blackout in ~7 trading days — need VIX <20 to deploy before window closes. Watch for VIX break below 20 → energy (XOM/COP) or healthcare (LLY/UNH/ISRG) as primary setups.
