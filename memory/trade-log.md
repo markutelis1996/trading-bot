@@ -15755,3 +15755,45 @@ CLEAN — no discrepancies. No overnight stops triggered.
 - Phase P&L: ~−$6,436 (−6.44% vs $100K start; equity $93,563.64)
 - **VIX gate OPEN → Dec 2 pre-market: research energy (XOM/COP) or healthcare (LLY/UNH); 8 trading days before Dec 12 blackout**
 
+
+---
+
+## 2026-12-02 - Market-Open Session
+
+**Portfolio:** $93,024.26 equity | **Cash:** $48,402.75 (52.0%) | **Deployed stocks:** <1% pre-trade | **Trades this week:** 0→1/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No open orders pre-trade.
+
+### Execution Status
+- Alpaca API: LIVE
+- Orders placed: 1 (BUY LLY)
+
+### Trades Executed
+
+| # | Date | Ticker | Side | Shares | Entry | Stop | Target | R:R | Thesis |
+|---|------|--------|------|--------|-------|------|--------|-----|--------|
+| 1 | 2026-12-02 | LLY | BUY | 9.867 | $1,414.10 | $1,271.178 (10% trail, HWM $1,412.42) | $1,696.92 | 2.0:1 | Healthcare sector #2 YTD (+20.1%); LLY GLP-1/obesity drug market leader (semaglutide + tirzepatide dominance); 5 consecutive EPS beats, raised guidance; retatrutide Q1 2027 FDA filing catalyst; +11.39% month momentum; VIX gate open (19.26); Dec 12 pre-blackout in 7 trading days |
+
+### Stops Placed (GTC trailing)
+- LLY: 9 shares, 10% trail, initial stop $1,271.178 (HWM $1,412.42) — order ID ca4aa232
+- Note: 0.867 fractional shares uncovered (Alpaca trailing stop requires integer qty)
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Target | R:R |
+|---|--------|--------|-------|---------|------|------|--------|-----|
+| 1 | WFC | 0.619 frac | $78.38 | $83.57 | +6.6% | none (fractional) | — | — |
+| 2 | JPM | 0.620 frac | $328.17 | $329.54 | +0.4% | none (fractional) | — | — |
+| 3 | LLY | 9.867 | $1,414.10 | $1,413.31 | −0.1% | $1,271.178 (10% trail, ca4aa232) | $1,696.92 | 2.0:1 |
+
+- Trades this week: 1/7
+- Phase P&L: ~−$6,936 (−6.94% vs $100K start)
+- VIX: 19.26 — gate open; S&P +0.81%
+- Dec 12 pre-blackout in 7 trading days (Dec 3, 4, 7, 8, 9, 10, 11)
+- Dec 9 FOMC + Dec 10 CPI upcoming — trailing stop on LLY protects downside

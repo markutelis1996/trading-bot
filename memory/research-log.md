@@ -17068,3 +17068,196 @@ Next gate trigger: VIX confirmed daily close <20 → energy (XOM/COP) or healthc
 
 ### Decision: **HOLD. No new entries.**
 VIX gate closed at 23.81. No politician signals. Dec 12 pre-blackout approaching. Monitor VIX daily — if confirmed <20 AND before Dec 12, energy (XOM/COP) is primary setup. Watch NFP Fri Dec 4.
+
+
+---
+
+## 2026-12-02 Pre-Market Research (inline — no prior entry)
+
+### Account State
+- Equity: $93,064 | Cash: $48,403 (52.0%) | Phase P&L: −$6,936 (−6.94%)
+- Open stocks: WFC 0.619 frac (entry $78.38, +6.6% buffer), JPM 0.620 frac (entry $328.17, +0.5%)
+- Crypto DCA sleeve: BTC $20,800, ETH $10,456, SOL $6,761, LINK $6,457 — UNTOUCHABLE
+- Trades this week: 0/7
+
+### Reconciliation (STEP 0)
+CLEAN — WFC 0.619/broker 0.618780, JPM 0.620/broker 0.619794 (fractional rounding only). No overnight stops triggered. No open orders.
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| VIX | 19.26 (−12.30%) | ✅ GATE OPEN — first confirmed daily close <20 since Nov 27 |
+| S&P 500 | +0.81% to 7,404 | 3-day winning streak; back above 200-day MA |
+| ADP Payrolls | +76K vs 80K est | Slight miss but positive; Goldilocks labor |
+| 10Y yield | ~5%+ | Elevated; rate-sensitive headwind for high-PE names |
+| Sectors YTD | Energy +38.9%, Staples +21.1%, Healthcare +20.1% | Healthcare second-strongest |
+
+### Key Events Today
+- ADP private payrolls: 76K (released pre-market; Goldilocks)
+- AMC tonight: CRM, SNOW, MDB earnings (not same-day catalyst)
+- Dec 9: FOMC rate decision (8 trading days out)
+- Dec 10: CPI
+- Dec 12: Pre-blackout starts (Rule 16 extension — no new entries Dec 12+)
+
+### MRVL Q3 FY2027 (reported Dec 1 AMC)
+- EPS: $1.11 vs $1.09 est — BEAT
+- Revenue: $3.155B vs $3.157B est — tiny miss
+- Data Center: $2.65B, +75% YoY, 84% of revenue
+- Reaction: −6-8% despite raised guidance ($1.47 EPS Q4 vs $1.36 est) — $115B Lumentum acquisition overhang + "sell the news" on high expectations
+- Decision: SKIP — falling on news, Lumentum deal creates dilution uncertainty
+
+### Sector Analysis
+**Energy (XOM/COP):**
+- XLE +38.9% YTD (top sector) but stocks pulled back: XOM −9.59% month, COP −5.94% month
+- Oil glut concerns heading into 2027; Brent still elevated but declining trend
+- COP spread extremely wide at open (bid/ask 5.5% gap) — illiquid
+- Decision: SKIP for now — momentum decelerating, no specific catalyst today
+
+**Healthcare (LLY):**
+- XLV +20.1% YTD (#2 sector) — strong momentum ✓
+- LLY: +6.66% week, +11.39% month, +18.55% YTD, +57% 1-year — strong uptrend ✓
+- Catalyst: GLP-1/obesity drug market leader (semaglutide + tirzepatide dominance); retatrutide Q1 2027 FDA filing; 5 consecutive EPS beats; raised guidance ✓
+- Ask: $1,412.32 at market open (live verified)
+- Position: 15% × $93,064 = $13,960 notional → ~9 integer shares
+- Stop: 10% trail → ~$1,271 initial stop
+- Target: +20% = $1,695; R:R 2.0:1 ✓
+- Risk: FOMC Dec 9 (rate-sensitive at high PE); no same-day earnings catalyst
+
+### Trade Ideas
+1. **LLY — BUY at open** ★★
+   - Sector: Healthcare +20.1% YTD #2 ✓
+   - Catalyst: GLP-1 market dominance, 5 consecutive beats, retatrutide pipeline ✓
+   - Notional: $13,960 | Entry: ~$1,414 | Stop: $1,271 (10% trail) | Target: $1,695 | R:R 2.0:1
+   - Rule 16: Dec 12 pre-blackout → Dec 2 is in window ✓
+   - VIX 19.26 — gate open ✓
+
+### Decision: **BUY LLY at market open**
+VIX gate confirmed open (19.26). Healthcare sector #2. LLY GLP-1 leadership + strong momentum. Dec 12 pre-blackout approaching — deploy now.
+
+
+---
+
+## 2026-12-02 - Pre-market Research
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No overnight stops triggered.
+
+### Account Snapshot
+- Equity: $93,167.69
+- Cash: $48,402.75 (51.9%)
+- Long MV: $44,764.94 (crypto DCA sleeve only)
+- Stocks deployed: WFC $51.69 + JPM $204.23 = $255.92 (<0.3%)
+- Buying power (Reg T): $97,061.45
+- Daytrade count: 0/3
+- Phase P&L: ~−$6,832 (−6.83% vs $100K start)
+- Trades this week: 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | $87.71 | oilpriceapi Dec 2 10:06 UTC; Dec 1 close $86.41 (+4.64%) Middle East risk rebuild |
+| Brent crude | $96.31 | Same source; Dec 1 close $94.68 (+4.48%); near-term mildly bullish $low-80s–high-80s |
+| S&P 500 futures | Flat / −0.1% | Chip stocks under pressure; NVIDIA negative premarket |
+| VIX futures (Dec) | 20.52 (−4.14%) | Prev 21.41; spot VIX Dec 1 close ~19.5 → gate OPEN ✅ |
+| ADP Nov 2026 (actual) | +76K private jobs | Below est +80K, prior +86K; base pay +3.3% — soft labor / slight dovish read |
+
+**Today's economic releases:**
+- 8:15 AM ET: ADP private payrolls Nov 2026 (ACTUAL: +76K, miss vs +80K est) → soft; labor cooling
+- 10:30 AM ET: EIA crude and gasoline inventories
+
+**Earnings today (BMO):** None notable
+**Earnings AMC today:** CRM, SNOW, MDB (monitor for evening; not actionable pre-market)
+**Upcoming events:** Dec 9 FOMC ⚠️, Dec 10 CPI ⚠️ — both in 1 week
+
+**MRVL Q3 FY2027 (AMC Dec 1) results:**
+- Revenue: $3.155B (record), +52% YoY → beat est $3.15B by $5.2M
+- Non-GAAP EPS: $1.11 → beat est $1.10 by $0.01 (very slim)
+- GAAP EPS: $0.75
+- Context: Stock fell −26.2% in November (Lumentum $115B all-stock acquisition overhang + AI spend concerns)
+- Closed Nov 30 at $144.93; rose 3% to $149.75 on Dec 1 during session before report
+
+### Live Quotes (Dec 2, ~10:00 AM ET — Alpaca live)
+| Ticker | Bid | Ask | Mid | Entry Note | P&L vs Entry |
+|--------|-----|-----|-----|-----------|--------------|
+| WFC | $83.31 | $83.51 | $83.41 | +6.4% from $78.38 | HOLD ✅ |
+| JPM | $329.11 | $329.26 | $329.19 | +0.3% from $328.17 | HOLD ✅ |
+| XOM | $164.03 | $172.53 | $168.28 | ⚠️ $8.50 spread — verify at open | — |
+| COP | $141.77 | $149.63 | $145.70 | At/above consensus PT $145.35 | — |
+| MRVL | $149.00 | $150.66 | $149.83 | Post-earnings; slim beat | — |
+
+### Politician Signals (45-day window Oct 18 – Dec 2, $25K+ threshold)
+| Politician | Last Qualifying Buy | Trade Date | Days Old | Signal Level |
+|------------|---------------------|------------|----------|--------------|
+| Pelosi | INTC/BE purchases | Jul 24-28, 2026 | 127-131 days | **EXPIRED** |
+| McCaul | J.W. Mays/Valvoline | Aug 10-19, 2026 | 100-114 days | **EXPIRED** |
+| Khanna | GOOGL/COO/LITE buys Oct 23-30 | Oct 23-30 | 33-40 days | In window but ALL <$25K minimum |
+| Gottheimer | AMAT buy Oct 26 | Oct 26 | 37 days | In window but <$25K minimum |
+| Tuberville / Mast | Nothing qualifying | — | — | — |
+
+**→ NO actionable politician signals.** Zero whitelist politicians with confirmed $25K+ buys within 45-day window.
+
+### Sector Momentum (YTD 2026, as of Nov 27)
+| Sector | YTD | Trend | Note |
+|--------|-----|-------|------|
+| Energy (XLE) | +40.7% | ★★★ | #1 sector; oil elevated; OPEC+; Middle East risk premium |
+| Consumer Staples (XLP) | +21.6% | ★★ | Defensive rotation |
+| Health Care (XLV) | +20.5% | ★★ | Strong; LLY/UNH watchlist |
+| Materials (XLB) | +16.5% | ★ | Solid |
+| Info Tech (XLK) | +11.6% | ↓ | Recovering but chip weakness today |
+| Financials (XLF) | +5.6% | — | Weakest major sector; we hold WFC/JPM dust |
+
+### Trade Ideas
+
+**Idea 1 — XOM (ExxonMobil) — Energy momentum entry [CONDITIONAL]**
+- **Catalysts:** (1) Oil +4.5% Dec 1 on Middle East risk premium rebuild; WTI $87.71 Dec 2; (2) XLE sector #1 YTD +40.7% with strong momentum; (3) OPEC+ production discipline; (4) Goldman $105 Brent target; (5) ADP soft → potential Fed dovishness → energy/value rotation positive; (6) XOM +39.63% YTD, strong 50/200-day MA crossover, 12M momentum +53.96%
+- **Live quote:** Bid $164.03 / Ask $172.53 — ⚠️ $8.50 spread unusually wide for large-cap; suspect pre-market NBBO artifact; Dec 1 close was ~$162.39
+- **Entry (ask, conservative):** $172.53 [likely actual fill $163–170; verify at market open]
+- **Stop (10%):** $155.28
+- **Target (+20%):** $207.04
+- **Shares:** 81 (81 × $172.53 = $13,975; 15% of $93K) — integer qty, eligible for GTC trailing stop
+- **R:R:** 2.0:1
+- **Sector cap check:** $13,975 / $93,167 = 15% in Energy → within 60% cap ✅
+- **Position count:** 3 total stock positions after entry → within 6-8 ✅
+- **Concerns:** (a) Quote spread too wide; actual entry needs verification; (b) Analyst consensus PT $170.79 near current mid; (c) Dec 9 FOMC + Dec 10 CPI in 1 week = event risk; (d) No politician signal; energy catalyst alone acceptable in LEARNING MODE per rules
+- **VERDICT: CONDITIONAL EXECUTE at market-open IF bid/ask spread normalizes AND live price <$170**
+
+**Idea 2 — COP (ConocoPhillips) — Energy secondary**
+- Same oil/energy thesis as XOM
+- Entry (ask): $149.63 | Stop: $134.67 | Target: $179.56 | Shares: 93
+- **LOWER PRIORITY:** Ask $149.63 is at/above consensus analyst PT $145.35 → limited near-term upside per analyst estimates; pure-play E&P has higher oil price sensitivity (upside and downside); prefer XOM as the initial energy entry
+- **VERDICT: HOLD — revisit if energy continues after XOM entry; can add as 2nd energy leg later**
+
+**Idea 3 — MRVL — Post-earnings dip recovery**
+- **PASS:** Slim beat ($0.01 EPS, $5.2M revenue above guidance midpoint); Lumentum $115B all-stock deal overhang (dilution/execution risk expected H1 2028); XLK underperforming −11.86% 3M; chip stocks under pressure Dec 2 premarket; no politician signal; insufficient multi-catalyst combination. Not enough to overcome deal headwind.
+
+### Position Check (existing holdings)
+| Ticker | Shares | Entry | Live Mid | P&L% | -7% Floor | Buffer | Action |
+|--------|--------|-------|----------|------|-----------|--------|--------|
+| WFC | 0.619 frac | $78.38 | $83.41 | +6.4% | $72.89 | $10.52 (+12.7%) | HOLD |
+| JPM | 0.620 frac | $328.17 | $329.19 | +0.3% | $305.25 | $23.94 (+7.3%) | HOLD |
+
+No cuts, no stop tightening (fractional dust — no GTC stops possible, neither at +15/+20% threshold).
+
+### Risk Factors
+1. **Dec 9 FOMC + Dec 10 CPI (7 trading days):** Biggest event risk; hot CPI → rate hike fears → all sectors under pressure
+2. **XOM quote spread ($8.50):** Actual entry price uncertain; could pay $164–$173; verify at open before sizing
+3. **COP above analyst consensus PT:** Already priced above $145.35 target; skip for now
+4. **Chip stock weakness Dec 2:** NVIDIA and semis under pressure; could indicate broader risk-off if it broadens
+5. **Dec 12 pre-blackout in 8 trading days:** Window is closing; but Dec 9 FOMC + Dec 10 CPI inside window creates event risk during hold
+6. **ADP soft (+76K miss):** Dual read — dovish for rates (good) OR growth concern (bad); net: slight positive for energy/value
+
+### Decision
+- **WFC: HOLD** — +6.4% unrealized; BofA Buy PT $100 (+20% upside); COO hire positive; asset cap removed → loan growth; thesis intact
+- **JPM: HOLD** — +0.3% unrealized; buffer intact; watch Dec 9 FOMC for rate signal
+- **XOM: CONDITIONAL BUY at market-open** — confirm live spread is normal (<$1) and entry <$170; if confirmed, buy 81 shares with 10% GTC trailing stop
+- **COP: HOLD** — wait for XOM entry first; reconsider if energy extends
+- **MRVL: PASS** — insufficient catalyst, deal overhang
+- **Other: HOLD** — healthcare (LLY/UNH) on longer-term watchlist; no specific catalyst today
+- **New entries this week: 0/7 → room to add**
+- **VIX gate: OPEN** (Dec 1 close ~19.5) ✅ — first day of 8-session window before Dec 12 pre-blackout
