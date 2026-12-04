@@ -2048,3 +2048,86 @@ Crypto sleeve (all unrealized losses vs cost basis):
 - Q4 endgame risk: only 8–10 trading sessions left before year-end blackout zone ✗
 
 ---
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $93,322.76 (Nov 27 close) |
+| Ending portfolio | $86,286.25 (Dec 4 close, Alpaca API) |
+| Week return | −$7,036.51 (−7.54%) |
+| S&P 500 week | ~−0.1% (AI-sector selloff Fri wiped weekly gains; Nasdaq +0.2%) |
+| Bot vs S&P | −7.44% underperformance |
+| Trades | 1 opened (W:0 / L:0 / open:3) |
+| Win rate | N/A (no closed trades) |
+| Best trade | LLY +0.71% unrealized (entered Dec 2) |
+| Worst trade | JPM −3.14% unrealized (fractional dust) |
+| Net closed P&L | $0 (no closes) |
+| Profit factor | N/A |
+| Phase P&L | −$13,713.75 (−13.71% from $100K start) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Shares | Entry | Close (Dec 4) | Unrealized | Stop | HWM |
+|--------|--------|-------|---------------|------------|------|-----|
+| LLY | 9.867 (9 int + 0.867 frac) | $1,414.10 | $1,424.00 | +$97.69 (+0.70%) | $1,293.16 (10% trail, ca4aa232) | $1,436.84 |
+| WFC | 0.619 frac | $78.38 | $80.95 | +$1.59 (+3.29%) | none (fractional) | — |
+| JPM | 0.620 frac | $328.17 | $317.85 | −$6.40 (−3.14%) | none (fractional) | — |
+
+Stock deployed: $14,298 / $86,286 = 16.6% | Cash $34,449 (39.9%) | Crypto DCA sleeve ~$37,538 (43.5%) — UNTOUCHABLE
+
+Crypto sleeve (all unrealized losses vs cost basis):
+- BTC: $16,731 MV vs $24,608 cost (−32.0%); −7.17% intraday Dec 4
+- ETH: $9,359 MV vs $13,492 cost (−30.6%); −5.52% intraday Dec 4
+- SOL: $5,656 MV vs $8,395 cost (−32.6%); −11.09% intraday Dec 4
+- LINK: $5,792 MV vs $7,593 cost (−23.7%); −7.06% intraday Dec 4
+
+### What Worked
+- VIX gate triggered correctly: confirmed open Dec 1 (VIX 19.39) after 15+ weeks closed; LLY entered Dec 2 at VIX 19.26 — first meaningful stock deployment in months
+- LLY entry process disciplined: healthcare sector #2 YTD (+20.1%), GLP-1 market leader thesis, 5 consecutive EPS beats, Guggenheim PT raise Dec 4 to $1,553, Innovation Day Dec 7 catalyst ahead; 10% trailing stop placed (ca4aa232), integer qty only (9 shares protected, 0.867 fractional unprotected per rules)
+- Stock sleeve was net positive week: LLY +$97.69 unrealized from Dec 2 entry; stock P&L contribution +$92.88 (net of WFC/JPM fractional drift)
+- Stock deployment dramatically improved: 16.6% vs 0.3% last week — first meaningful deployment since phase start
+- Dec 12 pre-blackout awareness correctly shaped timing: entered LLY on Dec 2 with 8 trading days of runway vs blackout; avoided rushing into event-risk cluster
+
+### What Didn't Work
+- Portfolio −7.54% vs S&P −0.1% = −7.44% underperformance; worst relative week in 2 months
+- Phase P&L collapsed from −6.68% (Nov 27) to −13.71% (Dec 4) — $7,037 drawdown in a single week, deepest absolute loss week in the phase
+- Crypto sleeve drove 100% of weekly losses: BTC −7.17%, SOL −11.09%, LINK −7.06% all on Dec 4; total crypto MV dropped from ~$44,668 (Nov 27) to $37,538 (Dec 4) = −$7,130 loss; stock sleeve was net +$93 for the week
+- Dec 4 crypto collapse: largest single-day crypto drawdown since phase start; driven by OpenAI revenue miss + NVDA −8.16% / AMD −8.38% AI sector rout; crypto follows risk-off AI selloffs amplified
+- Stock deployment still far below 75-85% target (16.6%); only 1 real position (LLY) with 2 fractional dust positions accounting for <$250 of the $14,298 stock sleeve
+- Dec 12 blackout (Rule 16 extension) closes new entry window in 6 trading days — Dec 7, 8, 9, 10, 11 are the remaining days with Dec 9 FOMC + Dec 10 CPI both in window
+
+### Key Lessons
+- **Crypto sleeve volatility is a structural portfolio-level risk**: at $37.5K crypto vs $14.3K stocks + $34.4K cash, any crypto market event (AI selloff, risk-off, BTC correction) creates 3-5× larger portfolio impact than a full stock position gain/loss; the DCA sleeve is functioning as designed but its drawdowns will continue to dominate weekly P&L until stocks are substantially deployed OR crypto recovers
+- **VIX gate discipline validated**: spent 15+ weeks waiting for VIX <20; deployed on first confirmed open (Dec 1); LLY entry was correctly timed on Dec 2 — if VIX had been artificially lowered the threshold mid-Nov, would have deployed into the Nov 20 rout (−8.28% week)
+- **Dec 4 AI rout pattern**: OpenAI revenue miss + NVDA −8.16% caused both tech stock selloff AND crypto collapse simultaneously; this correlation between AI mega-cap weakness and crypto is a 2026 regime feature — when AI names sell hard, crypto follows; this is non-diversifiable risk while holding the DCA sleeve
+- **LLY +0.71% with Dec 7 catalyst**: Innovation Day Dec 7 is a live catalyst; Guggenheim already raised PT to $1,553 (from $1,284); pipeline data for retatrutide could be significant; trailing stop at $1,293 (10% from HWM $1,436.84) provides protection if Innovation Day disappoints
+
+### Adjustments for Next Week (Dec 7–11)
+- **LLY Innovation Day Dec 7**: Primary catalyst; hold through; trailing stop at $1,293.16 protects downside; if data disappoints and stock drops sharply, GTC stop will execute; do NOT manually override the stop; if thesis breaks on bad data → consider cutting at −7% if stop hasn't fired
+- **Dec 9 FOMC + Dec 10 CPI**: Binary risk cluster; do NOT enter new positions in the 2 sessions before FOMC (Dec 7, 8) if uncertainty elevated; hold LLY into FOMC — healthcare is non-cyclical and less rate-sensitive than financials/tech
+- **Dec 12 pre-blackout hard stop**: Last 5 possible entry sessions are Dec 7, 8, 9, 10, 11; after Dec 12 no new entries per Rule 16 extension; realistically Dec 9 FOMC + Dec 10 CPI event risk makes Dec 7-8 the only clean windows; if VIX stays open and thesis exists Dec 7-8 → consider 1 more entry (2nd stock slot: financials/energy); DO NOT force entries
+- **WFC**: +3.29% unrealized; BofA Buy PT $100; hold; banking thesis unchanged; Dec 9 FOMC hike expectations may create headwind but position is fractional dust — no meaningful P&L impact
+- **JPM**: −3.14% unrealized; buffer $12.60 to −7% cut floor ($305.20); Dec 9 FOMC = key event; if Dec FOMC signals hawkish → financials under pressure → watch $305 floor; MV $197 is immaterial but −7% rule applies
+- **Second stock entry window**: If Dec 7 opens cleanly (LLY catalyst positive + VIX <20), consider researching energy (XOM: Middle East risk premium, XLE #1 YTD +40.7%) for Dec 7 or Dec 8 entry; this is the last clean entry window before blackout
+- **Q4 year-end blackout**: Dec 23 start; Rule 16 pre-blackout (5 sessions before) = Dec 16; Dec 12 Rule 16 extension pre-blackout already blocks; effectively no new entries Dec 12-31 → next entry window is Jan 2027
+
+### Overall Grade: D
+- −7.54% vs S&P −0.1% = −7.44% underperformance ✗
+- Phase P&L −13.71%, deepening from −6.68% — worst drawdown week in phase ✗
+- 1 new trade (LLY Dec 2): entry process disciplined, correct sector/timing, stop placed ✓
+- VIX gate correctly opened and triggered first real deployment in 15+ weeks ✓
+- Crypto sleeve drove 100% of weekly loss: −$7,130 crypto vs +$93 stocks ✗
+- LLY +0.71% unrealized; Dec 7 Innovation Day catalyst ahead ↔
+- Stock deployment improved from 0.3% → 16.6% (LLY $14,051) ✓
+- No rule violations: crypto UNTOUCHED, no options, no stop moved down ✓
+- Dec 12 blackout in 6 trading days — entry window nearly closed ✗
+- Structural problem unchanged: crypto sleeve dominates portfolio, single-day crypto selloffs erase weeks of stock gains
+
+---
+
