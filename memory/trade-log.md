@@ -15797,3 +15797,20 @@ CLEAN — no discrepancies. No open orders pre-trade.
 - VIX: 19.26 — gate open; S&P +0.81%
 - Dec 12 pre-blackout in 7 trading days (Dec 3, 4, 7, 8, 9, 10, 11)
 - Dec 9 FOMC + Dec 10 CPI upcoming — trailing stop on LLY protects downside
+
+---
+
+### Dec 04 - EOD Snapshot (Day 168, Friday)
+> Note: Dec 02 and Dec 03 EOD snapshots missing from log. Day P&L computed vs broker last_equity $89,014.89 (balance_asof 2026-12-03).
+
+**Portfolio:** $86,541.20 | **Cash:** $34,449.11 (39.8%) | **Day P&L:** −$2,473.69 (−2.78%) | **Phase P&L:** −$13,458.80 (−13.46%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $80.59 | −$0.47 (−0.58%) | +$1.37 (+2.82%) | none (fractional) |
+| JPM | 0.620 frac | $328.17 | $317.85 | −$3.06 (−0.95%) | −$6.40 (−3.15%) | none (fractional) |
+| LLY | 9.867 | $1,414.10 | $1,424.15 | +$33.20 (+2.39%) | +$99.17 (+0.71%) | $1,293.16 (10% trail, HWM $1,436.84, ca4aa232) |
+
+**Crypto DCA sleeve (read-only):** BTC $16,774 (−7.17% intraday), ETH $9,432 (−4.78%), SOL $5,726 (−10.0%), LINK $5,861 (−5.97%) — total MV $37,793.
+
+**Notes:** No trades today; 1/7 used this week (LLY Dec 2). Day P&L −$2,473.69 (−2.78%) driven entirely by crypto DCA sleeve collapse (BTC −7.17%, SOL −10.0%, LINK −5.97%); stock sleeve was net positive — LLY +$327.59 intraday almost completely offset by WFC/JPM fractional drag (−$2.19). LLY trailing stop auto-trailed to $1,293.16 (HWM $1,436.84) from original $1,271.18 — position +0.71% from entry. +15% tightening trigger at $1,626.21 not reached. WFC and JPM are fractional dust positions (no GTC stop coverage possible). Portfolio stocks are only 16.5% deployed ($14,300) vs 75-85% target — severe underdeploy in stocks. VIX gate confirmed open (Dec 1 close ~19.4); 2 trade slots remain this week. Dec 9 FOMC + Dec 10 CPI ahead — entry window narrowing. Reconciliation clean: all 3 broker stock positions match log exactly.
