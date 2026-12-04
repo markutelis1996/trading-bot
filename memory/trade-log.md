@@ -15814,3 +15814,52 @@ CLEAN — no discrepancies. No open orders pre-trade.
 **Crypto DCA sleeve (read-only):** BTC $16,774 (−7.17% intraday), ETH $9,432 (−4.78%), SOL $5,726 (−10.0%), LINK $5,861 (−5.97%) — total MV $37,793.
 
 **Notes:** No trades today; 1/7 used this week (LLY Dec 2). Day P&L −$2,473.69 (−2.78%) driven entirely by crypto DCA sleeve collapse (BTC −7.17%, SOL −10.0%, LINK −5.97%); stock sleeve was net positive — LLY +$327.59 intraday almost completely offset by WFC/JPM fractional drag (−$2.19). LLY trailing stop auto-trailed to $1,293.16 (HWM $1,436.84) from original $1,271.18 — position +0.71% from entry. +15% tightening trigger at $1,626.21 not reached. WFC and JPM are fractional dust positions (no GTC stop coverage possible). Portfolio stocks are only 16.5% deployed ($14,300) vs 75-85% target — severe underdeploy in stocks. VIX gate confirmed open (Dec 1 close ~19.4); 2 trade slots remain this week. Dec 9 FOMC + Dec 10 CPI ahead — entry window narrowing. Reconciliation clean: all 3 broker stock positions match log exactly.
+
+
+## 2026-12-04 - Midday Scan
+
+**Portfolio:** $86,530.49 equity | **Day P&L:** −$2,484.40 (−2.79%) | **Cash:** $34,449.11 | **Phase P&L:** −$13,469.51 (−13.47%)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. No stops triggered since Dec 2 entry.
+
+### Step 3 — Cut Check (stocks only)
+| Ticker | Entry | Current | P&L% | -7% Floor | Buffer | Action |
+|--------|-------|---------|------|-----------|--------|--------|
+| LLY | $1,414.10 | $1,424.65 | +0.75% | $1,315.11 | +$109.54 (+7.7%) | HOLD ✓ |
+| WFC | $78.38 | $80.75 | +3.02% | $72.89 | +$7.86 (+9.7%) | HOLD ✓ |
+| JPM | $328.17 | $318.78 | −2.86% | $305.25 | +$13.53 (+4.1%) | HOLD ✓ |
+
+### Step 4 — Stop Tightening
+- **LLY**: +0.75% — not at +15% threshold ($1,626.22). Active stop ca4aa232 (10% trail, HWM $1,436.84, stop $1,293.156). No action.
+- **WFC/JPM**: Fractional dust, no GTC stops possible. Neither at +15/+20%. No action.
+
+### Step 5 — Thesis Check
+- **LLY**: +0.75% unrealized. Guggenheim raised PT to $1,553 (from $1,284) today (Dec 4). Innovation Day Dec 7 upcoming — R&D strategy + capital allocation; retatrutide (28.3% weight loss pivotal) pipeline headline. 19 Buy/1 Hold/1 Sell. Q3 revenue +39%, 2026 guidance raised to $91-92B. No thesis break — INTACT, with catalyst in 3 days.
+- **WFC**: +3.02% unrealized; BofA Buy PT $100; asset cap removed → 12% loan growth. INTACT.
+- **JPM**: −2.86% unrealized; Dec 9 FOMC upcoming; buffer $13.53 above -7% floor. INTACT.
+
+### Step 6 — Research
+No sharp unexplained adverse moves in stock positions. LLY +0.75% driven by Guggenheim PT raise. Day P&L −$2,484 is entirely crypto DCA sleeve (BTC −7.25%, SOL −10.0%, ETH −4.78%, LINK −5.97%) — untouchable per strategy. Crypto drawdowns expected; sleeve buys more.
+
+### Step 7 — Actions
+**NONE.** No cuts, no stop changes, no new entries.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,424.65 | +0.75% | $1,293.156 (10% trail, ca4aa232, HWM $1,436.84) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $80.75 | +3.02% | none (fractional) | HOLD |
+| 3 | JPM | 0.620 frac | $328.17 | $318.78 | −2.86% | none (fractional) | HOLD |
+
+- Trades this week: 0/7
+- VIX: monitor for continued gate status
+- Upcoming events: Dec 7 LLY Innovation Day ⚠️ (catalyst/risk), Dec 9 FOMC ⚠️, Dec 10 CPI ⚠️
+- Dec 12 pre-blackout in ~6 trading days (Rule 16 extension)
