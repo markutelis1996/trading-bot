@@ -15863,3 +15863,60 @@ No sharp unexplained adverse moves in stock positions. LLY +0.75% driven by Gugg
 - VIX: monitor for continued gate status
 - Upcoming events: Dec 7 LLY Innovation Day ⚠️ (catalyst/risk), Dec 9 FOMC ⚠️, Dec 10 CPI ⚠️
 - Dec 12 pre-blackout in ~6 trading days (Rule 16 extension)
+
+---
+
+## 2026-12-04 - Market-Open Session
+
+**Portfolio:** $86,541.20 equity | **Cash:** $34,449.11 (39.8%) | **Deployed stocks:** ~16.5% | **Trades this week (new week):** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. LLY trailing stop ca4aa232 active (HWM $1,436.84, stop $1,293.156).
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Current (Dec 4 close) | P&L% | -7% Floor | Status |
+|--------|-------|----------------------|------|-----------|--------|
+| LLY | $1,414.10 | $1,424.15 | +0.71% | $1,315.11 | HOLD ✓ |
+| WFC | $78.38 | $80.59 | +2.82% | $72.89 | HOLD ✓ |
+| JPM | $328.17 | $317.85 | −3.14% | $305.20 | HOLD ✓ (buffer +$12.65) |
+
+### Execution Status
+- **Market CLOSED** at 16:00 ET; workflow ran at 16:44 ET → no DAY TIF orders possible
+- **Orders placed: 0 (NO TRADES)**
+
+### Market Context (Dec 4)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| S&P 500 | +0.1% to 7,405.98 | Mild gain |
+| Nasdaq-100 | −2% intraday | OpenAI revenue miss + NVDA −8.16%, AMD −8.38% |
+| VIX | 18.46 | Gate OPEN (<20) |
+| NFP | −6K vs +85K est | Big miss → lower yields |
+| Healthcare | +1.90% | LLY benefiting |
+| Technology | −3.52% | Avoid |
+
+### Rule Checks
+- VIX gate: 18.46 — OPEN ✓
+- Dec 12 extended blackout: 6 trading days remaining (Dec 5, 7, 8, 9, 10, 11)
+- FOMC Dec 9 + CPI Dec 10: binary event risk cluster — inadvisable to add new positions with <6 sessions before blackout
+- LLY Innovation Day Dec 7: existing position catalyst; Guggenheim PT raised to $1,553
+
+### Decision
+**NO TRADES** — market closed. Even if open: FOMC Dec 9 + CPI Dec 10 event cluster + Dec 12 blackout make new entries inadvisable. Hold WFC/JPM/LLY into next week.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,424.15 | +0.71% | $1,293.156 (10% trail, ca4aa232, HWM $1,436.84) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $80.59 | +2.82% | none (fractional) | HOLD |
+| 3 | JPM | 0.620 frac | $328.17 | $317.85 | −3.14% | none (fractional) | HOLD |
+
+- Trades this week: 0/7 (new week — Dec 2 LLY was last week)
+- Next open: Monday Dec 7 09:30 ET — LLY Innovation Day catalyst
+- Watch JPM: -7% cut at $305.20, currently $12.65 buffer
