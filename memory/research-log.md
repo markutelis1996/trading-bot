@@ -17261,3 +17261,109 @@ No cuts, no stop tightening (fractional dust — no GTC stops possible, neither 
 - **Other: HOLD** — healthcare (LLY/UNH) on longer-term watchlist; no specific catalyst today
 - **New entries this week: 0/7 → room to add**
 - **VIX gate: OPEN** (Dec 1 close ~19.5) ✅ — first day of 8-session window before Dec 12 pre-blackout
+
+---
+
+## 2026-12-07 - Pre-market Research
+
+### Reconciliation
+CLEAN — all three stock positions match broker exactly (fractional rounding only).
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498762 | ✓ |
+| WFC | 0.619 | 0.618780301 | ✓ |
+| JPM | 0.620 | 0.619794194 | ✓ |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+LLY trailing stop ca4aa232 active — HWM updated to $1,438.34, stop $1,294.506 (10% trail).
+
+### Account Snapshot
+- Portfolio equity: $85,122.98 (up from $83,134.26 prior EOD → +$1,989 today)
+- Cash: $34,449.11
+- Long market value: $50,673.87 (includes ~$36.3K crypto DCA sleeve)
+- Stock deployed: ~$14,293 (LLY $14,048 + WFC $50 + JPM $196 dust) ≈ 16.8% of equity
+- Buying power (Reg T): $83,191.96
+- Day trades used: 0/3
+
+### Live Quotes (10:03 AM ET — Alpaca live)
+| Ticker | Ask | Entry | P&L% | Stop Floor | Buffer | Status |
+|--------|-----|-------|------|------------|--------|--------|
+| LLY | $1,421.25 | $1,414.10 | +0.5% | $1,294.506 (trail) | $126.74 | HOLD ✓ |
+| WFC | $80.08 | $78.38 | +2.2% | none (frac) | — | HOLD ✓ |
+| JPM | $316.16 | $328.17 | −3.7% | $305.20 (-7% floor) | $10.96 | HOLD ⚠️ |
+
+JPM buffer above -7% cut: $10.96 — above threshold but thinning; monitor intraday.
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | $83.15/bbl | Slight decline from Dec 1 ~$86-87; Iran tanker risk persists |
+| Brent crude | $92.81/bbl (+1.29%) | Firm; Hormuz attacks / Houthi Saudi infrastructure threat |
+| S&P 500 | ~7,298 (+0.02%) | Near flat; range 7,264-7,331 today |
+| VIX | **22.90 (+5.68%)** | ⚠️ **GATE CLOSED** (>20) — NO new entries |
+| 10Y yield | ~5.06% | Elevated; above 5% second session |
+
+**VIX trajectory:** Dec 3: 18.46 → Dec 4: 21.67 → Dec 7: 22.90. Trend: rising. Blackout gate closed.
+
+**Today's event:** LLY Innovation Day 9 AM – 1 PM ET (ongoing)
+- Context: Q3 revenue +39% to $24.4B; Mounjaro +65%; Zepbound +49%; 2026 guidance raised to $91-92B
+- Retatrutide pivotal trial: -28.3% body weight — headline pipeline catalyst expected
+- Risk: EPS guidance lowered (acquired IPR&D charges $4.2B — deal spending heavy)
+- LLY up 29% YTD entering today
+
+**This week's macro cluster:**
+- Wed Dec 9: FOMC decision 2 PM ET — 25bp hike expected (target 4.00–4.25%)
+- Thu Dec 10: CPI Nov — expected slightly lower; FactSet consensus shows mild reprieve
+- Wed after close: Broadcom (AVGO) earnings — tech/AI read
+- Thu after close: Costco (COST)
+- Dec 12: Pre-FOMC blackout (Rule 16 extension) — 4 trading days remaining (Dec 7, 8, 9, 10, 11)
+
+**Nov jobs:** -6,000 vs +85K est — weak; dovish read but won't stop Dec hike (consensus 25bp locked in)
+
+### Sector Momentum (YTD as of Dec 4, 2026)
+| Sector | YTD | Trend | Note |
+|--------|-----|-------|------|
+| Energy (XLE) | +43% | ★★★ | #1; oil elevated; Iran/Hormuz risk premium |
+| Consumer Staples (XLP) | +21% | ★★ | Defensive rotation |
+| Health Care (XLV) | +19% | ★★ | Strong; LLY +29% YTD; Innovation Day today |
+| Materials (XLB) | +13% | ★ | Solid |
+| Info Tech (XLK) | +12% | ↓ | NVDA/AMD chip weakness Dec 4; recovering |
+| Financials (XLF) | +5% | — | Weakest large sector; we hold WFC/JPM dust |
+
+### Politician Signals (45-day window Oct 23 – Dec 7, $25K+ threshold)
+| Politician | Last Qualifying Buy | Trade Date | Days Old | Signal |
+|------------|---------------------|------------|----------|--------|
+| Pelosi | BE/INTC shares + options | Jul 24-28, 2026 | 132-136 days | **EXPIRED** |
+| Khanna | WFC $15-50K Sep 17 | Sep 17, 2026 | 81 days | **EXPIRED** |
+| Gottheimer | AMAT buy Oct 26 | Oct 26, 2026 | 42 days | In window but <$25K |
+| Tuberville | PLTR buy reported | Date unconfirmed | Unknown | **WATCHLIST ONLY** (Gemral leaderboard, unverified) |
+| Crenshaw | PLTR buy reported | Date unconfirmed | Unknown | **WATCHLIST ONLY** (unverified) |
+| McCaul / Mast / Mark Green | Nothing qualifying | — | — | — |
+
+**→ NO actionable politician signals.** Gemral leaderboard shows Tuberville + Crenshaw in PLTR ($250K-$500K) but trade dates unconfirmed — cannot verify 45-day window.
+
+PLTR: **watchlist only** pending date confirmation. Defense AI sector momentum (Tuberville is on defense-linked committees). NOT actionable today.
+
+### Trade Ideas
+**No new trade ideas.** VIX gate CLOSED (22.90 > 20). Strategy prohibits new positions.
+
+If VIX drops below 20 post-FOMC/CPI:
+- **PLTR watchlist** — IF Tuberville + Crenshaw dates confirmed within window AND VIX ≤ 20: Defense AI, strong momentum, government contract tailwind. Would need entry/stop quotes at that time.
+- **LLY add** — IF Innovation Day catalysts positive AND VIX ≤ 20 post-event: pipeline derisking + retatrutide data would justify adding to existing position. Already at 16.5% of equity; small add feasible.
+
+### Position Checks
+- **LLY**: HOLD — Innovation Day ongoing; trail stop active at $1,294.506 (HWM $1,438.34). Event presents upside (retatrutide) and downside (EPS guidance concern). Trail stop protects.
+- **WFC**: HOLD — +2.2% unrealized; Financials sector weak YTD but individual thesis intact (BofA Buy, asset cap removal); FOMC Dec 9 rate decision is key catalyst.
+- **JPM**: HOLD — -3.7% unrealized; above -7% cut floor ($305.20) by $10.96; Goldman Sachs Financial Services Conference this week (CFO Dec 10 at 1 PM). Monitor intraday. CUT MANUALLY below $305.20.
+
+### Risk Factors
+1. **VIX 22.90 (gate closed):** Elevated fear ahead of FOMC/CPI; no new entries until VIX < 20
+2. **JPM proximity to cut floor:** $10.96 buffer above -7% cut at $305.20; could breach if broad sell-off Dec 7-8
+3. **LLY Innovation Day risk:** Pipeline setbacks or disappointing capital allocation guidance could trigger selling during event
+4. **FOMC 25bp hike Wed + CPI Thu:** Binary event cluster — if CPI hot → extended rate hike expectations → pressure on all sectors
+5. **Dec 12 blackout (4 trading days):** Even if VIX drops post-FOMC, only Dec 11 remains for new entries before blackout
+6. **10Y yield >5%:** Rate pressure on equity multiples; financials especially sensitive
+
+### Decision
+**HOLD — no trades today.** VIX gate closed (22.90). Event cluster makes new entries inadvisable regardless. Hold all three positions through FOMC/CPI week. Monitor JPM for -7% cut signal.
+
