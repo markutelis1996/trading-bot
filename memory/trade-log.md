@@ -15920,3 +15920,45 @@ CLEAN — no discrepancies. LLY trailing stop ca4aa232 active (HWM $1,436.84, st
 - Trades this week: 0/7 (new week — Dec 2 LLY was last week)
 - Next open: Monday Dec 7 09:30 ET — LLY Innovation Day catalyst
 - Watch JPM: -7% cut at $305.20, currently $12.65 buffer
+
+## 2026-12-07 - Market-Open Session
+
+**Portfolio:** $85,124.13 equity | **Cash:** $34,449.11 (40.5%) | **Deployed stocks:** ~16.8% | **Trades this week (new week Mon Dec 7):** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM auto-trailed to $1,438.34 (was $1,436.84), stop $1,294.506 (was $1,293.156).
+
+### Step 1b — Live Price Re-verification (10:04 AM ET)
+| Ticker | Entry | Live | P&L% | -7% Floor | Stop | Status |
+|--------|-------|------|------|-----------|------|--------|
+| LLY | $1,414.10 | $1,421.88 | +0.55% | $1,315.11 | $1,294.506 (10% trail, ca4aa232, HWM $1,438.34) | HOLD ✓ |
+| WFC | $78.38 | $80.03 | +2.10% | $72.89 | none (fractional) | HOLD ✓ |
+| JPM | $328.17 | $315.97 | −3.72% | $305.25 | none (fractional) | HOLD ✓ (buffer $10.72) |
+
+### Execution Status
+- Alpaca API: LIVE
+- Orders placed: 0 (NO TRADES)
+
+### Decision — NO NEW ENTRIES
+1. FOMC Dec 9 (2 trading days): binary event → inadvisable to enter day before
+2. CPI Dec 10 (3 trading days): second binary immediately after
+3. Dec 12 extended blackout in 5 trading days
+4. LLY Innovation Day today: existing position already exposed to catalyst; no additional risk stacking
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Target | R:R |
+|---|--------|--------|-------|---------|------|------|--------|-----|
+| 1 | LLY | 9.867 | $1,414.10 | $1,421.88 | +0.55% | $1,294.506 (10% trail, ca4aa232, HWM $1,438.34) | $1,696.92 | 2.0:1 |
+| 2 | WFC | 0.619 frac | $78.38 | $80.03 | +2.10% | none (fractional) | — | — |
+| 3 | JPM | 0.620 frac | $328.17 | $315.97 | −3.72% | none (fractional) | — | — |
+
+- Trades this week: 0/7
+- Phase P&L: ~−$14,876 (−14.88% vs $100K start)
+- Upcoming: LLY Innovation Day today ⚠️ | FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
