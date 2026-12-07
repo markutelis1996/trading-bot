@@ -15962,3 +15962,57 @@ CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM auto-trailed 
 - Trades this week: 0/7
 - Phase P&L: ~−$14,876 (−14.88% vs $100K start)
 - Upcoming: LLY Innovation Day today ⚠️ | FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
+
+---
+
+## 2026-12-07 - Midday Scan
+
+**Portfolio:** ~$85,124 equity | **Cash:** $34,449.11 | **Deployed stocks:** ~16.8% | **Phase P&L:** ~−$14,876 (−14.88%)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. LLY trailing stop ca4aa232 active (HWM $1,438.34, stop $1,294.506).
+
+### Step 3 — Cut Check (stocks only)
+| Ticker | Entry | Current | P&L% | -7% Floor | Buffer | Action |
+|--------|-------|---------|------|-----------|--------|--------|
+| LLY | $1,414.10 | $1,426.63 | +0.89% | $1,315.11 | +$111.52 | HOLD ✓ |
+| WFC | $78.38 | $79.73 | +1.72% | $72.89 | +$6.84 | HOLD ✓ |
+| JPM | $328.17 | $314.58 | −4.14% | $305.20 | +$9.38 | HOLD ✓ ⚠️ |
+
+No cuts. All above −7% rule.
+
+### Step 4 — Stop Tightening
+- **LLY**: +0.89% — not at +15% threshold ($1,626.22). Active stop ca4aa232 unchanged.
+- **WFC/JPM**: Fractional dust, no GTC stops possible. Neither at +15%. No action.
+
+### Step 5 — Thesis Check
+- **LLY**: Innovation Day (9 AM – 1 PM ET) ongoing/completed. Stock +0.89% from entry; below HWM $1,438.34. Retatrutide pivotal data (28.3% weight loss), Foundayo oral GLP-1 (approved 2026), EloraTZP presented. No thesis break — INTACT. BLA submission Q1 2027 on track.
+- **WFC**: +1.72% unrealized; Financials weak sector but asset cap removed thesis intact. HOLD.
+- **JPM**: −4.14% unrealized; buffer $9.38 above −7% cut floor ($305.20). Declining slightly intraday. FOMC Dec 9 (25bp hike expected) is binary risk. No catalyst break. HOLD — monitor for $305.20 breach.
+
+### Step 6 — Research
+- **LLY Innovation Day**: Retatrutide TRIUMPH-1 data (28.3% weight loss, 80 weeks) confirmed strong headline. Foundayo oral GLP-1 approved 2026 generating revenue. Pipeline build (EloraTZP Phase 2, retatrutide Phase 3 → BLA Q1 2027) INTACT. EPS guidance trimmed by IPR&D deal charges ($4.2B) but revenue guidance raised ($91-92B 2026). Thesis strengthened by event.
+- **VIX**: 22.90 (gate CLOSED) — no new entries regardless of thesis quality.
+- **JPM**: No single catalyst identified for intraday decline; broad market pressure + pre-FOMC risk-off. No thesis break.
+
+### Step 7 — Actions
+**NONE.** No cuts, no stop changes, no new entries (VIX gate closed).
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,426.63 | +0.89% | $1,294.506 (10% trail, ca4aa232, HWM $1,438.34) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $79.73 | +1.72% | none (fractional) | HOLD |
+| 3 | JPM | 0.620 frac | $328.17 | $314.58 | −4.14% | none (fractional) | HOLD ⚠️ |
+
+- Trades this week: 0/7
+- VIX gate: CLOSED (22.90 > 20) — no new entries
+- Watch JPM: cut if ≤ $305.20 (−7% floor, $9.38 buffer remaining)
+- Upcoming: FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
