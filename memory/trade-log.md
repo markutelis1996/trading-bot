@@ -16016,3 +16016,53 @@ No cuts. All above −7% rule.
 - VIX gate: CLOSED (22.90 > 20) — no new entries
 - Watch JPM: cut if ≤ $305.20 (−7% floor, $9.38 buffer remaining)
 - Upcoming: FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
+
+---
+
+## 2026-12-08 - Market-Open Session
+
+**Portfolio:** $84,522.90 equity | **Cash:** $34,449.11 (40.8%) | **Deployed stocks:** ~$14,513 (17.2%) | **Trades this week (Mon Dec 8):** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. **LLY trailing stop ca4aa232 auto-trailed up today:** HWM $1,438.34 → $1,451.26, stop $1,294.506 → $1,306.13 (updated 2026-12-08T14:41 UTC).
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live | P&L% | Floor | Buffer | Status |
+|--------|-------|------|------|-------|--------|--------|
+| LLY | $1,414.10 | $1,446.11 | +2.26% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | — | HOLD ✓ |
+| WFC | $78.38 | $79.355 | +1.24% | $72.89 (-7% floor) | +$6.47 | HOLD ✓ |
+| JPM | $328.17 | $313.345 | −4.52% | $305.20 (-7% floor) | +$8.14 | HOLD ⚠️ |
+
+### Execution Status
+- Orders placed: 0 (NO TRADES)
+
+### Decision — NO NEW ENTRIES
+1. VIX 23.26 — gate CLOSED (>20)
+2. FOMC Dec 9 (tomorrow): 25bp hike expected — binary event
+3. CPI Dec 10 (Thu): second binary back-to-back
+4. Dec 12 blackout (Rule 16): only 3 trading sessions remain (Dec 8, 9, 10)
+5. Dec 7 S&P −1.02%; NVDA −5.72%, TSLA −10.36% (company-specific); broad risk-off
+
+### Stop Tightening Check
+- LLY +2.26% — not at +15% threshold ($1,626.22). Trail stop active, auto-trailed to HWM $1,451.26. No manual action needed.
+- WFC/JPM: fractional dust, no GTC stop possible.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,446.11 | +2.26% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $79.355 | +1.24% | none (fractional) | HOLD |
+| 3 | JPM | 0.620 frac | $328.17 | $313.345 | −4.52% | none (fractional) | HOLD ⚠️ |
+
+- Trades this week: 0/7
+- Phase P&L: ~−$15,477 (−15.48% vs $100K start)
+- VIX gate: CLOSED (23.26)
+- Watch JPM: cut if ≤ $305.20 (buffer $8.14, thinning)
+- Upcoming: FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
