@@ -16066,3 +16066,49 @@ CLEAN — no discrepancies. **LLY trailing stop ca4aa232 auto-trailed up today:*
 - VIX gate: CLOSED (23.26)
 - Watch JPM: cut if ≤ $305.20 (buffer $8.14, thinning)
 - Upcoming: FOMC Dec 9 ⚠️ | CPI Dec 10 ⚠️ | Blackout Dec 12
+
+---
+
+## 2026-12-09 - Market-Open Session
+
+**Portfolio:** $86,251.61 equity | **Cash:** $34,449.11 (39.9%) | **Deployed stocks:** ~$14,169 (16.4%) | **Trades this week (Mon Dec 7):** 0/7
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM $1,451.26, stop $1,306.13.
+
+### Step 1b — Live Price Re-verification (9:31 AM ET, positions API)
+| Ticker | Entry | Live | P&L% | Floor | Buffer | Status |
+|--------|-------|------|------|-------|--------|--------|
+| LLY | $1,414.10 | $1,411.36 | −0.19% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | $105.23 | HOLD ✓ |
+| WFC | $78.38 | $79.50 | +1.43% | $72.89 (−7% floor) | $6.61 | HOLD ✓ |
+| JPM | $328.17 | $311.50 | −5.09% | $305.20 (−7% floor) | $6.30 | HOLD ⚠️ |
+
+### Execution Status
+- Orders placed: 0 (NO TRADES)
+
+### Decision — NO NEW ENTRIES
+1. VIX 22.94 — gate CLOSED (>20)
+2. FOMC Dec 9 at 2:00 PM ET — 25bp hike binary (dot plot risk: Dec 2022 analog −2.5–3.9%)
+3. CPI Dec 10 — second binary back-to-back tomorrow
+4. Dec 12 blackout (Rule 16) — only 2 trading sessions remain after today
+5. Futures −0.59% SPX / −1.04% NQ premarket risk-off; FOMC sell-the-news pattern established
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,411.36 | −0.19% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $79.50 | +1.43% | none (fractional) | HOLD |
+| 3 | JPM | 0.620 frac | $328.17 | $311.50 | −5.09% | none (fractional) | HOLD ⚠️ |
+
+- Trades this week: 0/7
+- Phase P&L: ~−$13,748 (+$1,729 vs yesterday; equity $86,251.61 vs $84,522.90)
+- VIX gate: CLOSED (22.94)
+- Watch JPM: CUT if ≤ $305.20 (buffer $6.30, 2.0% from live price — FOMC sell-the-news risk elevated)
+- FOMC at 2:00 PM ET — monitor all positions post-announcement; Chair Warsh presser 2:30 PM
