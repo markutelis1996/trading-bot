@@ -17367,3 +17367,129 @@ If VIX drops below 20 post-FOMC/CPI:
 ### Decision
 **HOLD — no trades today.** VIX gate closed (22.90). Event cluster makes new entries inadvisable regardless. Hold all three positions through FOMC/CPI week. Monitor JPM for -7% cut signal.
 
+---
+
+## 2026-12-09 - Pre-market Research
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM $1,451.26, stop $1,306.13.
+
+### Account Snapshot
+- Portfolio equity: $85,792
+- Cash: $34,449.11
+- Long MV (stocks only): ~$14,326 (LLY $14,085 + WFC $49 + JPM $192)
+- Stocks deployed: ~16.7% of equity
+- Phase P&L: ~−$14,208 (−14.21% vs $100K start)
+- Buying power (Reg T): $83,224.67
+- Day trades used: 0/3
+- Trades this week: 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | $82.04 (−0.28%) | Pulled back from Dec 1 $86; FOMC day |
+| Brent crude | $90.34 (−0.47%) | Firm; Middle East tanker risk persists |
+| S&P 500 futures | 7,218.50 (−0.59%) | Risk-off ahead of Fed; below 200-day SPY |
+| Nasdaq 100 futures | 26,436.50 (−1.04%) | Chip stocks weak again overnight |
+| VIX | ~22.94 (+5.04% premarket) | ⚠️ GATE CLOSED (>20); Dec 8 close 21.83 |
+| 10Y yield | 4.98% | Approaching 5% again |
+
+**FOMC today (Dec 9, 2:00 PM ET):**
+- 25bp hike to 4.00–4.25% priced at 95%+ probability
+- KEY RISK: DOT PLOT showing more 2027 hikes than expected → S&P sold off 2.5% next day Dec 2022, 3.9% year-end; this setup "rhymes with 2018/2022" (jorgai.com)
+- Chair Warsh press conference 2:30 PM ET
+- NVIDIA filed delayed 10-Q this morning → uncertainty resolved
+
+**Earnings today:**
+- BMO: CHWY, CPB (small-cap; not market-moving)
+- AMC: AVGO (Q4 FY2026; guided $34.8B rev / $21.7B AI semi revenue — AI demand litmus test) + ADBE (AI monetization read)
+- Tomorrow AMC: COST
+
+**Tomorrow Dec 10:** CPI Nov — second binary event back-to-back
+
+### Live Quotes (Alpaca AH Dec 8 — wide spreads; using regular-session proxy prices)
+| Ticker | Entry | AH Bid/Ask | Dec 8 Close (est) | P&L% | Stop Floor | Buffer | Status |
+|--------|-------|------------|-------------------|------|------------|--------|--------|
+| LLY | $1,414.10 | bp $1,357 / ap $1,501 | ~$1,427–$1,431 | +0.9–1.2% | $1,306.13 (trail, ca4aa232) | $121–$125 | HOLD ✓ |
+| WFC | $78.38 | bp $75.61 / ap $82.94 | ~$79.36 | +1.24% | $72.89 (−7% floor) | $6.47 | HOLD ✓ |
+| JPM | $328.17 | bp $292.69 / ap $325.76 | ~$313.35–$314.78 | −4.52% | $305.20 (−7% floor) | ~$8.15 | HOLD ⚠️ |
+
+Note: AH spreads are wide and unreliable. JPM Dec 7 close $314.78 per TradingKey; Dec 8 trade-log price $313.35. Declining trend — monitor closely.
+
+### Politician Signals (45-day window Oct 25 – Dec 9, $25K+ threshold)
+| Politician | Last Qualifying Buy | Trade Date | Days Old | Signal |
+|------------|---------------------|------------|----------|--------|
+| Pelosi | WBD sale Oct 7 (last filing) | Oct 7 | 63 days | **EXPIRED** (>45 days) |
+| McCaul | No new filing since Feb 12 | Feb 12 | 300+ days | **EXPIRED** |
+| Khanna | JNJ small buys to Nov 9 | Nov 9 | 30 days | <$25K minimum — **below threshold** |
+| Gottheimer | AMAT/small buys Oct 12–26 | Oct 26 | 44 days | Combined $3K–$45K = average <$25K — **below threshold** |
+| Tuberville | No qualifying buys | — | — | Nothing |
+| Mast | No qualifying buys | — | — | Nothing |
+
+**→ NO actionable politician signals.** Zero whitelist politicians with $25K+ confirmed buys within 45-day window.
+
+### Sector Momentum (YTD as of Dec 4, 2026)
+| Sector | YTD | Trend | Note |
+|--------|-----|-------|------|
+| Energy (XLE) | +43.5% | ★★★ | #1 YTD but −11.3% in Nov; WTI $82 from $95 peak |
+| Consumer Staples (XLP) | +21.5% | ★★ | Defensive rotation |
+| Health Care (XLV) | +18.5% | ★★ | Strong; LLY driving; Innovation Day catalysts confirmed |
+| Materials (XLB) | +13.4% | ★ | Solid |
+| Info Tech (XLK) | +11.7% | ↓ | NVDA −16% from peak; chip weakness; recovering |
+| Financials (XLF) | +4.3% | — | Weakest; Sep hike = sell-the-news (JPM −1%, WFC −3%) |
+
+### LLY — Innovation Day (Dec 7) Results
+- Retatrutide TRIUMPH-5: **beat Zepbound** in phase III head-to-head on weight loss (28.3%) ✓
+- $30B share buyback authorized ✓
+- Quarterly dividend raised 15% ($1.73 → $1.99/share) ✓
+- Monthly obesity drug brenipatide previewed (once-monthly dosing pipeline) ✓
+- Foundayo oral GLP-1 approved 2026 and generating prescription revenue ✓
+- BofA Buy PT $1,600 maintained; Guggenheim Buy PT $1,553 maintained
+- Dec 9 intraday (Robinhood): $1,421.77–$1,451.26, ~$1,431. HWM still $1,451.26 → trail stop auto-holds at $1,306.13
+- Thesis: STRONGLY INTACT and reinforced by Innovation Day. No action needed.
+
+### JPM — ⚠️ HIGH ALERT
+- Dec 7 close $314.78 (−0.97%), Dec 8 ~$313.35 — declining trend
+- TradingKey: "Critical support $309.48. Daily close below → opens $292.95"
+- Our −7% cut floor: $305.20. Buffer from Dec 8 close: ~$8.15
+- CFO Jeremy Barnum speaks at Goldman Sachs Financial Services Conference today 10:00 AM ET
+- After Sep 2026 hike: JPM fell 1% (hike sell-the-news pattern already established)
+- Futures −0.59% SPX / −1.04% NQ premarket → additional pressure on financials
+- **If JPM closes or trades ≤$305.20 intraday: MANUAL CUT (hard rule)**
+- Wells Fargo analyst maintained Overweight but trimmed PT to $385 from $390 (Dec 8)
+- Thesis: intact but price pressure is real; no cut yet, monitor at market-open session
+
+### Trade Ideas
+**NO NEW TRADE IDEAS** — multiple hard blockers:
+1. VIX 22.94 → gate CLOSED (>20)
+2. FOMC 2:00 PM ET binary event (dot plot risk)
+3. CPI Dec 10 — second binary tomorrow
+4. Dec 12 blackout (only 2 more trading sessions after today: Dec 10 and Dec 11)
+5. Futures −0.59% / −1.04% premarket risk-off tone
+6. AVGO/ADBE earnings AMC today → AI sector binary; never enter ahead of AMC earnings
+
+Watchlist for Dec 11 (last entry window before blackout) **if** VIX drops below 20 post-FOMC/CPI:
+- AVGO: if tonight's earnings confirm AI semi demand intact + VIX drops → AI demand restored → potential Dec 11 entry for NVDA/AVGO/semi proxy; evaluate with live quotes at that time only
+- LLY add: Innovation Day massively positive; if VIX permits and position still at 16.5% equity, could add small tranche Dec 11 — requires VIX < 20 AND no JPM cut action eating cash
+
+### Risk Factors
+1. **DOT PLOT (2:00 PM ET):** More 2027 hikes than expected → Dec 2022 analog: S&P −2.5% next day, −3.9% into year-end
+2. **JPM $305.20 cut trigger:** Buffer $8.15, ~2.6% from close; premarket futures −0.59% + financials sell-the-news = elevated risk of breach
+3. **Chip stock contagion:** NVDA −16% from peak, delayed 10-Q (now filed); AVGO earnings tonight = make-or-break for AI trade
+4. **Dec 12 blackout:** Even best-case post-FOMC VIX drop leaves only Dec 10–11 for new entries
+5. **CPI Dec 10:** Second binary event immediately after FOMC = no reprieve even on clean FOMC
+6. **WTI pullback:** −20.9% in November; energy sector losing YTD leadership momentum
+
+### Decision
+- **LLY: HOLD** — Innovation Day catalysts outstanding; trail stop ca4aa232 active ($1,306.13, HWM $1,451.26); thesis strongly intact; no action
+- **WFC: HOLD** — +1.24% unrealized; NII tailwind from rate hike; fractional dust; no action
+- **JPM: HOLD — HIGH ALERT** — Buffer $8.15 above −7% cut floor; CUT MANUALLY if ≤$305.20 intraday (no GTC stop on fractional). Watch 10:00 AM CFO conference for guidance color.
+- **New entries: NONE** — VIX gate closed, FOMC binary, CPI binary, Dec 12 blackout imminent
+
