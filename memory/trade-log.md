@@ -16112,3 +16112,18 @@ CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM $1,451.26, st
 - VIX gate: CLOSED (22.94)
 - Watch JPM: CUT if ≤ $305.20 (buffer $6.30, 2.0% from live price — FOMC sell-the-news risk elevated)
 - FOMC at 2:00 PM ET — monitor all positions post-announcement; Chair Warsh presser 2:30 PM
+
+---
+
+### Dec 09 - EOD Snapshot (Day 171, Wednesday)
+**Portfolio:** $86,532 | **Cash:** $34,449 (39.8%) | **Day P&L:** +$1,801 (+2.13%) | **Phase P&L:** −$13,468 (−13.47%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 9.867 | $1,414.10 | $1,407.56 | −$16.54 (−1.16%) | −$64.53 (−0.46%) | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) |
+| WFC | 0.619 frac | $78.38 | $79.35 | −$0.05 (−0.06%) | +$0.60 (+1.24%) | none (fractional) |
+| JPM | 0.620 frac | $328.17 | $312.69 | +$1.16 (+0.37%) | −$9.59 (−4.72%) | none (fractional) |
+
+**Crypto DCA sleeve (read-only):** BTC $17,469 (+6.64%), ETH $9,361 (+6.17%), SOL $5,770 (+4.58%), LINK $5,351 (+1.48%) — total MV ~$37,951.
+
+**Notes:** FOMC day — equity gained +$1,801 (+2.13%) driven almost entirely by crypto DCA sleeve rally (+$1,963 intraday: BTC +6.64%, ETH +6.17%, SOL +4.58%, LINK +1.48%); stock positions net −$163 (LLY −$163 intraday, WFC/JPM negligible). LLY trail stop ca4aa232 intact (HWM $1,451.26, floor $1,306.13); well above cut trigger. JPM −4.72% unrealized — buffer $7.49 above −7% cut floor ($305.20); CPI Dec 10 tomorrow is binary risk for JPM. No trades today; 0/7 weekly cap used. Dec 12 blackout (Rule 16) — only Dec 10 session remaining before blackout. Phase P&L −$13,468 (−13.47%).
