@@ -17493,3 +17493,95 @@ Watchlist for Dec 11 (last entry window before blackout) **if** VIX drops below 
 - **JPM: HOLD — HIGH ALERT** — Buffer $8.15 above −7% cut floor; CUT MANUALLY if ≤$305.20 intraday (no GTC stop on fractional). Watch 10:00 AM CFO conference for guidance color.
 - **New entries: NONE** — VIX gate closed, FOMC binary, CPI binary, Dec 12 blackout imminent
 
+
+---
+
+## 2026-12-11 - Pre-market Research
+
+### Reconciliation
+| Ticker | Log Qty | Broker Qty | P&L% | Status |
+|--------|---------|------------|------|--------|
+| LLY | 9.867 | 9.867498 | -3.29% ($1,367.45 vs entry $1,414.10) | ✓ HOLD |
+| WFC | 0.619 frac | 0.618780 | -1.75% ($77.01 vs entry $78.38) | ✓ HOLD (dust) |
+| JPM | 0.620 frac | 0.619794 | **-7.63%** ($303.11 vs entry $328.17) | ⚠️ **CUT AT OPEN** |
+
+**JPM DISCREPANCY:** Dec 10 close $303.11 is below -7% cut threshold $305.20. Rule triggered Dec 10 (CPI day). **CUT JPM at Dec 11 market open.**
+
+LLY trailing stop ca4aa232: HWM $1,451.26 → stop $1,306.13. Current $1,367.45 = 4.5% above stop. No stop-outs overnight. Clean otherwise.
+
+### Account Snapshot
+- Portfolio equity: $83,985 (down from $86,532 Dec 09 EOD)
+- Cash: $34,449 (41.0%)
+- Deployed stocks: ~$13,728 (LLY $13,493 + fractionals $235)
+- Deployed crypto (DCA sleeve, read-only): ~$35,793 (BTC $16,262 + ETH $9,061 + SOL $5,349 + LINK $5,123)
+- Day trades used: 0/3
+- Phase P&L: ~−$16,015 (−16.0% vs $100K start)
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | $80.09 | -2.22% today; 5th consecutive weekly inventory build (EIA +2.36M bbls); ample supply |
+| Brent crude | $88.34 | -2.04% today; down 7.8% past month; 52-week range $55→$150; oil bearish |
+| S&P 500 futures | ~7,326 (+0.29%) | Mild risk-on pre-market; S&P Dec 1 close was 7,275; YTD +1.84% |
+| VIX | **27.16** (WSJ, 3:28 AM CST) | **GATE CLOSED** (>20); elevated; up from 20.73 Dec 9 |
+| 10Y yield | ~5.01-5.06% | Elevated; floor from AI capex + fiscal deficit |
+| Gold | ~$3,782 | +0.81% 7-day; inflation hedge bid |
+
+**Nov CPI (released Dec 10):** 3.7% YoY — in-line with 3.7% forecast. Monthly -0.1% (slight decline on cheaper fuel). Benign/neutral. No new rate catalyst from CPI.
+
+**FOMC (Dec 9):** 25bp hike to 4.00-4.25% target — widely expected; non-event. Chair Warsh presser was uneventful.
+
+**Today's events (Dec 11):**
+1. Government shutdown deadline (9:00 AM) — broad uncertainty if funding expires
+2. Nasdaq-100 annual reconstitution results released after close — Anthropic (ANT) confirmed joining Dec 21
+3. Fed blackout period ENDS today (9:00 AM) — FOMC officials may speak
+4. **FOMC/CPI binary risk now cleared** — market digesting rate hike
+
+**LLY catalyst this week:** Final Phase 3 overall survival data for Inluriyo (oncology) potentially reported — positive LLY catalyst if data strong.
+
+### Politician Signals
+Per gemral.com tracker (this week):
+| Ticker | Politicians | Signal Level | Note |
+|--------|------------|--------------|------|
+| NVDA | Pelosi + Gottheimer (est. $1-5M combined) | ⭐⭐ PRIMARY candidate | 2 whitelisted politicians; AI demand thesis; **VIX gate closed → no entry today** |
+| AVGO | Pelosi + Ro Khanna (est. $500K-1M combined) | ⭐⭐ PRIMARY candidate | 2 whitelisted; AI ASIC thesis; **VIX gate closed** |
+| LMT | Tuberville ($100K-250K) | 🔵 SECONDARY | Defense thesis; 1 politician; track only |
+
+Disclosure lag caveat: 30-45 days. Data not confirmed from official Capitol Trades filings within last 45 days. Treat as directional signal only.
+
+**Last confirmed trade (Capitol Trades):** Pelosi INTC buy $500K-1M at $92.32 (disclosed Aug 24, traded Jul 24, 2026). Stale — >4 months ago.
+
+### Live Quotes (pre-market)
+| Ticker | Live Quote | Entry | P&L% | Stop | Action |
+|--------|-----------|-------|------|------|--------|
+| LLY | bid $1,300.67 / ask $1,440.86 (AH wide; last $1,367.45) | $1,414.10 | -3.29% | $1,306.13 (10% trail ca4aa232) | HOLD |
+| JPM | bid $293.45 / ask $319.39 (AH wide; last $303.11) | $328.17 | -7.63% | -7% floor $305.20 (no GTC) | **CUT AT OPEN** |
+| WFC | n/a (fractional dust) | $78.38 | -1.75% | none | HOLD dust |
+
+Note: LLY and JPM AH quotes are extremely wide (AH, Dec 10 21:00 ET). Position API prices used for P&L.
+
+### Trade Ideas
+**VIX gate CLOSED (27.16 > 20) → NO new entries today.**
+
+Watchlist for when VIX normalizes (<20):
+1. **NVDA** — Pelosi + Gottheimer both buying (2 whitelisted politicians). AI inference demand + upcoming Blackwell ramp. Entry ~$220-230 on VIX normalization. 10% trail, 15% position.
+2. **AVGO** — Pelosi + Ro Khanna both buying. AI ASIC/hyperscaler demand. Entry ~$190-200 area on VIX normalization.
+
+(No live quotes fetched for watchlist — VIX gate prevents entry; would verify via alpaca.sh quote before any entry.)
+
+### Risk Factors
+- VIX 27.16 — elevated; volatility regime shifted post-FOMC/CPI week
+- LLY near Dec challenge close — Dec 12 Rule 16 blackout (today Dec 11 = last trading session before blackout weekend)
+- JPM -7.63%: cut required; small position (0.620 fractional, MV ~$188) — minimal impact
+- Govt shutdown risk today (9:00 AM deadline)
+- LLY stop $1,306.13 is 4.5% below current price — thin cushion with VIX at 27
+
+### Decision
+**ACTION: CUT JPM at open.** -7% rule triggered Dec 10 close. Expected realized P&L: 0.620 × ($303.11 - $328.17) = ~-$15.54. Negligible impact.
+
+**HOLD LLY** — thesis intact (GLP-1 leadership, Foundayo revenue, $30B buyback, analyst PTs $1,600-1,750; upcoming Inluriyo OS data = positive catalyst potential). Stop $1,306.13 provides protection. No action on stop unless LLY approaches $1,306.
+
+**HOLD WFC** — dust position, no stop, hold to close.
+
+**NO new entries** — VIX gate closed. Dec 12 blackout starts tomorrow (last session today).
+
