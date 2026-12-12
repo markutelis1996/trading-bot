@@ -16127,3 +16127,63 @@ CLEAN — no discrepancies. LLY trailing stop ca4aa232 active; HWM $1,451.26, st
 **Crypto DCA sleeve (read-only):** BTC $17,469 (+6.64%), ETH $9,361 (+6.17%), SOL $5,770 (+4.58%), LINK $5,351 (+1.48%) — total MV ~$37,951.
 
 **Notes:** FOMC day — equity gained +$1,801 (+2.13%) driven almost entirely by crypto DCA sleeve rally (+$1,963 intraday: BTC +6.64%, ETH +6.17%, SOL +4.58%, LINK +1.48%); stock positions net −$163 (LLY −$163 intraday, WFC/JPM negligible). LLY trail stop ca4aa232 intact (HWM $1,451.26, floor $1,306.13); well above cut trigger. JPM −4.72% unrealized — buffer $7.49 above −7% cut floor ($305.20); CPI Dec 10 tomorrow is binary risk for JPM. No trades today; 0/7 weekly cap used. Dec 12 blackout (Rule 16) — only Dec 10 session remaining before blackout. Phase P&L −$13,468 (−13.47%).
+
+---
+
+## 2026-12-12 - Reconciliation
+
+| Ticker | Log Qty | Broker Qty | Suspected Cause | Realized P&L |
+|--------|---------|------------|-----------------|--------------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding | — |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding | — |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding — NOTE: Dec 11 research flagged -7.63% cut trigger; market-open Dec 11 session appears not to have run; JPM still live at -7.7% → CUT MIDDAY Dec 12 | pending fill |
+
+CLEAN — all qtys match. No silent stop-outs. LLY trailing stop ca4aa232 active (HWM $1,451.26, floor $1,306.13).
+
+---
+
+## 2026-12-12 - Midday Scan
+
+**Portfolio:** ~$84,XXX equity | **Cash:** ~$34,449 | **Deployed stocks:** ~$14,XXX | **Deployed crypto (DCA):** ~$36,317 | **Phase P&L:** ~−$15,XXX
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ → CUT (see below) |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no silent exits. Dec 11 market-open appears not to have run; JPM cut not executed Dec 11.
+
+### Step 3 — Cuts
+**JPM CUT — -7% rule triggered**
+- Broker unrealized_plpc: -0.077 (-7.7%)
+- Current price: $302.90 | Entry: $328.17 | Qty: 0.619794
+- Estimated realized P&L: 0.619794 × ($302.90 − $328.17) ≈ **−$15.66**
+- No GTC trailing stop to cancel (fractional, no stop existed)
+- Market order submitted: order ID d464305a | status: accepted | fills at market open
+- Note: -7% rule triggered at Dec 10 close ($303.11); execution delayed to Dec 12 midday due to missed Dec 11 cron session
+
+### Step 4 — Stop Tightening
+- **LLY**: −2.78% from entry — not near +15% tightening threshold ($1,626.22). No action.
+- **WFC**: Fractional dust, no GTC stop possible. No action.
+
+### Step 5 — Thesis Check
+- **LLY**: Price $1,374.86 | Entry $1,414.10 | Stop $1,306.13 (HWM $1,451.26) | -2.78% unrealized. Thesis INTACT (GLP-1 leadership, Foundayo revenue, Inluriyo OS data catalyst potential, $30B buyback, analyst PTs $1,600-1,750). VIX elevated (27.16) — stop provides protection; 5.0% cushion. HOLD.
+- **WFC**: $46.79 MV dust. No thesis review needed. HOLD.
+- **JPM**: Thesis broken — financials macro weakness; price continued below -7% floor. CUT per rule.
+
+### Step 6 — Intraday Research
+- Perplexity unavailable (key not set). No sharp unexplained moves in LLY or WFC. JPM decline thesis-consistent; no additional research needed.
+
+### Open Positions (post-JPM-cut order)
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,374.86 | −2.78% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $75.61 | −3.53% | none (fractional) | HOLD dust |
+
+- Trades this week: 0/7
+- Dec 12 = Rule 16 blackout — NO new entries today
+- VIX gate: CLOSED (27.16 > 20)
+- Phase P&L: ~−$15,XXX (pending JPM fill + LLY live price)
