@@ -16187,3 +16187,54 @@ CLEAN — no silent exits. Dec 11 market-open appears not to have run; JPM cut n
 - Dec 12 = Rule 16 blackout — NO new entries today
 - VIX gate: CLOSED (27.16 > 20)
 - Phase P&L: ~−$15,XXX (pending JPM fill + LLY live price)
+
+---
+
+## 2026-12-12 - Market-Open Session (Saturday — Market CLOSED)
+
+**Portfolio:** $84,567.60 equity | **Cash:** $34,449.11 (40.7%) | **Deployed stocks:** ~$13,801 (16.3%) | **Deployed crypto (DCA sleeve):** ~$36,317 (43.0%)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.620 frac | 0.619794 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs or discrepancies since Dec 09 EOD. LLY trailing stop ca4aa232 active (HWM $1,451.26, floor $1,306.13).
+
+### Step 1b — Live Price Re-verification (Dec 11 close — market CLOSED, next open Dec 14)
+| Ticker | Entry | Last Close | P&L% | Floor | Buffer | Status |
+|--------|-------|-----------|------|-------|--------|--------|
+| LLY | $1,414.10 | $1,374.86 | −2.77% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | $68.73 | HOLD |
+| WFC | $78.38 | $75.61 | −3.53% | $72.89 (−7% floor) | $2.72 | HOLD (frac) |
+| JPM | $328.17 | $302.90 | **−7.70%** | $305.20 (−7% floor) | **−$2.30** | ⚠️ **CUT REQUIRED AT DEC 14 OPEN** |
+
+### Execution Status
+- Orders placed: 0 (MARKET CLOSED — Saturday Dec 12)
+
+### Decision — NO TRADES
+1. **Market closed** — Saturday; next open Mon Dec 14 at 9:30 AM ET
+2. **Dec 12 Rule 16 blackout** — no new entries Dec 12+ regardless
+3. **VIX gate CLOSED** (27.16 on Dec 11) — no new entries even if market were open
+
+### ⚠️ JPM CUT QUEUED FOR DEC 14 OPEN
+- -7% cut rule triggered: entry $328.17 × 0.93 = $305.20 floor; Dec 11 close $302.90 = **−$2.30 below floor**
+- Position: 0.619794 fractional shares, MV ~$188 — tiny dust position
+- Action required at Dec 14 open: `bash scripts/alpaca.sh order '{"symbol":"JPM","qty":"0.619794","side":"sell","type":"market","time_in_force":"day"}'`
+- Estimated loss: 0.619794 × ($302.90 - $328.17) ≈ **−$15.65** (negligible)
+- Do NOT let this sit past Dec 14 open — rule is strict
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,374.86 | −2.77% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $75.61 | −3.53% | none (fractional) | HOLD |
+| 3 | JPM | 0.619 frac | $328.17 | $302.90 | **−7.70%** | none | ⚠️ CUT AT DEC 14 OPEN |
+
+- Trades this week (Dec 7–12): 0/7
+- Phase P&L: ~−$15,432 (−15.43%)
+- VIX gate: CLOSED (27.16 on Dec 11)
+- Dec 12 Rule 16 blackout: NO NEW ENTRIES
+- Crypto DCA sleeve (read-only): BTC $16,546, ETH $9,113, SOL $5,406, LINK $5,252 — total ~$36,317

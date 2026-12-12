@@ -2131,3 +2131,80 @@ Crypto sleeve (all unrealized losses vs cost basis):
 
 ---
 
+## Week ending 2026-12-12
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $86,286.25 (Dec 4 close) |
+| Ending portfolio | $84,567.60 (Dec 12 live, Alpaca API) |
+| Week return | −$1,718.65 (−1.99%) |
+| S&P 500 week | −3.16% (7,297→7,066; Dec 8–11 data; Dec 12 intraday pending) |
+| Bot vs S&P | +1.17% outperformance |
+| Trades | 0 new (W:0 / L:0 / open:3) |
+| Win rate | N/A (no closed trades) |
+| Best trade | LLY −2.78% unrealized (least bad) |
+| Worst trade | JPM −7.68% unrealized ⚠️ RULE VIOLATION — cut not executed Dec 11 |
+| Profit factor | N/A (no closed trades) |
+| Phase P&L | −$15,432.40 (−15.43% vs $100K start) |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Shares | Entry | Close (Dec 11) | Unrealized | Stop | HWM |
+|--------|--------|-------|----------------|------------|------|-----|
+| LLY | 9.867 (9 int + 0.867 frac) | $1,414.10 | $1,374.86 | −$387.20 (−2.78%) | $1,306.13 (10% trail ca4aa232) | $1,451.26 |
+| JPM | 0.620 frac | $328.17 | $302.90 | −$15.66 (−7.68%) ⚠️ | none (fractional) | — |
+| WFC | 0.619 frac | $78.38 | $75.61 | −$1.71 (−3.53%) | none (fractional) | — |
+
+Stock deployed: $13,801 / $84,568 = 16.3% | Cash $34,449 (40.7%) | Crypto DCA sleeve ~$36,318 (43.0%) — UNTOUCHABLE
+
+Crypto sleeve (all unrealized losses vs cost basis):
+- BTC: $16,546 MV vs $24,608 cost (−32.8%); DCA continues
+- ETH: $9,113 MV vs $13,492 cost (−32.5%)
+- SOL: $5,406 MV vs $8,395 cost (−35.6%)
+- LINK: $5,252 MV vs $7,593 cost (−30.8%)
+
+### What Worked
+- Relative outperformance +1.17% vs S&P (−1.99% bot vs −3.16% S&P): crypto sleeve stabilized, stocks declined less than market
+- VIX gate correctly blocked all new entries (22.94–27.16 all week); avoided adding into FOMC/CPI binary risk cluster
+- LLY trailing stop ca4aa232 auto-trailed to HWM $1,451.26 / floor $1,306.13 — protecting downside; GLP-1 thesis intact despite LLY pullback post-FOMC
+- Dec 12 Rule 16 blackout correctly identified and respected; no forced entries in final pre-blackout sessions
+- FOMC Dec 9 (25bp hike) + CPI Dec 10 (3.7% in-line, benign) both passed without stop-outs; positions held through binary risk events cleanly
+
+### What Didn't Work
+- JPM −7.68%: cut rule triggered Dec 10 close ($303.11 < $305.20 floor), **CUT NOT EXECUTED on Dec 11** — rule violation; small MV ($188) but rules apply regardless of size
+- LLY −2.78%: pullback from HWM $1,451 to $1,375 on FOMC/rate pressure; Dec 7 Innovation Day catalyst did not sustain the move; still above stop, thesis intact but thesis hasn't paid out
+- Portfolio phase P&L deepened: −13.71% → −15.43% (−$1,719 more in the hole)
+- Dec 12 blackout eliminates all new entry opportunity until Jan 2027; Dec 23 Q4 year-end blackout extends the lockout; effectively ~6 weeks of no new entries
+- VIX elevated all week (22–27 range): inability to enter NVDA / AVGO despite 2× whitelisted politician signals (Pelosi + Gottheimer NVDA; Pelosi + Khanna AVGO); missed setups
+
+### Key Lessons
+- **Rule violations must be logged and actioned same session they trigger**: JPM −7% cut triggered Dec 10 close, not executed Dec 11 — the rule is mechanical and size-independent; a $188 position with a violated rule is the same failure as a $14,000 position; must have a failsafe to CUT at open if threshold breached the prior close
+- **FOMC/CPI week creates VIX spike that traps valid setups**: both NVDA and AVGO had 2× whitelist politician signals this week but VIX (22–27) blocked entry the entire window; next time this pattern appears, use pre-event entry before VIX spikes (if entry criteria met before FOMC week begins)
+- **Dec 12 → Jan 2027 lockout is now real**: combined Rule 16 (Dec 12) + Q4 year-end blackout (Dec 23–31) + no-entry in pre-blackout zone means portfolio will hold current positions with no new entries for ~3.5 weeks; LLY is the only meaningful position; plan for Jan 2 as first possible new entry date
+- **Outperformance of +1.17% while down −1.99%**: a negative but relatively good week — holding cash and limiting stock deployment meant the broader market selloff hurt less; this is the value of the VIX gate even though it's also costing opportunity
+
+### Adjustments for Next Week (Dec 14–18 → all pre-blackout / lockout)
+- **NO NEW ENTRIES**: Dec 12 Rule 16 blackout in effect; next clean entry window is Jan 2, 2027 at earliest (after Q4 year-end blackout clears Jan 1)
+- **CUT JPM immediately**: Rule already triggered Dec 10. CUT on first available session (Dec 15 open if Dec 12 today has no session, else today). Realized P&L: 0.620 × ($302.90 − $328.17) ≈ −$15.67. Log as RECONCILED.
+- **LLY**: Hold. Stop $1,306.13 provides 5.0% buffer from $1,374.86. Thesis intact (GLP-1 dominance, Foundayo revenue, $30B buyback, analyst PTs $1,600–1,750). Do not manually tighten — high-vol healthcare, ATR likely >4%.
+- **WFC**: Hold dust position. No stop, no meaningful MV ($46). Carry to end of year.
+- **Jan 2027 watchlist**: NVDA (Pelosi + Gottheimer 2× whitelist, AI inference), AVGO (Pelosi + Khanna 2× whitelist, AI ASIC), LMT (Tuberville 1× whitelist, defense). Re-verify 45-day windows in first Jan session.
+- **VIX normalization watch**: Target <20 for Jan entries. If VIX opens Jan 2 above 20 → wait; do not force deployment just because the blackout lifted.
+
+### Overall Grade: C
+- −1.99% week but +1.17% vs S&P (outperformed a down market) ✓
+- Phase P&L −15.43%, deepening from −13.71% ✗
+- 0 new trades — VIX gate correctly blocked all entries ✓
+- JPM −7% rule triggered Dec 10, NOT cut Dec 11 — rule violation ✗
+- LLY stop auto-trailing correctly; thesis intact ✓
+- No options, crypto UNTOUCHED, no stop moved down ✓
+- Dec 12 blackout correctly identified; no forced entries ✓
+- 3.5-week entry lockout ahead: no path to improvement until Jan 2027 ✗
+
+---
+
