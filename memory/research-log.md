@@ -17585,3 +17585,104 @@ Watchlist for when VIX normalizes (<20):
 
 **NO new entries** — VIX gate closed. Dec 12 blackout starts tomorrow (last session today).
 
+---
+
+## 2026-12-14 - Pre-market Research
+
+### Reconciliation (STEP 0)
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867499 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| JPM | 0.619 frac (queued CUT) | 0.619794 | ✓ sell order d464305a DAY accepted — will fill at today's open |
+| Crypto (BTC/ETH/SOL/LINK "/") | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no unplanned discrepancies. No overnight stops triggered. JPM sell order (d464305a, qty 0.619794, market DAY) expires 2026-12-14T21:00Z; will fill at today's open.
+
+### Account Snapshot
+- Equity: $84,197.37
+- Cash: $34,449.11
+- Long MV: $49,748.26 (stocks ~$13,836 + crypto ~$35,924)
+- RegT buying power: $82,722.48
+- Daytrade count: 0/3
+- Phase P&L: ~−$15,803 (−15.8%)
+
+### Open Stock Positions (live as of Dec 11 close)
+| Ticker | Shares | Entry | Dec 11 Close | P&L% | Stop (GTC) | HWM | Status |
+|--------|--------|-------|-------------|------|-----------|-----|--------|
+| LLY | 9.867 | $1,414.10 | $1,374.17 | −2.82% | $1,306.13 (ca4aa232, 10% trail) | $1,451.26 | HOLD |
+| WFC | 0.619 frac | $78.38 | ~$75.61 | −3.53% | none (fractional) | — | HOLD dust |
+| JPM | 0.619 frac | $328.17 | $302.90 | −7.70% | none | — | ⚠️ CUT AT OPEN (order placed) |
+
+LLY AH bid was $1,297.70 (extremely thin AH, not representative). Regular Dec 11 close $1,374.17 is the operative price.
+LLY stop buffer: $1,374.17 − $1,306.13 = $68.04 (4.95%) — adequate.
+LLY -7% cut threshold: $1,414.10 × 0.93 = $1,315.11. Current $1,374.17 is well above. HOLD.
+
+### Market Context
+| Indicator | Level | Notes |
+|-----------|-------|-------|
+| Brent crude | $85.24 (+0.54%) | Recovering from -6% Friday plunge; Houthi threat/Saudi concerns |
+| WTI crude | $77.52 (+0.41%) | Recovering after -5.8% Friday; lowest since August |
+| S&P 500 futures | ~+0.55% (pre-open) | "Oracle reports today, Funding signed" — mild risk-on |
+| VIX (Dec 11 close) | 23.25 | Opened 27.37, closed 23.25 on Dec 11 (-11.4% session); **GATE CLOSED (>20)** |
+| Fed funds rate | 4.00–4.25% | Raised +25bps Dec 9 (Warsh); 2nd hike of 2026 |
+
+**Fed (Dec 9):** Warsh raised 25bps unanimously. Dot plot → median 2027 rate 4.625% = ~2 more hikes. Hawkish; markets sold off Dec 10: S&P −2.91%, Dow −3.13%, Nasdaq −3.03%.
+**CPI Nov:** 3.7% — above expectations; triggered hawkish dot-plot surprise.
+**Dec 14 economic calendar:** No major U.S. data today.
+**Key earnings this week:**
+- Today AMC: Oracle (ORCL) — AI cloud infrastructure, capex, contracted demand conversion
+- Thu Dec 18 AMC: Micron (MU) — consensus $37.95 EPS (vs $4.61 prior year); Q2 FY27 guidance key
+- Thu Dec 18 AMC: Nike (NKE) — $0.36 est vs $0.53 prior (turnaround read)
+
+**Sector momentum YTD (Dec 9/11):**
+1. Energy: +40.5% (pulled back 11% in Nov; recovering today with oil +0.5%)
+2. Consumer Staples: +20.9%
+3. Health Care: +20.6% ← LLY sector; LLY +29% YTD per MarketBeat
+4. Real Estate: +14.0%
+5. Industrials: +11.9%
+6. Info Tech: +8.0%
+7. Financials: +3.8% ← JPM/WFC sector (underperforming)
+8. Consumer Discretionary: −1.3%
+9. Communication Services: −8.8%
+
+### Politician Signals (45-day window: Oct 30 – Dec 14)
+- **Khanna**: Latest NVDA trade Sep 4, 2026 — 101 days ago, **outside window.** BE buys Oct 7 and Oct 13 (disclosed Nov 9) — 62 and 62 days ago, **outside 45-day window.**
+- **McCaul**: Latest qualifying buy MA May 18 ($15–50K) — outside window.
+- **Gottheimer**: MSFT Aug 14, 2026 — 122 days ago, outside window.
+- **Pelosi**: BE buys Jul 24–28 (disclosed Aug 24) — 143+ days ago, outside window.
+- **Tuberville, Mast**: No qualifying buys in window found.
+- **→ NO actionable politician signals this session.** All whitelist trades outside 45-day window.
+
+### Trade Ideas
+**VIX gate CLOSED (23.25 > 20) → NO new entries.**
+
+Watchlist for window Dec 14–16 ONLY (Rule 16 extension starts Dec 17 → no entries Dec 17+):
+1. **ORCL** — reports tonight AMC. If strong beat + raised cloud/AI guide, potential Mon/Tue setup. VIX would need to drop below 20 AND ORCL price verified live. Conditional only.
+2. **LLY add** — Healthcare #3 sector YTD, thesis intact, but no new entries while VIX gate closed.
+*(No live quotes fetched for watchlist — VIX gate prevents entry.)*
+
+### Rule Checks
+- LLY: −2.82% from entry → above −7% cut floor ($1,315.11) ✓ | stop ca4aa232 active, 4.95% buffer ✓
+- WFC: −3.53% fractional dust → above −7% floor ($72.89, current ~$75.61) ✓ | no stop (fractional)
+- JPM: −7.70% → sell order d464305a DAY active, fills today's open ✓
+- Trades this week (Dec 14 week): 0/7 (JPM fill is a close, not a new entry)
+- Rule 16 blackout: **Dec 14, 15, 16 = still open** | Extension starts Dec 17 | Formal blackout Dec 24–31
+- Deployment post-JPM fill: stocks ~$13,650 / equity ~$84,000 = ~16% (target 75–85%; VIX gate blocks)
+
+### Risk Factors
+1. VIX 23.25 — elevated; hawkish Fed + hot CPI regime change; volatility unlikely to drop below 20 before Dec 17 Rule 16 extension
+2. LLY near-term: market-wide multiple compression from higher rates (rich valuation forward P/E 27x); stop at $1,306.13 is 4.95% below current — monitor
+3. Micron earnings Thu Dec 18 — semis binary event; could cause broad tech volatility
+4. Rule 16 extension starts Dec 17 (3 sessions away) → effectively no new entries this quarter unless VIX drops materially in next 3 sessions
+5. Oil recovered today but Dec geopolitics (Houthi/Saudi) remain uncertain; XOM/energy sector not in portfolio
+
+### Decision
+**JPM: SELL at open** — d464305a sell order active (DAY, expires Dec 14 21:00Z). Will execute automatically. Estimated realized P&L: ~−$15.65.
+
+**LLY: HOLD** — GLP-1 leadership thesis intact (Retatriotide > Zepbound in head-to-head, $30B buyback, Foundayo Canadian approval). Stop $1,306.13 provides protection. No action unless price approaches $1,315.11 (-7% floor) or $1,306.13 (stop).
+
+**WFC: HOLD dust** — de minimis, no action.
+
+**NO new entries** — VIX gate closed (23.25 > 20). Rule 16 extension starts Dec 17. Effectively no new entries this quarter.
+
