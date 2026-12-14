@@ -16238,3 +16238,55 @@ CLEAN — no stop-outs or discrepancies since Dec 09 EOD. LLY trailing stop ca4a
 - VIX gate: CLOSED (27.16 on Dec 11)
 - Dec 12 Rule 16 blackout: NO NEW ENTRIES
 - Crypto DCA sleeve (read-only): BTC $16,546, ETH $9,113, SOL $5,406, LINK $5,252 — total ~$36,317
+- Dec 12 Rule 16 blackout: NO NEW ENTRIES
+
+---
+
+## 2026-12-14 - Reconciliation
+
+| Ticker | Log Qty | Broker Qty | Status | Cause |
+|--------|---------|------------|--------|-------|
+| LLY | 9.867 | 9.867498 | ✓ match | fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ match | fractional rounding |
+| JPM | 0.619 frac | 0 | SOLD | DAY order d464305a filled at open (placed Dec 12 midday, carried to Dec 14 first trading session) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE | |
+
+JPM fill price est: ~$304.11 (cash Δ $188.48 / 0.619794 shares) | Realized P&L: 0.619794 × ($304.11 − $328.17) ≈ **−$14.91**
+
+---
+
+## 2026-12-14 - Market-Open Session
+
+**Portfolio:** $83,466.08 equity | **Cash:** $34,637.59 (41.5%) | **Deployed stocks:** ~$13,498 (16.2%) | **Deployed crypto (DCA):** ~$35,191 (42.2%)
+
+### Execution Status
+- Alpaca API: LIVE
+- Orders placed: 0 (NO NEW TRADES)
+- JPM DAY sell order d464305a filled at open (carry-over from Dec 12) — position closed
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live (Dec 14 close) | P&L% | Stop Floor | Buffer | Status |
+|--------|-------|---------------------|------|-----------|--------|--------|
+| LLY | $1,414.10 | $1,363.30 | −3.57% | $1,306.13 (ca4aa232, HWM $1,451.26) | $57.17 (4.19%) | HOLD |
+| WFC | $78.38 | $74.09 | −5.47% | $72.89 (−7% floor) | $1.20 (1.62%) | HOLD dust ⚠️ thin |
+
+### Rule Checks
+- LLY: −3.57% < −7% cut floor ($1,315.11) ✓ | stop ca4aa232 active 4.19% buffer ✓
+- WFC: −5.47% > −7% floor ($72.89) ✓ — buffer thin (1.62%); monitor
+- VIX proxy (VXX close): ~$22-23 → VIX gate CLOSED (>20) → NO new entries
+- Rule 16 extension starts Dec 17 → effectively no new entries rest of quarter
+- Trades this week (Dec 14): 0/7 (JPM fill = close, not a new entry)
+
+### Watchlist (conditional — requires VIX <20)
+- ORCL AMC tonight: if strong beat + cloud/AI guide raise → potential Dec 15 setup (verify at pre-market)
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,363.30 | −3.57% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $74.09 | −5.47% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 14+): 0/7
+- Phase P&L: ~−$16,534 (−16.5%)
+- VIX gate: CLOSED
+- Rule 16 extension: starts Dec 17 → no new entries Dec 17+ this quarter
