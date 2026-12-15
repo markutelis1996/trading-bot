@@ -16314,3 +16314,15 @@ JPM fill price est: ~$304.11 (cash Δ $188.48 / 0.619794 shares) | Realized P&L:
 - **WFC**: −1.75% intraday; −5.22% from entry; thin buffer ($1.40, 1.89% above −7% cut floor $72.89); no thesis break — monitoring
 - VIX gate: CLOSED (VXX ~$22-23); Rule 16 extension Dec 17+ → no new entries rest of quarter
 
+---
+
+### Dec 14 - EOD Snapshot (Day 174, Monday)
+**Portfolio:** $82,676 | **Cash:** $34,638 (41.9%) | **Day P&L:** −$1,751 (−2.07%) | **Phase P&L:** −$17,325 (−17.32%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 9.867 | $1,414.10 | $1,371.00 | +$7.65 (+0.56%) | −$425 (−3.05%) | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) |
+| WFC | 0.619 frac | $78.38 | $73.96 | +$0.02 (+0.03%) | −$2.74 (−5.64%) | none (fractional dust) |
+
+**Notes:** JPM carry-over sell (d464305a) filled at Dec 14 open, realized −$14.91 (fractional dust). LLY recovered intraday to $1,371 (+0.56%), unrealized −3.05%; GTC trailing stop ca4aa232 active ($1,306.13, HWM $1,451.26, buffer 4.73%). WFC dust position −5.64% unrealized; thin buffer (~$1.07) above −7% cut floor ($72.89) — no stop (fractional). Crypto DCA sleeve declined on the day (BTC $15,733, ETH $8,614, SOL $5,155, LINK $4,959 = ~$34,461 total — untouchable); crypto weekend/intraday drop drove Day P&L −$1,751 (−2.07%) despite both stock positions gaining. Trades today: 0 new entries. VIX gate CLOSED (VXX ~$22-23). Rule 16 extension Dec 17 — no new entries rest of quarter. ORCL reports AMC tonight; assess Dec 15 pre-market only if beat + cloud guide AND VIX reopens (<20).
+
