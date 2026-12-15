@@ -16290,3 +16290,27 @@ JPM fill price est: ~$304.11 (cash Δ $188.48 / 0.619794 shares) | Realized P&L:
 - Phase P&L: ~−$16,534 (−16.5%)
 - VIX gate: CLOSED
 - Rule 16 extension: starts Dec 17 → no new entries Dec 17+ this quarter
+
+---
+
+## 2026-12-14 - Midday Scan
+
+**Portfolio:** ~$82,924 equity | **Cash:** $34,638 | **Positions:** 2 stocks | **Deployed stocks:** ~16.3%
+
+### Position Status
+| Ticker | Shares | Entry | Current | P&L% (entry) | Intraday | Stop | HWM | Status |
+|--------|--------|-------|---------|---------------|----------|------|-----|--------|
+| LLY | 9.867 | $1,414.10 | $1,365.61 | −3.43% | −0.67% | $1,306.13 (10% trail, ca4aa232) | $1,451.26 | HOLD |
+| WFC | 0.619 frac | $78.38 | $74.29 | −5.22% | −1.75% | none (fractional dust) | — | HOLD dust |
+
+### Actions
+- No cuts (LLY −3.43%, WFC −5.22% — both above −7% rule)
+- No stop tightening (no winners)
+- LLY trailing stop ca4aa232 confirmed active (stop $1,306.13, HWM $1,451.26)
+- WFC: fractional dust, no stop (too small for GTC trail)
+
+### Thesis Check
+- **LLY**: −0.67% intraday; no sharp move; GLP-1 / obesity drug thesis unchanged; buffer $59.48 (4.36%) above stop. INTACT
+- **WFC**: −1.75% intraday; −5.22% from entry; thin buffer ($1.40, 1.89% above −7% cut floor $72.89); no thesis break — monitoring
+- VIX gate: CLOSED (VXX ~$22-23); Rule 16 extension Dec 17+ → no new entries rest of quarter
+
