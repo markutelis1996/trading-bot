@@ -17686,3 +17686,88 @@ Watchlist for window Dec 14–16 ONLY (Rule 16 extension starts Dec 17 → no en
 
 **NO new entries** — VIX gate closed (23.25 > 20). Rule 16 extension starts Dec 17. Effectively no new entries this quarter.
 
+
+---
+
+## 2026-12-15 - Pre-market Research
+
+### Reconciliation (STEP 0)
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no unplanned discrepancies. No overnight stops triggered.
+LLY trailing stop ca4aa232 active (HWM $1,451.26, floor $1,306.13).
+⚠️ WFC: AH bid $70.42 (thin — no ask, bs=100). Regular close Dec 14: $73.96. -7% floor: $72.89. If WFC opens below $72.89 → CUT per rule (no exemption for dust).
+
+### Account Snapshot
+- Equity: $82,837.28 | Cash: $34,637.57
+- Long MV: $48,199.71 (stocks ~$13,564 + crypto ~$34,636)
+- RegT buying power: $82,838.69
+- Day trades used: 0/3
+- Phase P&L: ~−$17,163 (−17.2%)
+- Stocks deployed: ~16.4% (target 75–85%; VIX gate blocks all additions)
+
+### Open Stock Positions (Dec 14 regular close)
+| Ticker | Shares | Entry | Dec 14 Close | P&L% | Floor (−7%) | Stop (GTC) | HWM | Buffer | Status |
+|--------|--------|-------|-------------|------|------------|-----------|-----|--------|--------|
+| LLY | 9.867 | $1,414.10 | $1,371.00 | −3.05% | $1,315.11 | $1,306.13 (ca4aa232, 10% trail) | $1,451.26 | $55.89 (4.08%) | HOLD |
+| WFC | 0.619 frac | $78.38 | $73.96 | −5.63% | $72.89 | none (fractional) | — | $1.07 (1.45%) ⚠️ | MONITOR |
+
+### Market Context
+| Indicator | Level | Notes |
+|-----------|-------|-------|
+| S&P 500 futures | +0.6% premarket | Bounce after Dec 14 −1.15% (ORCL beat driven) |
+| Nasdaq futures | +0.6% premarket | Oracle-led tech bounce |
+| VIX (last: Dec 11) | 23.25 | Gate CLOSED (>20). Dec 14 mkt −1.15% → likely 24-26 today |
+| Brent crude | ~$84-$95 range | Pulled back from Oct $123 highs; most recent Dec data ~$95-101 range |
+| WTI crude | ~$77-$83 range | Barrons: $79.31; EIA Dec 1 avg $86.47 |
+| Fed funds rate | 4.00–4.25% | Raised +25bps Dec 9 (Warsh); 2nd 2026 hike; hawkish dot plot |
+| CPI Nov 2026 | 3.7% (Dec 10) | Well above 2% target; hawkish regime |
+| 10Y Treasury | ~5.0% | Elevated; squeezing growth multiples |
+
+**Today's economic release:**
+- **PPI Nov 2026 — 8:30 AM ET** (BINARY RISK — CPI was 3.7% on Dec 10; if PPI also hot → additional hawkish headwind; could spike VIX further)
+- Retail Sales: Dec 16 | GDP/PCE: Dec 23 | FOMC minutes: Dec 30
+
+**Key earnings context:**
+- **ORCL Q2 FY27 (Dec 14 AMC)**: STRONG BEAT — Rev $22.09B vs $21.32B est (+3.6% beat, nearly $1B above guidance); EPS adj $2.04 vs $1.89 est (+7.9% beat). Cloud IaaS +146% YoY to $10B. Premarket ORCL +1.88%. AI cloud infrastructure demand very strong.
+- **MU Q2 FY27**: Reports Thu Dec 18 AMC (est $37.95 EPS vs $4.61 prior). Watch for semis volatility Thu/Fri.
+
+### LLY Thesis Update (STRENGTHENED)
+- **Dec 11**: FDA approved Foundayo (orforglipron) for Type 2 Diabetes — NEW INDICATION expanding TAM beyond obesity
+- **Dec 7 Innovation Day**: Lilly targets 4 more obesity drug launches by 2030; retatrutide TRIUMPH-5 (25.7% weight loss vs 20.3% Zepbound) — outperforms own product; retatrutide FDA submission Q1 2027
+- FY2026 guidance raised to $85–87B
+- Analyst consensus PT ~$1,490 avg; B of A $1,600 target
+- **Thesis: SIGNIFICANTLY STRENGTHENED** since entry. T2D approval expands addressable market materially.
+- LLY AH ask $1,442 (thin; no reliable premarket price yet — use $1,371 Dec 14 close)
+
+### Politician Signals (45-day window Oct 31 – Dec 15; $25K+ threshold)
+- **Khanna**: 85 trades filed Dec 5-12 (NVDA, AMZN, AVGO among buys). Most individual sizes $1K–$15K — **below $25K minimum.** Most recent qualifying buys were Oct 7-13 (63-day lag, **outside window**). Many filings 764 days late (Nov 2024 trades). NOT actionable.
+- **Pelosi**: Most recent trades filed Jan 2026 (covering Dec 2025 activity) — well outside window. No new qualifying buys.
+- **Gottheimer**: Most recent filing Oct 8, 2026 (67 days ago from Dec 15) — **outside 45-day window.**
+- **Tuberville, McCaul, Mast**: No qualifying buys found in window.
+- **→ NO actionable politician signals this session.** All whitelist politicians outside 45-day window or below $25K threshold.
+
+### ORCL Trade Opportunity Assessment
+- Catalyst: STRONG beat (Rev +3.6%, EPS +7.9%, Cloud IaaS +146%)
+- Blocking factors: VIX gate CLOSED (>20); PPI binary risk at 8:30 AM; Rule 16 extension starts Dec 17
+- **SKIP** — VIX gate is a hard rule; no entry regardless of catalyst quality. Dec 15-16 are last 2 valid sessions before Rule 16 extension but gate prevents execution.
+
+### Risk Factors
+1. **PPI 8:30 AM ET** — if hot (follow-on from CPI 3.7%), adds hawkish pressure; could push VIX higher
+2. **WFC thin buffer** — $1.07 above −7% floor; AH bid was $70.42 (thin); monitor at open; CUT if opens <$72.89
+3. **VIX elevated** (~24-26) — multiple compression regime continues
+4. **MU Thu Dec 18** — semis binary event; could cause broad tech/healthcare sympathy volatility
+5. **Rule 16 extension Dec 17** — only 2 more sessions (Dec 15-16) of theoretical availability; then no new entries until Q1 2027
+
+### Decision
+**LLY: HOLD** — FDA T2D approval strengthens thesis materially. Stop $1,306.13 provides 4.08% buffer above −7% floor. No action.
+
+**WFC: MONITOR AT OPEN** — buffer only $1.07 above −7% cut floor ($72.89). AH bid was $70.42 (thin). If WFC opens below $72.89, execute market sell immediately per −7% rule. Dust position (~$46 MV), estimated loss ~$3.40.
+
+**ORCL: WATCHLIST ONLY** — Strong catalyst but VIX gate blocks entry. Skip today.
+
+**NO NEW ENTRIES** — VIX gate CLOSED (>20). Rule 16 extension starts Dec 17. No new entries this quarter.
