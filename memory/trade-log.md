@@ -16326,3 +16326,48 @@ JPM fill price est: ~$304.11 (cash Δ $188.48 / 0.619794 shares) | Realized P&L:
 
 **Notes:** JPM carry-over sell (d464305a) filled at Dec 14 open, realized −$14.91 (fractional dust). LLY recovered intraday to $1,371 (+0.56%), unrealized −3.05%; GTC trailing stop ca4aa232 active ($1,306.13, HWM $1,451.26, buffer 4.73%). WFC dust position −5.64% unrealized; thin buffer (~$1.07) above −7% cut floor ($72.89) — no stop (fractional). Crypto DCA sleeve declined on the day (BTC $15,733, ETH $8,614, SOL $5,155, LINK $4,959 = ~$34,461 total — untouchable); crypto weekend/intraday drop drove Day P&L −$1,751 (−2.07%) despite both stock positions gaining. Trades today: 0 new entries. VIX gate CLOSED (VXX ~$22-23). Rule 16 extension Dec 17 — no new entries rest of quarter. ORCL reports AMC tonight; assess Dec 15 pre-market only if beat + cloud guide AND VIX reopens (<20).
 
+
+## 2026-12-15 - Market-Open Session
+
+**Portfolio:** $82,784.15 equity | **Cash:** $34,637.57 (41.9%) | **Deployed stocks:** ~$13,329 (16.1%) | **Deployed crypto (DCA):** ~$34,817
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match |
+|--------|---------|------------|-------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no unplanned discrepancies. No overnight stops triggered. LLY trailing stop ca4aa232 confirmed active (stop $1,306.14, HWM $1,451.26).
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live | P&L% | Floor | Buffer | Status |
+|--------|-------|------|------|-------|--------|--------|
+| LLY | $1,414.10 | $1,346.14 | −4.81% | $1,306.13 (ca4aa232, 10% trail, HWM $1,451.26) | $40.01 (2.97%) | HOLD |
+| WFC | $78.38 | $73.56 | −6.15% | $72.89 (−7% floor) | $0.67 (0.91%) ⚠️ CRITICAL | HOLD dust |
+
+### Execution Status
+- Orders placed: 0 (NO TRADES)
+
+### Decision — NO NEW ENTRIES
+1. VIX gate CLOSED (>20; Dec 14 market −1.07% → est VIX 24-26) — hard rule blocks all entries
+2. Rule 16 extension starts Dec 17 (tomorrow) → no new entries rest of Q4 2026
+3. ORCL strong beat (Rev +3.6%, EPS +7.9%, Cloud IaaS +146%) — would be interesting setup but VIX gate prevents execution
+
+### Stop / Cut Check
+- **LLY**: −4.81% from entry; stop ca4aa232 active at $1,306.13 (buffer 2.97%); HWM $1,451.26 unchanged (price below HWM — no auto-trail today). -7% floor $1,315.11. Buffer below floor: $39.03. HOLD.
+- **WFC**: −6.15% from entry; -7% floor $72.89; current $73.56; buffer ONLY $0.67 (0.91%). No GTC stop (fractional). Pre-market AH bid was $70.42 / $69.82 (thin, unreliable). Regular session price $73.56 is above floor → NO CUT. Monitor closely; next -0.9% move triggers cut rule.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,346.14 | −4.81% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD |
+| 2 | WFC | 0.619 frac | $78.38 | $73.56 | −6.15% | none (fractional) | HOLD dust ⚠️ |
+
+- Trades this week (Dec 14+): 0/7
+- Phase P&L: ~−$17,216 (−17.2%)
+- VIX gate: CLOSED
+- Rule 16 extension: starts Dec 17 → no new entries rest of quarter
+- ⚠️ WFC: buffer $0.67 above −7% cut floor — monitor at any session; cut if price ≤ $72.89
+
+---
