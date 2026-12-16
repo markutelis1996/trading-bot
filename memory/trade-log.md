@@ -16371,3 +16371,40 @@ CLEAN — no unplanned discrepancies. No overnight stops triggered. LLY trailing
 - ⚠️ WFC: buffer $0.67 above −7% cut floor — monitor at any session; cut if price ≤ $72.89
 
 ---
+
+## 2026-12-15 - Midday Scan
+
+**Portfolio:** ~$82,226 equity | **Cash:** $34,638 | **Stocks deployed:** ~$13,342 (16.2%) | **Crypto (DCA):** ~$34,247
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN. No overnight or intraday stop-outs. LLY trailing stop ca4aa232 active ($1,306.13, HWM $1,451.26).
+
+### Position Status
+| Ticker | Shares | Entry | Current | P&L% (entry) | Intraday | Stop | HWM | Status |
+|--------|--------|-------|---------|---------------|----------|------|-----|--------|
+| LLY | 9.867 | $1,414.10 | $1,347.48 | −4.71% | −1.16% | $1,306.13 (10% trail, ca4aa232) | $1,451.26 | HOLD |
+| WFC | 0.619 frac | $78.38 | $73.81 | −5.83% | −0.17% | none (fractional dust) | — | HOLD dust ⚠️ |
+
+### Step 3 — Cuts
+None. LLY −4.71% and WFC −5.83% — both above −7% rule. WFC buffer: $73.81 vs $72.89 floor = $0.92 (1.25%) — thin but clear.
+
+### Step 4 — Stop Tightening
+None. No position at +15% or +20%.
+
+### Step 5 — Thesis Check
+- **LLY**: −1.16% intraday; no sharp move; GLP-1 leadership thesis unchanged (FDA Foundayo T2D approval Dec 11, retatrutide TRIUMPH-5 25.7% weight loss, FY2026 guide $85–87B). Stop $1,306.13 buffer 3.07% above current. INTACT.
+- **WFC**: −0.17% intraday; dust position (~$46 MV). No thesis break. Buffer only $0.92 above −7% floor — monitor each session.
+
+### Step 6 — Research
+No sharp unexplained intraday moves. VIX gate remains CLOSED (>20). Rule 16 extension starts Dec 17 → no new entries rest of Q4 2026. No Perplexity/Tavily queries needed.
+
+### Actions Taken
+None. No cuts, no stop changes, no new entries.
+
+---
