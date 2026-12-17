@@ -17890,4 +17890,109 @@ CLEAN — no overnight stops triggered. LLY trailing stop ca4aa232 active (stop 
 
 **WFC: MONITOR AT OPEN** — Buffer $0.56 (0.76%) above −7% floor. If WFC opens or trades ≤ $72.89 → execute market sell immediately per hard rule. Dust (~$46 MV), estimated realized loss ~$3.10.
 
+## 2026-12-17 - Pre-market Research
+
+### STEP 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no overnight stops triggered. LLY trailing stop ca4aa232 confirmed active (stop $1,306.13, HWM $1,451.26). No overnight fills or discrepancies.
+
+### Account Snapshot
+- Portfolio equity: $83,459.37
+- Cash: $34,637.57 (41.5%)
+- Buying power (Reg T): $82,522.17
+- Daytrade count: 0/3
+- Stocks deployed: ~$13,278 (LLY ~$13,202 + WFC dust ~$47)
+- Crypto (DCA sleeve): ~$35,575 (UNTOUCHABLE — BTC $15,925, ETH $8,960, SOL $5,309, LINK $5,381)
+- Phase P&L: ~−$16,541 (−16.5%)
+- Trades this week (Dec 14+): 0/7
+
+### Live Position Status (Alpaca broker, premarket Dec 17)
+| Ticker | Shares | Entry | Live | P&L% | -7% Floor | Stop | Buffer | Status |
+|--------|--------|-------|------|------|-----------|------|--------|--------|
+| LLY | 9.867 | $1,414.10 | $1,338.00 | −5.38% | $1,315.11 | $1,306.13 (ca4aa232, 10% trail, HWM $1,451.26) | $22.89 (1.71%) | HOLD |
+| WFC | 0.619 frac | $78.38 | $75.61 | −3.53% | $72.89 | none (fractional) | $2.72 (3.6%) | HOLD dust |
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | $79.22 (+1.2%) | Tanker attacks near Strait of Hormuz + Basra port drone strikes |
+| Brent crude | $87.08 (+0.95%) | Analysts: could top $100 if escalation; sustained bid requires supply cuts |
+| S&P 500 futures | 7,077.25 (+0.63%) | Premarket 2:43 AM ET; prior close Dec 16: 6,974.08 (+1.17%) |
+| VIX | ~23.5 (est; Dec 15 close 25.40, −7.28% today per Yahoo) | ELEVATED — gate CLOSED (>20) |
+| 10Y Treasury | ~5.0% | Growth multiple compression continues |
+| Fed funds | 4.00–4.25% | Raised +25bps Dec 9; hawkish dot plot |
+
+**Today's economic releases (all 8:30 AM ET):**
+- Housing Starts (Nov): est 1.255M, prev 1.309M (−3.7% expected)
+- Building Permits (Nov): est 1.310M
+- Initial Jobless Claims: est 190K, prev 193K
+- Philadelphia Fed Manufacturing Index: prev 6.3 (new orders −0.4, prices paid 58.2)
+- Import/Export Prices
+
+**Central banks today:**
+- ECB rate decision 7:45 AM ET + Lagarde press conf 8:30 AM ET (global rate path signal)
+- Bank of England rate decision 7:00 AM ET
+- Bank of Japan Dec 18 — potential rate hike
+
+**Today's earnings:**
+- BMO: ACN (Accenture, EPS est $3.90), KMX (CarMax BEAT: $0.76 actual vs $0.40 est +90%), GIS (General Mills), CTAS (Cintas)
+- **AMC: MU (Micron, EPS est $38.44-39.39, Rev est $61.5-63.85B) ★★★ — massive semi/AI bellwether; MU guides AI memory cycle tone for tomorrow**
+- AMC: NKE (Nike, EPS est $0.37)
+
+**Tomorrow Dec 18:** Quadruple Witching — elevated vol; handle with care.
+
+### Politician Signals (45-day window Oct 3 – Dec 17; $25K+ threshold)
+| Politician | Ticker | Action | Size | Trade Date | Days Since Trade | Status | Signal |
+|------------|--------|--------|------|------------|-----------------|--------|--------|
+| Ro Khanna | WFC | BUY | $50K–100K | Nov 20, 2026 | 27 days | VALID ✓ | Secondary confirmation (held) |
+| Ro Khanna | UBS | BUY | $50K–100K | Nov 13, 2026 | 34 days | VALID ✓ | Watchlist — not held |
+| Ro Khanna | GOOGL | BUY | $15K–50K | Nov 6, 2026 | 41 days | Straddles $25K min | Watchlist — not held |
+| Pelosi | Last qualifying: INTC Jul 24-28 | — | — | 146 days ago | EXPIRED | — |
+| McCaul | Last disclosed: Aug 31, 2026 | — | — | 108 days ago | EXPIRED | — |
+| Tuberville | Last: Nov 30, 2026 | see note | — | 17 days | Need size confirmation | Watchlist |
+| Gottheimer | META option SWAP Dec 13 | SWAP | $500K–1M | 4 days | Option swap | SKIP (swaps not clean buys) |
+| Mast | No qualifying buys found | — | — | — | No signal |
+
+**→ KHANNA WFC (Nov 20, $50-100K) = SECONDARY CONFIRMATION of existing WFC only.** No new primary catalyst signals. No new entry triggers.
+**→ Rule 16 extension starts today Dec 17 → NO NEW ENTRIES rest of Q4 regardless.**
+
+### LLY Thesis Check
+- Live: $1,338 | Entry $1,414.10 | −5.38% unrealized
+- Stop ca4aa232 at $1,306.13 (HWM $1,451.26); buffer $22.89 (1.71%)
+- -7% cut floor $1,315.11 — stop below floor (stop triggers before manual cut)
+- Key news: FDA Foundayo T2D approved Dec 11; retatrutide TRIUMPH-5 25.7% vs Zepbound (beat); $30B buyback + 15% div Dec 7; Morgan Stanley PT raised $1,795 Dec 14; Q3 FY26 EPS $7.48 vs $5.71 est (+30.9%)
+- **THESIS: INTACT.** Healthcare sector #3 YTD (+15.9%). GLP-1 dominance intact. Hold.
+
+### WFC Thesis Check
+- Live: $75.61 | Entry $78.38 | −3.53% unrealized
+- -7% cut floor $72.89; buffer $2.72 (3.6%) — IMPROVED vs yesterday ($0.56)
+- 52-wk low $72.52; YTD −20.6%; prime rate raised to 7.25% Dec 10 (short-term NIM headwind)
+- Jim Cramer publicly exiting WFC — contrarian faint signal but persistent selling pressure
+- Khanna Nov 20 WFC buy ($78.62) = secondary confirmation; stock failed his entry (now −3.7% from his cost)
+- **THESIS: WEAKENING.** Dust position (~$47 MV). No stop (fractional). Buffer improved today; below -7% floor triggers mandatory market sell.
+
+### Trade Ideas
+**NONE — both gates block all new entries:**
+1. **VIX gate CLOSED** (~23.5 estimated; must be <20 to open)
+2. **Rule 16 extension starts Dec 17** — NO new entries rest of Q4 2026
+3. Even hypothetically: MU AMC tonight is a potential semi catalyst, but Rule 16 and VIX prevent execution; no new entries.
+
+### Risk Factors
+1. **MU AMC tonight** — if miss/weak guidance → semi/AI sentiment hit for Dec 18 open; could drag market
+2. **ECB/BoE rate decisions 7-8:30 AM ET** — hawkish surprise could spike yields/VIX
+3. **Quadruple Witching Dec 18** — vol spike risk tomorrow; elevated intraday swings possible today in sympathy
+4. **LLY buffer thin** — 1.71% above -7% floor; a −1.71% intraday move triggers cut rule
+5. **WFC recovery precarious** — improved to 3.6% buffer but persistent YTD downtrend; below $72.89 triggers cut
+6. **Oil escalation** — Brent +0.95% on tanker strikes; Hormuz could spike further
+
+### Decision
+**LLY: HOLD** — Thesis intact, stop ca4aa232 active, FDA/buyback catalysts support thesis. Monitor −1.71% intraday threshold ($1,315).
+**WFC: HOLD** — Buffer improved to 3.6% ($2.72); dust position, monitor ≤ $72.89 for mandatory cut.
+**New entries: NONE** — VIX gate CLOSED + Rule 16 extension starts today. No entries rest of Q4 2026.
+
 **NO NEW ENTRIES** — VIX gate CLOSED. Rule 16 extension starts tomorrow. Hold cash ($34,638) through Q4 close.
