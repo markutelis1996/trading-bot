@@ -16432,3 +16432,50 @@ None. No cuts, no stop changes, no new entries.
 | WFC | 0.619 frac | $78.38 | $74.50 | +$0.26 (+0.35%) | −$2.40 (−4.95%) | none (fractional dust) |
 
 **Notes:** Quiet flat day — LLY +0.08% and WFC +0.35% intraday, both marginal. LLY −5.80% from entry; GLP-1/obesity thesis intact (Foundayo T2D FDA approval, retatrutide TRIUMPH-5 25.7% weight loss data intact); trailing stop ca4aa232 active at $1,306.13 (HWM $1,451.26, buffer 3.45%). WFC dust −4.95%; buffer above −7% cut floor ($72.89) = $1.61 (2.16%) — marginally improved from yesterday's $0.37. Crypto DCA sleeve (BTC/ETH/SOL/LINK, ~$34,902 total) all slightly positive intraday — UNTOUCHABLE. No trades today; 0 trades this week. VIX gate CLOSED (est >20). Rule 16 extension starts tomorrow Dec 17 — no new entries rest of Q4 2026. Phase limping at −17.27%; no recovery path this quarter.
+
+---
+
+## 2026-12-17 - Market-Open Session
+
+**Portfolio:** $83,961.61 equity | **Cash:** $34,637.57 (41.3%) | **Deployed stocks:** ~$13,122 (15.6%) | **Deployed crypto (DCA):** ~$36,202 (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no overnight stops triggered. LLY trailing stop ca4aa232 confirmed active (stop $1,306.13, HWM $1,451.26).
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live (regular close) | P&L% | -7% Floor | Stop | Buffer | Status |
+|--------|-------|----------------------|------|-----------|------|--------|--------|
+| LLY | $1,414.10 | $1,325.00 | −6.30% | $1,315.11 | $1,306.13 (ca4aa232, 10% trail, HWM $1,451.26) | $9.89 (0.75%) ⚠️ CRITICAL | HOLD |
+| WFC | $78.38 | $77.33 | −1.35% | $72.89 | none (fractional) | $4.44 (5.7%) | HOLD dust |
+
+Note: LLY AH bid quote ~$1,255.90 at 4:00 PM ET — post-market only, unreliable; regular close $1,325 is authoritative.
+
+### Execution Status
+- Orders placed: 0 (NO TRADES)
+
+### Decision — NO NEW ENTRIES
+1. **Rule 16 extension starts Dec 17** — NO new entries rest of Q4 2026 (hard rule)
+2. **VIX gate CLOSED** (~23.5 est; must be <20 to open)
+
+### Stop / Cut Check
+- **LLY**: −6.30% from entry; buffer above -7% floor $1,315.11 is only $9.89 (0.75%) ⚠️ CRITICALLY thin. Stop ca4aa232 at $1,306.13 is below the floor — stop fires before manual cut. No action required unless price ≤ $1,315.11 (manual cut) or ≤ $1,306.13 (stop fires). HOLD.
+- **WFC**: −1.35% from entry; buffer $4.44 (5.7%) above −7% floor $72.89 — improved materially (+4.16% intraday today). No stop (fractional dust). HOLD.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,325.00 | −6.30% | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) | HOLD ⚠️ thin |
+| 2 | WFC | 0.619 frac | $78.38 | $77.33 | −1.35% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 14+): 0/7
+- Phase P&L: ~−$16,038 (−16.0%)
+- VIX gate: CLOSED
+- Rule 16 extension: active Dec 17 → no new entries rest of Q4 2026
+- ⚠️ LLY: buffer 0.75% above −7% floor; next −0.75% move hits cut trigger; stop ca4aa232 at $1,306.13 provides GTC protection below floor
+
