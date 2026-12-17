@@ -16420,3 +16420,15 @@ None. No cuts, no stop changes, no new entries.
 | WFC | 0.619 frac | $78.38 | $73.26 | +$0.03 (+0.04%) | −$3.17 (−6.53%) | none (fractional dust) |
 
 **Notes:** Essentially flat day (+$10, +0.01%) as crypto micro-gains offset marginal stock drifts. LLY recovered slightly (+0.22% intraday) to $1,350.40 — GLP-1 thesis intact; trailing stop ca4aa232 active ($1,306.13, buffer 3.28%, HWM $1,451.26). WFC dust −6.53% from entry; buffer above −7% cut floor ($72.89) now only $0.37 (0.51%) — critically thin; next move down of <1% triggers mandatory cut. No trades today; 0 trades this week. VIX gate CLOSED (est >20 after Dec 14 −1.07%). Rule 16 extension begins tomorrow Dec 17 — no new entries rest of Q4 2026. Tomorrow (Dec 16) is effectively last trading day of the phase with any theoretical flexibility, but VIX gate prevents execution anyway. ORCL beat/cloud guide noted but unentered due to gate.
+
+---
+
+### Dec 16 - EOD Snapshot (Day 176, Wednesday)
+**Portfolio:** $82,730 | **Cash:** $34,638 (41.9%) | **Day P&L:** +$81 (+0.10%) | **Phase P&L:** −$17,270 (−17.27%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 9.867 | $1,414.10 | $1,332.11 | +$1.00 (+0.08%) | −$809 (−5.80%) | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) |
+| WFC | 0.619 frac | $78.38 | $74.50 | +$0.26 (+0.35%) | −$2.40 (−4.95%) | none (fractional dust) |
+
+**Notes:** Quiet flat day — LLY +0.08% and WFC +0.35% intraday, both marginal. LLY −5.80% from entry; GLP-1/obesity thesis intact (Foundayo T2D FDA approval, retatrutide TRIUMPH-5 25.7% weight loss data intact); trailing stop ca4aa232 active at $1,306.13 (HWM $1,451.26, buffer 3.45%). WFC dust −4.95%; buffer above −7% cut floor ($72.89) = $1.61 (2.16%) — marginally improved from yesterday's $0.37. Crypto DCA sleeve (BTC/ETH/SOL/LINK, ~$34,902 total) all slightly positive intraday — UNTOUCHABLE. No trades today; 0 trades this week. VIX gate CLOSED (est >20). Rule 16 extension starts tomorrow Dec 17 — no new entries rest of Q4 2026. Phase limping at −17.27%; no recovery path this quarter.
