@@ -16533,3 +16533,18 @@ No sharp intraday move requiring Perplexity/Tavily. LLY decline consistent with 
 - Rule 16 extension: active → no new entries rest of Q4 2026
 - VIX gate: CLOSED (~23.5)
 
+
+---
+
+### Dec 17 - EOD Snapshot (Day 177, Thursday)
+**Portfolio:** $82,809.91 | **Cash:** $34,637.57 (41.8%) | **Day P&L:** +$437.08 (+0.53%) | **Phase P&L:** −$17,190.09 (−17.19%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 9.867 | $1,414.10 | $1,321.98 | −$3.02 (−0.23%) | −$908.99 (−6.51%) | $1,306.13 (10% trail, ca4aa232, HWM $1,451.26) ⚠️ |
+| WFC | 0.619 frac | $78.38 | $76.92 | −$0.03 (−0.04%) | −$0.90 (−1.86%) | none (fractional dust) |
+
+**Crypto DCA (read-only, UNTOUCHABLE):** BTC $15,573 (−36.7%), ETH $8,907 (−34.0%), SOL $5,183 (−38.3%), LINK $5,425 (−28.5%) | Total sleeve: ~$35,088
+
+**Notes:** LLY triggered −7.04% cut rule at midday ($1,314.50) but bot was blocked by Vercel proxy 403 (DELETE method rejected). By EOD LLY recovered to $1,321.98 (−6.51% from entry) — cut rule is NOT active at close. Buffer above −7% floor ($1,315.11) is only $6.87 (0.52%) — critically thin. GTC trailing stop ca4aa232 at $1,306.13 is the last line of defense below the floor. WFC fractional dust (−1.86%; ~$47 MV) holding; no stop needed. No trades today; 0 this week. Rule 16 extension + VIX gate CLOSED (~23.5) — no new entries rest of Q4 2026. Phase at −17.19%. Tomorrow: if LLY ≤ $1,315.11 execute manual cut; stop ca4aa232 fires at $1,306.13 automatically.
+
