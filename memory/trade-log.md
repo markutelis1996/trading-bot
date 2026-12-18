@@ -16479,3 +16479,57 @@ Note: LLY AH bid quote ~$1,255.90 at 4:00 PM ET — post-market only, unreliable
 - Rule 16 extension: active Dec 17 → no new entries rest of Q4 2026
 - ⚠️ LLY: buffer 0.75% above −7% floor; next −0.75% move hits cut trigger; stop ca4aa232 at $1,306.13 provides GTC protection below floor
 
+---
+
+## 2026-12-17 - Midday Scan
+
+**Portfolio:** ~$82,984 equity | **Cash:** $34,638 (41.7%) | **Positions:** 2 stocks + crypto DCA sleeve (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight or during morning session.
+
+### Position Status
+| Ticker | Shares | Entry | Current | P&L% (entry) | Intraday | Stop | HWM | Status |
+|--------|--------|-------|---------|---------------|----------|------|-----|--------|
+| LLY | 9.867 | $1,414.10 | $1,314.50 | **−7.04%** ⚠️ | −1.25% | $1,306.13 (10% trail, ca4aa232) | $1,451.26 | **CUT REQUIRED** |
+| WFC | 0.619 frac | $78.38 | $76.92 | −1.86% | +3.61% | none (fractional dust) | — | HOLD dust |
+
+### Step 3 — CUT TRIGGERED: LLY
+- LLY unrealized_plpc = **−0.07043 (−7.04%)** — exceeds −7% mandatory cut rule
+- **Bot attempted close via `alpaca.sh close LLY` → 403 BLOCKED (Vercel proxy rejects DELETE method)**
+- **Bot attempted cancel stop ca4aa232 → 422 BLOCKED**
+- **⚠️ MANUAL ACTION REQUIRED: Log into Alpaca, sell all 9.867 LLY shares at market, then cancel trailing stop order ca4aa232**
+- Reference price at scan time: $1,314.50 | Estimated realized P&L if executed: ~−$982 (−7.04%)
+- GTC trailing stop ca4aa232 at $1,306.13 provides downside protection until manual close is executed
+
+### Step 4 — Stop Tightening
+None. No position at +15%/+20%.
+
+### Step 5 — Thesis Check
+- **LLY**: −7.04% — cut rule triggered regardless of thesis. Thesis was intact (GLP-1 dominance, FDA Foundayo approval, retatrutide TRIUMPH-5 data, $30B buyback) but price action has broken the -7% rule. Manual cut required.
+- **WFC**: −1.86% intraday; dust position; no thesis break. HOLD.
+
+### Step 6 — Research
+No sharp intraday move requiring Perplexity/Tavily. LLY decline consistent with pre-market read (−5.38% at open). MU earnings AMC tonight — no action possible (Rule 16 + VIX gate).
+
+### Infrastructure Issues Logged
+- Alpaca proxy blocks DELETE method: `close` → 403, `cancel` → 422
+- ClickUp notification → 401 (API key expired/invalid)
+- Both blockers prevent automated execution and notification
+
+### Open Positions (pending manual LLY close)
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 9.867 | $1,414.10 | $1,314.50 | −7.04% | $1,306.13 (10% trail, ca4aa232) | **MANUAL CUT REQUIRED** |
+| 2 | WFC | 0.619 frac | $78.38 | $76.92 | −1.86% | none | HOLD dust |
+
+- Trades this week (Dec 14+): 0/7
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- VIX gate: CLOSED (~23.5)
+
