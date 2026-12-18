@@ -16548,3 +16548,50 @@ No sharp intraday move requiring Perplexity/Tavily. LLY decline consistent with 
 
 **Notes:** LLY triggered −7.04% cut rule at midday ($1,314.50) but bot was blocked by Vercel proxy 403 (DELETE method rejected). By EOD LLY recovered to $1,321.98 (−6.51% from entry) — cut rule is NOT active at close. Buffer above −7% floor ($1,315.11) is only $6.87 (0.52%) — critically thin. GTC trailing stop ca4aa232 at $1,306.13 is the last line of defense below the floor. WFC fractional dust (−1.86%; ~$47 MV) holding; no stop needed. No trades today; 0 this week. Rule 16 extension + VIX gate CLOSED (~23.5) — no new entries rest of Q4 2026. Phase at −17.19%. Tomorrow: if LLY ≤ $1,315.11 execute manual cut; stop ca4aa232 fires at $1,306.13 automatically.
 
+
+---
+
+## 2026-12-18 - Reconciliation
+
+| Ticker | Log Qty | Broker Qty | Suspected Cause | Realized P&L |
+|--------|---------|------------|-----------------|--------------|
+| LLY | 9.867 | 0.867498 | Trailing stop ca4aa232 fired (~$1,306.13) during quad witching session | ~−$977 (9 shares × ($1,305.46 − $1,414.10)) |
+| WFC | 0.619 frac | 0.618780 | ✓ Fractional rounding only | — |
+
+Cash change confirms fill: +$11,746 cash ($34,637 → $46,384) ≈ 9 × $1,305.13. Stop order ca4aa232 fully consumed (no open orders).
+
+Remaining LLY dust: 0.867 frac @ $1,318.60 — no GTC stop possible (fractional). -7% floor $1,315.11, buffer $3.49 (0.27%) ⚠️ CRITICAL.
+
+---
+
+## 2026-12-18 - Market-Open Session
+
+**Portfolio:** $83,634.10 equity | **Cash:** $46,383.74 (55.5%) | **Stocks:** ~$1,192 (1.4%) | **Crypto DCA:** ~$36,058 (UNTOUCHABLE)
+
+### Execution Status
+- Orders placed: 0 (NO TRADES — Rule 16 extension + VIX gate CLOSED)
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live (position feed) | P&L% | -7% Floor | Stop | Buffer | Status |
+|--------|-------|----------------------|------|-----------|------|--------|--------|
+| LLY | $1,414.10 | $1,318.60 | −6.73% | $1,315.11 | none (fractional, ca4aa232 consumed) | $3.49 (0.27%) ⚠️ CRITICAL | HOLD dust |
+| WFC | $78.38 | $78.40 | +0.03% | $72.89 | none (fractional) | $5.51 (7.0%) | HOLD dust |
+
+### Rules Blocking Entries
+1. **Rule 16 extension ACTIVE** — no new entries Dec 17–31, 2026 (Q4 close)
+2. **VIX gate CLOSED** — VIX ~23.77 (must be <20)
+
+### Stop / Cut Watch
+- **LLY**: 0.867 frac dust — ca4aa232 consumed at open (stop fired for 9 integer shares). Buffer above -7% floor is 0.27% ($3.49). If LLY ≤ $1,315.11 → manual market sell required (Alpaca UI). No automated stop can be placed on fractional.
+- **WFC**: dust, no action.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 0.867 frac | $1,414.10 | $1,318.60 | −6.73% | none (fractional) | HOLD dust ⚠️ |
+| 2 | WFC | 0.619 frac | $78.38 | $78.40 | +0.03% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 14+): 0/7
+- Phase P&L: ~−$17,174 (−17.17%)
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- VIX gate: CLOSED
