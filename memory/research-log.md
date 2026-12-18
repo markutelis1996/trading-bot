@@ -17996,3 +17996,88 @@ CLEAN — no overnight stops triggered. LLY trailing stop ca4aa232 confirmed act
 **New entries: NONE** — VIX gate CLOSED + Rule 16 extension starts today. No entries rest of Q4 2026.
 
 **NO NEW ENTRIES** — VIX gate CLOSED. Rule 16 extension starts tomorrow. Hold cash ($34,638) through Q4 close.
+
+## 2026-12-18 - Pre-market Research
+
+### Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 9.867 | 9.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no overnight stops triggered. LLY trailing stop ca4aa232 confirmed active ($1,306.13, HWM $1,451.26). WFC dust, no stop.
+
+### Account Snapshot
+- Equity: $82,894.64
+- Cash: $34,637.57 (41.8%)
+- Long MV: $48,257.07 (stocks ~$13,153 + crypto ~$35,088 UNTOUCHABLE)
+- Reg T buying power: $82,427.11
+- Daytrade count: 0/3
+- Phase P&L: ~−$17,105 (−17.1%)
+- Trades this week: 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| Brent crude | $89.65 (+0.21%) | Big 2-day rally (+8%); Iranian tanker attacks escalating — 5 attacks Dec 17, most since Feb 2026 |
+| WTI crude | ~$81.42 | +7% in 2 sessions; supply fear premium |
+| S&P 500 futures | 7,239–7,251 (prev close 7,260.75) | Slightly lower premarket; AI concerns from MU guidance; yesterday +3.2% |
+| Nasdaq premarket | ~−0.3% to −0.6% | MU weak AH guidance = semi headwind; AI concerns persist |
+| VIX | 23.77 (Dec 16 close) | ELEVATED — gate CLOSED (must be <20 to open) |
+| FOMC rate | 4.00–4.25% | Hiked Dec 9; signal 2 more hikes in 2027; no cuts until 2028 |
+| PPI Nov 2026 | −0.1% m/m | Released Dec 15; modestly positive/deflationary |
+
+**Special context today (Dec 18):**
+- **QUAD WITCHING** — ESZ26 December futures contract expires at 9:30 AM ET. Elevated intraday volatility expected.
+- **BOJ rate hike** (expected 1.5%, 31-year high) — yen strengthens → potential carry-trade unwind headwind for US equities
+- **Anthropic joins Nasdaq-100 on Dec 21** → forced index buying (QQQ/QQQM) predominantly at today's close ($6–12B estimated buying)
+- **Yesterday (Dec 17)**: S&P +3.2%, Nasdaq +4.4%. NVDA +11.8% (Anthropic $17B debt to buy NVDA chips); AMD +11.6%
+
+**Today's economic releases:** Housing Starts (est 1.260M), Building Permits (est 1.310M), Fed Balance Sheet — LOW IMPACT, no market-moving data.
+
+**BMO earnings today:** CCL (Q4 FY26, est EPS $0.22, rev $6.47B), DRI (Q2 FY27, est EPS $2.26), WGO (Q1 FY27, est EPS $0.33) — small/mid cap, NOT market-moving.
+
+**MU Q1 FY27 (reported AMC Dec 17):**
+- Revenue $63.61B (beat $62.28B est) ✓; EPS $39.93 (beat $38.50 est) ✓; GM 87.0% (beat 86.25% guide) ✓
+- Q2 FY27 guidance: $68.0B ± $1.5B — consensus was ~$66–68B; market saw as "marginally beat" → AH decline
+- HBM sold out for calendar 2027; supply tight through 2028
+- AH: MU fell (sustainability of semi rally back in focus). Creates headwind for semis today.
+
+### Live Quotes (pre-market Dec 18, via Alpaca)
+| Ticker | Last Regular Close | AH Bid | P&L vs Entry | -7% Floor | Stop | Buffer | Status |
+|--------|-------------------|--------|--------------|-----------|------|--------|--------|
+| LLY | ~$1,328 (position feed) | $1,255.90 (unreliable, thin) | −6.08% | $1,315.11 | $1,306.13 (ca4aa232, 10% trail) | $12.89 (0.97%) ⚠️ CRITICAL | HOLD — monitor |
+| WFC | $77.46 (position feed) | $73.06 (unreliable, thin) | −1.17% | $72.89 | none (fractional dust) | $4.57 (5.8%) | HOLD dust |
+
+Note: AH bids are thin/unreliable (same stale pattern as prior sessions). Regular close data is authoritative; use Alpaca position feed prices.
+
+### Politician Signals (45-day window: Nov 3 – Dec 18; $25K+ threshold; trade date basis)
+- **Pelosi**: Last trades Jul 24–28 (filed Aug 21). Most recent Oct 7 = WBD sale only. No new buys in window. **NO signal.**
+- **Khanna**: TSM buy Nov 19 (disclosed Dec 11), AMAT buys Nov 1–8 (disclosed Dec 11). All sizes $1K–$15K → **BELOW $25K minimum.** SKIP.
+- **McCaul**: Last filing Oct 16 (trades Aug 2–27). Trade dates 83–108 days ago → **ALL OUTSIDE 45-day window (> Oct 3).** NO signal.
+- **Tuberville**: No qualifying buys found in window.
+- **Gottheimer**: AMAT buy Oct 25 (disclosed Nov 6), size $1K–$15K → below minimum. NO signal.
+- **Mast**: No qualifying buys found.
+- **→ NO actionable politician signals.** All whitelist politicians either outside 45-day window or below $25K minimum.
+
+### Trade Ideas
+**No trade ideas today.** Reasons:
+1. **Rule 16 extension ACTIVE** → NO new entries rest of Q4 2026 (Dec 17 through Dec 31). Hard rule.
+2. **VIX gate CLOSED** (~23.77; must be <20 to open entries)
+3. No politician signals meeting threshold
+4. Even without gates: quad witching + BOJ hike + MU semi headwind = elevated uncertainty
+
+### Position Management
+- **LLY**: −6.08% from entry. Buffer above −7% cut floor ($1,315.11) is only $12.89 (0.97%) ⚠️. If LLY opens ≤ $1,315.11 → execute manual cut (API proxy blocks automated close — manual action required via Alpaca UI). Stop ca4aa232 fires at $1,306.13 automatically. Quad witching volatility increases gap risk. GLP-1 thesis intact (FDA Foundayo, retatrutide, $30B buyback). HOLD unless floor breached.
+- **WFC**: −1.17% from entry; dust ($47 MV); buffer 5.8% above floor. No action needed.
+
+### Risk Factors
+1. **Quad witching volatility**: ESZ26 contract expires 9:30 AM ET; intraday swings could tap LLY stop or push below cut floor
+2. **BOJ rate hike (1.5%)**: Yen strengthens → carry-trade unwind → broad US equity headwind
+3. **MU AH guidance miss**: Semi sector could open weaker despite yesterday's NVDA-led rally
+4. **LLY buffer critically thin**: One bad tick pushes through −7% floor; stop at $1,306.13 is only protection below the floor
+5. **Phase P&L**: −$17,105 (−17.1%) with no recovery path in Q4 (Rule 16 + VIX gate)
+
+### Decision
+**HOLD all positions.** No new entries (Rule 16 + VIX gate). Watch LLY ≤ $1,315.11 for manual cut trigger. Stop ca4aa232 provides automated backstop at $1,306.13 if manual execution fails.
