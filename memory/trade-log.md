@@ -16645,3 +16645,28 @@ None. No cuts, no stop changes, no new entries.
 - VIX gate: CLOSED (~23.77)
 - Phase P&L: ~−$17,174 (−17.17%)
 - ⚠️ LLY: buffer 0.13% above −7% floor ($1,315.11); if price ≤ $1,315.11 → manual sell immediately via Alpaca UI
+
+---
+
+## 2026-12-19 - Reconciliation
+
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 0.867 frac | 0.867498762 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780301 | ✓ fractional rounding |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+---
+
+### Dec 18 - EOD Snapshot (Day 178, Friday)
+**Portfolio:** $85,017.36 | **Cash:** $46,383.74 (54.6%) | **Day P&L:** +$2,260.69 (+2.73%) | **Phase P&L:** −$14,982.64 (−14.98%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 0.867 frac | $1,414.10 | $1,315.00 | $0.00 (0.00%) | −$85.97 (−7.01%) ⚠️ | none (fractional) |
+| WFC | 0.619 frac | $78.38 | $78.40 | $0.00 (0.00%) | +$0.01 (+0.03%) | none (fractional) |
+
+**Crypto DCA (read-only, UNTOUCHABLE):** BTC $16,336.54 | ETH $9,730.86 | SOL $5,588.18 | LINK $5,788.77 | Total ~$37,444
+
+**Notes:** Day P&L +$2,260.69 (+2.73%) driven almost entirely by crypto DCA sleeve appreciation (BTC/ETH/SOL/LINK all up 0.3–0.8% intraday). Stock positions show 0% day change. **⚠️ LLY dust breached −7% rule: −7.01% (close $1,315.00 vs floor $1,315.11) — manual market sell required at Monday open via Alpaca UI; no automated stop possible on fractional shares.** WFC dust +0.03%, negligible. 0 trades today; 0 this week. Rule 16 extension + VIX gate closed (~23–24) block all new entries rest of Q4 2026. Next actionable event: Monday open → LLY dust sell.
