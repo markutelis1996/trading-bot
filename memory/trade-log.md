@@ -16595,3 +16595,53 @@ Remaining LLY dust: 0.867 frac @ $1,318.60 — no GTC stop possible (fractional)
 - Phase P&L: ~−$17,174 (−17.17%)
 - Rule 16 extension: active → no new entries rest of Q4 2026
 - VIX gate: CLOSED
+
+---
+
+## 2026-12-18 - Midday Scan
+
+**Portfolio:** ~$83,634 equity | **Cash:** $46,384 (55.5%) | **Stocks:** ~$1,191 (1.4%) | **Crypto DCA:** ~$36,963 (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 0.867 frac | 0.867498 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs since market-open reconciliation. No open orders (ca4aa232 fully consumed at open per earlier reconciliation).
+
+### Position Status
+| Ticker | Shares | Entry | Current | P&L% (entry) | Intraday | Stop | -7% Floor | Buffer | Status |
+|--------|--------|-------|---------|---------------|----------|------|-----------|--------|--------|
+| LLY | 0.867 frac | $1,414.10 | $1,316.94 | **−6.871%** | −0.608% | none (fractional) | $1,315.11 | $1.83 (0.13%) ⚠️ CRITICAL | HOLD — monitor each tick |
+| WFC | 0.619 frac | $78.38 | $78.88 | +0.638% | +2.508% | none (fractional) | $72.89 | $5.99 (7.6%) | HOLD dust |
+
+### Step 3 — Cut Check
+- **LLY**: −6.871% — BELOW the −7% cut threshold (−7.000%). No mandatory cut triggered. Buffer above $1,315.11 floor is only $1.83 (0.13%). Any tick ≤ $1,315.11 triggers immediate manual sell required (Alpaca UI — API proxy blocks DELETE method).
+- **WFC**: +0.638% — no action.
+
+### Step 4 — Stop Tightening
+None. No position at +15% or +20%.
+
+### Step 5 — Thesis Check
+- **LLY**: 0.867 frac dust. Buffer 0.13% above cut floor — essentially at the trigger. GLP-1 thesis intact (FDA Foundayo, retatrutide TRIUMPH-5, $30B buyback) but dust position with no automated protection. If LLY ≤ $1,315.11 → manual sell via Alpaca UI immediately.
+- **WFC**: +0.638% intraday recovery (+$1.93 from prior close). No thesis break. HOLD dust.
+
+### Step 6 — Research
+No sharp unexplained intraday moves. LLY −0.608% intraday consistent with quad witching / BOJ carry-trade unwind headwind (noted pre-market). No Perplexity/Tavily queries needed.
+
+### Actions Taken
+None. No cuts, no stop changes, no new entries.
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 0.867 frac | $1,414.10 | $1,316.94 | −6.871% | none (fractional) | HOLD dust ⚠️ 0.13% buffer |
+| 2 | WFC | 0.619 frac | $78.38 | $78.88 | +0.638% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 14+): 0/7
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- VIX gate: CLOSED (~23.77)
+- Phase P&L: ~−$17,174 (−17.17%)
+- ⚠️ LLY: buffer 0.13% above −7% floor ($1,315.11); if price ≤ $1,315.11 → manual sell immediately via Alpaca UI
