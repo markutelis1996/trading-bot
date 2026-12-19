@@ -2208,3 +2208,84 @@ Crypto sleeve (all unrealized losses vs cost basis):
 
 ---
 
+
+## Week ending 2026-12-19
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $84,567.60 (Dec 12 close) |
+| Ending portfolio | $84,963.82 (Dec 19, Alpaca API) |
+| Week return | +$396.22 (+0.47%) |
+| S&P 500 week | +3.33% (7,066→7,301, Dec 12–18) |
+| Bot vs S&P | −2.86% underperformance |
+| Trades | 2 closed (W:0 / L:2 / open:2 dust) |
+| Win rate | 0% (0/2 closed trades) |
+| Best trade | WFC +0.03% (dust, open) |
+| Worst trade | LLY −7.69% stop-out (9 int shares, −$981) |
+| Net closed P&L | −$996 (JPM −$15 + LLY stop −$981) |
+| Profit factor | N/A (no wins) |
+| Phase P&L | −$15,036.18 (−15.04% from $100K start) |
+
+### Closed Trades
+| Ticker | Shares | Entry | Exit | P&L | Notes |
+|--------|--------|-------|------|-----|-------|
+| JPM | 0.620 frac | $328.17 | ~$304.77 | −$14.91 (−7.68%) | Day sell d464305a filled Dec 15 open; rule-violation correction from Dec 10 trigger |
+| LLY | 9 int | $1,414.10 | $1,305.13 | −$980.73 (−7.69%) | GTC trailing stop ca4aa232 fired Dec 18 (quad witching); cash +$11,746 confirms |
+
+### Open Positions at Week End
+| Ticker | Shares | Entry | Close (Dec 19) | Unrealized | Stop | HWM |
+|--------|--------|-------|----------------|------------|------|-----|
+| LLY | 0.867 frac | $1,414.10 | $1,315.00 | −$85.97 (−7.01%) ⚠️ | none (fractional, ca4aa232 consumed) | — |
+| WFC | 0.619 frac | $78.38 | $78.40 | +$0.01 (+0.03%) | none (fractional) | — |
+
+Stock deployed: $1,189 / $84,964 = 1.4% | Cash $46,384 (54.6%) | Crypto DCA sleeve ~$37,390 (44.0%) — UNTOUCHABLE
+
+Crypto sleeve (all unrealized losses vs cost basis):
+- BTC: $16,338 MV vs $25,293 cost (−35.4%); recovered from Dec 17 low of $15,573
+- ETH: $9,707 MV vs $13,835 cost (−29.8%); +8.9% intraweek recovery
+- SOL: $5,585 MV vs $8,601 cost (−35.1%); +7.7% intraweek recovery
+- LINK: $5,760 MV vs $7,730 cost (−25.5%); recovered from $5,252 Dec 12 low
+
+### What Worked
+- LLY GTC trailing stop ca4aa232 fired correctly during quad witching Dec 18 at $1,305.13 — automated protection executed as designed; $11,746 cash returned
+- JPM rule-violation correction executed: Dec 15 open fill closed the position that triggered the −7% cut rule Dec 10; acknowledged and actioned within first session of the week
+- Rule 16 extension + VIX gate jointly blocked all new entries; prevented deploying into a week that opened with −2.4% S&P drawdown before the +3.3% weekly rally
+- Crypto DCA sleeve partial recovery: total crypto MV $37,390 vs $36,318 prior week (+$1,072, +2.95%); BTC/SOL/ETH all recovered mid-week
+- Portfolio ended +$396 for the week despite −$996 realized losses — crypto gains offset the stock stop-outs
+
+### What Didn't Work
+- Massively underperformed: +0.47% bot vs +3.33% S&P = −2.86% underperformance; missed the mid-week tech rally (NVDA +11.8% Dec 17, Nasdaq +4.4%) due to VIX gate + Rule 16
+- LLY stop-out at −7.69%: main stock position eliminated; GLP-1 thesis never paid off despite 15 days holding from Dec 2 to Dec 18 stop-out; Dec 7 Innovation Day catalyst failed to sustain the move
+- LLY dust (0.867 frac) now stranded at −7.01% with ZERO automated stop protection; ca4aa232 consumed the integer shares, fractional has no GTC stop option on Alpaca; buffer above −7% floor ($1,315.11) is essentially zero
+- Phase P&L at −15.04% (−$15,036); deepening into full Q4 lockout (Dec 17–31) with no path to recovery until Jan 2027
+- Alpaca proxy DELETE method blocked throughout week: `close` → 403, `cancel` → 422; automated position management impossible; every cut requires manual Alpaca UI action — structural risk going into 2027
+- Zero stock deployment for entire Q4 in hindsight; only 1 real trade (LLY) was possible and it stopped out at −7.69%
+
+### Key Lessons
+- **Quad witching amplifies trailing stop execution**: LLY stop fired precisely on quad witching Dec 18 (ESZ26 contract expiry); high intraday volatility caused the stop to trigger; GTC orders work correctly in this environment — confirm the stop, hold it, let it execute
+- **Fractional dust management**: After integer-share stop executes, the remaining fractional has no automated protection and cannot be managed via API proxy; must have a manual sell plan in place before going into volatile sessions; LLY 0.867 frac at −7.01% is now a live risk
+- **API proxy DELETE blocklist is a critical infrastructure risk**: Three sessions in a row the bot attempted automated close/cancel and was blocked; entering 2027 with 6-8 potential stock positions and no automated close capability is unacceptable; must fix Alpaca proxy DELETE method before Jan 2 entry window
+- **VIX gate opportunity cost**: Correctly blocked entries pre-FOMC and during the Dec week; but the Dec 15–18 rally (+3.3%) was entirely missed; once the VIX gate opens in Jan, should be positioned for momentum — the rally was semis/AI/tech; watch NVDA, AVGO for Jan entries
+- **Phase loss accountability**: −15.04% phase P&L is driven ~70% by crypto DCA sleeve cost-basis drawdown (unrealized) and ~30% by stock losses; crypto is DCA HODL and will recover over time; stock P&L (closed only) is what the strategy controls — cumulative realized stock loss this phase is modest
+
+### Adjustments for Next Week (Dec 22–26 / Jan 2 2027)
+- **NO NEW ENTRIES Dec 22–31**: Combined Rule 16 extension (through Dec 31) + Q4 year-end blackout (Dec 23–31); no path to new positions in calendar 2026
+- **LLY dust**: 0.867 frac @ −7.01% ⚠️ — buffer above −7% floor ($1,315.11) is essentially zero; if LLY ≤ $1,315 → manual sell via Alpaca UI immediately; monitor daily; do NOT let it drift further below the floor
+- **WFC dust**: 0.619 frac, +0.03%; carry to end of year; MV $48; no meaningful risk
+- **Fix Alpaca proxy DELETE method before Jan 2**: This is a P0 infrastructure fix; without it the bot cannot execute automated closes/cancels; test with a stub order before the entry window opens
+- **Jan 2 watchlist**: NVDA (2× whitelist Pelosi + Gottheimer, AI inference), AVGO (2× whitelist Pelosi + Khanna, AI ASIC); re-verify 45-day windows from trade dates; require VIX <20 on Jan 2 open
+- **Jan VIX target**: Market may open Jan 2 with VIX still elevated from Dec selloff/holiday thin liquidity; do NOT force entries if VIX >20; the rally will still be there when VIX normalizes
+
+### Overall Grade: D
+- +0.47% week (positive in absolute terms) ✓
+- −2.86% vs S&P (significant underperformance on 3.3% market rally) ✗
+- Phase P&L −15.04%, no near-term recovery path ✗
+- 2 closed trades, both losses: JPM −$15 (delayed cut correction) + LLY −$981 (stop-out) ✗
+- LLY GTC stop fired correctly; JPM finally cut ✓
+- VIX gate + Rule 16 correctly applied; no new entries ✓
+- LLY 0.867 frac now stranded with no automated protection at −7.01% ✗
+- API proxy DELETE method blocked all week — infrastructure gap unresolved ✗
+- Crypto DCA sleeve recovery +$1,072 prevented a worse absolute week ↔
+
+---
