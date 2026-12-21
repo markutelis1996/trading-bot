@@ -16670,3 +16670,45 @@ CLEAN — no stop-outs overnight. No open orders.
 **Crypto DCA (read-only, UNTOUCHABLE):** BTC $16,336.54 | ETH $9,730.86 | SOL $5,588.18 | LINK $5,788.77 | Total ~$37,444
 
 **Notes:** Day P&L +$2,260.69 (+2.73%) driven almost entirely by crypto DCA sleeve appreciation (BTC/ETH/SOL/LINK all up 0.3–0.8% intraday). Stock positions show 0% day change. **⚠️ LLY dust breached −7% rule: −7.01% (close $1,315.00 vs floor $1,315.11) — manual market sell required at Monday open via Alpaca UI; no automated stop possible on fractional shares.** WFC dust +0.03%, negligible. 0 trades today; 0 this week. Rule 16 extension + VIX gate closed (~23–24) block all new entries rest of Q4 2026. Next actionable event: Monday open → LLY dust sell.
+
+---
+
+## 2026-12-21 - Market-Open Session
+
+**Portfolio:** $83,271.26 equity | **Cash:** $46,383.48 (55.7%) | **Stocks:** ~$1,189 (1.4%) | **Crypto DCA:** ~$36,888 (UNTOUCHABLE)
+
+### Execution Status
+- Orders placed: 0 — MISSED WINDOW (routine ran after 4:00 PM ET close)
+- Market closed: 21:00 UTC / 4:00 PM ET; quotes show AH prices only
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 0.867 frac | 0.867498762 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780301 | ✓ fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs today. LLY showed 0% change in regular session (open/close both ~$1,315).
+
+### Step 1b — Live Price Re-verification (AH, 21:00 UTC)
+| Ticker | Entry | Live AH Bid | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|-------------|------|-----------|--------|--------|
+| LLY | $1,414.10 | $1,242.79 | −12.11% | $1,315.11 | −$72.32 BREACHED | ⚠️ CUT MISSED — execute Dec 22 open |
+| WFC | $78.38 | $74.11 | −5.45% | $72.89 | $1.22 (1.6%) | HOLD dust |
+
+### Rules
+- Rule 16 extension ACTIVE → NO new entries Dec 21–31, 2026
+- Q4 blackout: Dec 26–31 formal window; pre-blackout extension blocks entries now
+- VIX: ~17.72 (open), gate was open but no actionable setups + no new entries allowed
+
+### Open Positions
+| # | Ticker | Shares | Entry | AH Bid | P&L% | Stop | Status |
+|---|--------|--------|-------|--------|------|------|--------|
+| 1 | LLY | 0.867 frac | $1,414.10 | $1,242.79 | −12.11% | none (fractional) | ⚠️ CUT AT DEC 22 OPEN — mandatory |
+| 2 | WFC | 0.619 frac | $78.38 | $74.11 | −5.45% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 21+): 0/7
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- Phase P&L: ~−$17,174 (−17.17%)
+- **ACTION REQUIRED: LLY cut order must execute at Dec 22 market open (9:30 AM ET)**
+
