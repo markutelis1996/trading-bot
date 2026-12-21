@@ -18081,3 +18081,84 @@ Note: AH bids are thin/unreliable (same stale pattern as prior sessions). Regula
 
 ### Decision
 **HOLD all positions.** No new entries (Rule 16 + VIX gate). Watch LLY ≤ $1,315.11 for manual cut trigger. Stop ca4aa232 provides automated backstop at $1,306.13 if manual execution fails.
+
+## 2026-12-21 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 0.867 frac | 0.867498762 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780301 | ✓ fractional rounding |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+**⚠️ CRITICAL: LLY closed Dec 18 at $1,315.00 → −7.01% from entry $1,414.10. -7% cut rule was TRIGGERED at Friday's close ($1,315.00 < $1,315.11 floor). No automated stop exists (fractional dust, ca4aa232 fully consumed Dec 18). Manual cut via Alpaca UI required at today's open.**
+
+### Account Snapshot
+- Portfolio equity: $83,546
+- Cash: $46,383.48 (55.5%)
+- Long MV: $37,162.52 (mostly crypto DCA sleeve, UNTOUCHABLE)
+- Stocks deployed: ~$1,190 (1.4%)
+- Reg T buying power: $93,957.11
+- Daytrade count: 0/3
+- Phase P&L: −$16,454 (−16.45%)
+- Trades this week (Dec 21+): 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | ~$81.30–81.60 | +0.4% today; Iranian tanker attacks 3-session gain |
+| Brent crude | ~$89.60–90.56 | +0.6–0.8%; geopolitical Hormuz risk; Goldman lifted Dec forecast to $105 |
+| S&P 500 futures | 7,077.25 +0.63% (CNN) / +0.4% (Bloomberg) | AI/tech recovery; "first 4-day streak of gains in 2 months" |
+| Nasdaq 100 futures | +0.6% | Cloud, cybersecurity, Big Tech leading |
+| VIX | 17.39 close Dec 18; ~17.72 today (+1.90%) | CALM zone; VIX gate NOW OPEN (<20) |
+| 10Y yield | ~4.98–5.0% | At 5% threshold — pressure on multiples |
+| Oil narrative | Iranian tanker attacks ongoing | Multiple tanker fires reported, Saudi-Houthi clashes intensifying near Bab el-Mandeb |
+
+**Today's events (Dec 21):**
+- No major US data. Chicago Fed National Activity Index 8:30 AM ET (low impact).
+- Nasdaq-100 rebalance takes effect at open: Anthropic (ANT), GM, Hilton, KMB, Medline added; Alnylam, CoreWeave, DXCM, MCHP, ODFL removed.
+- S&P 500 adds Cheniere Energy (LNG) and Roivant Sciences (ROIV).
+- Index rebalancing = short-term buying/selling pressure on affected names.
+
+**Week ahead key dates:**
+- Tue Dec 22: CB Consumer Confidence (prev 103.3, est 101.6–102); Paychex (PAYX) BMO; KB Home (KBH) AMC
+- Wed Dec 23: PCE Nov YoY (est 3.7%, prev 3.8%); Core PCE Nov YoY (est 3.4%, prev 3.3%); GDP Q3 final (est 4.3%); Durable Goods; New Home Sales. **BIG DATA DAY.**
+- Thu Dec 24: Jobless Claims; early close 1 PM ET
+- Fri Dec 25: Market closed (Christmas)
+
+### Live Price Verification
+| Ticker | Entry | Live Price (source) | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|---------------------|------|-----------|--------|--------|
+| LLY | $1,414.10 | ~$1,317 (Yahoo premarket Dec 21 6:28 AM ET) | −6.86% | $1,315.11 | $1.89 (0.14%) | ⚠️ CUT AT OPEN — Dec 18 close $1,315.00 breached −7% rule |
+| WFC | $78.38 | ~$78.40 (Dec 18 close; AH thin) | +0.03% | $72.89 | $5.51 (7.0%) | HOLD dust |
+
+Note: Alpaca AH bid for LLY showed $1,229.93 (Dec 18 21:00 ET) — confirmed as thin/stale AH tick; Yahoo Finance premarket $1,317.00 is authoritative.
+
+### Politician Signals (45-day window Nov 6 – Dec 21; $25K+ threshold; trade date basis)
+- **Pelosi**: Nov 16 "trade" = residential condo purchase, NOT a stock. Last stock buy: Jul 24–28 (158–165 days ago). OUTSIDE window. No signal.
+- **Khanna**: TSM buy Nov 19 (disclosed Dec 11, lag 20 days) → today is day 32 → WITHIN window. Size $1–15K → BELOW $25K minimum. SKIP.
+- **McCaul**: Last trades Aug 2026 → 110+ days ago. OUTSIDE window. No signal.
+- **Tuberville**: No qualifying buys found in window.
+- **Gottheimer**: No qualifying buys found meeting threshold.
+- **Mast**: No data found.
+- **→ NO actionable politician signals.** All whitelist politicians outside 45-day window or below $25K minimum.
+
+**Congress leaderboard 2026 (unchanged):** Pelosi #1 overall (5-yr +340.1% vs SPY +71.7%). Khanna leads AI-focused trades (+112% vs S&P Jan 2024–Apr 2026). Whitelist unchanged.
+
+### Trade Ideas
+**No trade ideas.** Blocking conditions:
+1. **Rule 16 extension ACTIVE** — Dec 21 is within 5-session pre-blackout window (Q4 blackout Dec 26–31). Hard rule, no exceptions.
+2. Even if unblocked: VIX open (17.72) + market rising = entry bias would exist for right setup. But no setups — all catalyst sources exhausted.
+
+### Risk Factors
+1. **PCE Wednesday Dec 23**: Core PCE est 3.4% (prev 3.3%) — if hot, hawkish repricing; 10Y could spike above 5% → tech/growth sell-off
+2. **Oil near $90**: Iranian attacks ongoing; Goldman $105 Dec target. Energy positive but broader macro headwind
+3. **LLY cut risk**: Dec 18 close breached −7% rule; dust position but rule is absolute — cut at open
+4. **Year-end liquidity**: 3.5 trading days this week; thin markets can amplify moves in either direction
+5. **10Y at 5%**: Rate pressure on high-multiple stocks continues
+
+### Decision
+**CUT LLY at market open** — Dec 18 close $1,315.00 triggered −7% hard rule (floor $1,315.11). No automated protection. Execute manual market sell of 0.867 frac shares via Alpaca UI at 9:30 AM ET. Expected proceed ~$1,141 at current level.
+**HOLD WFC dust** — +0.03%, buffer intact.
+**No new entries** — Rule 16 extension active through Dec 31.
