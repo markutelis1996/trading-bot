@@ -16776,3 +16776,56 @@ No sharp intraday moves requiring investigation. Rule 16 extension + market clos
 
 **Notes:** Day P&L −$936.99 (−1.10%) driven by crypto sleeve mark-to-market decline since Dec 18 close (last trading day). Stock dust positions unchanged — LLY recovered slightly to $1,320.79 from Dec 18 close $1,315.00, but still −6.60% from entry. LLY sell order dda0b2a5 (DAY market, 0.867 frac shares) placed Dec 21 midday, confirmed pending execution at Dec 22 market open (9:30 AM ET); not yet filled as of this snapshot. Mandatory cut: Dec 18 close $1,315.00 breached −7% floor ($1,315.11). After fill, only WFC dust (~$48) remains as stock exposure. Rule 16 extension + no VIX gate issue today (VIX ~17.72) but Rule 16 blocks all new entries rest of Q4 2026. 0 new entries this week. Rest of Q4: hold-only, monitor LLY fill confirmation.
 
+
+---
+
+## 2026-12-22 - Reconciliation
+
+| Ticker | Log Qty | Broker Qty | Status | Cause | Realized P&L |
+|--------|---------|------------|--------|-------|--------------|
+| LLY | 0.867 frac | 0 | SOLD ✓ | DAY market order dda0b2a5 executed at Dec 22 open (9:30 AM ET) | ~−$67 (est. fill ~$1,336.57; proceeds $1,159.34; entry $1,414.10; −5.5%) |
+| WFC | 0.619 frac | 0.618780301 | ✓ Match | fractional rounding | — |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE | — | — |
+
+LLY fill verification: cash increased $1,159.34 ($47,542.82 − $46,383.48 prior) ÷ 0.8675 shares = ~$1,336.57/share estimated fill. Exact fill not available via API (order cleared from open orders list).
+
+---
+
+## 2026-12-22 - Market-Open Session
+
+**Portfolio:** $84,976.46 equity | **Cash:** $47,542.82 (56.0%) | **Stocks:** ~$48 WFC dust | **Crypto DCA:** ~$37,385 (UNTOUCHABLE)
+
+### Execution Status
+- Orders placed: 0 — no new entries (Rule 16 extension active through Dec 31)
+- LLY sell order dda0b2a5: CONFIRMED FILLED at Dec 22 open ✓
+
+### Step 0 — Reconciliation
+- LLY: log 0.867 frac → broker 0 → SOLD. Order dda0b2a5 (DAY market, placed Dec 21 midday) executed at 9:30 AM ET ✓
+- WFC: 0.619 frac ✓ match
+- Crypto: DCA sleeve present, UNTOUCHABLE
+
+### Step 1b — Live Price Re-verification
+| Ticker | Entry | Live AH Ask | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|-------------|------|-----------|--------|--------|
+| WFC | $78.38 | $82.63 (AH wide spread) | +5.4% | $72.89 | $9.74 (12.5%) | HOLD dust |
+
+### Step 3 — Rule Check
+- **Rule 16 extension ACTIVE** — no new entries Dec 21–31, 2026 (Q4 blackout pre-extension). Hard rule.
+- VIX: ~17.70 (gate open, but Rule 16 overrides — no entries regardless)
+- No setups exist + rules block anyway → NO TRADES
+
+### LLY Exit Record
+| Date | Ticker | Side | Shares | Entry | Exit (est) | Realized P&L | Reason |
+|------|--------|------|--------|-------|-----------|--------------|--------|
+| 2026-12-22 | LLY | SELL | 0.867 frac | $1,414.10 | ~$1,336.57 | ~−$67 (−5.5%) | −7% cut rule (Dec 18 close $1,315.00 breached floor $1,315.11); DAY market order placed Dec 21 midday |
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current (AH) | P&L% | Stop | Status |
+|---|--------|--------|-------|--------------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | ~$78.48 | +0.12% | none (fractional) | HOLD dust |
+
+- Trades this week (Dec 21+): 0 new entries / 1 exit (LLY)
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- Phase P&L: ~−$15,023 (−15.02%) after LLY proceeds received
+- Q4 plan: hold WFC dust, hold crypto DCA sleeve (UNTOUCHABLE), wait for Jan 2 2027
+
