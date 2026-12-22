@@ -16761,3 +16761,18 @@ No sharp intraday moves requiring investigation. Rule 16 extension + market clos
 - Phase P&L: ~−$17,259 (−17.26%) estimated post-LLY close
 - **LLY sell order dda0b2a5 executes at Dec 22 open — verify fill and log**
 
+
+---
+
+### Dec 22 - EOD Snapshot (Day 179, Monday)
+**Portfolio:** $83,955.21 | **Cash:** $46,383.48 (55.2%) | **Day P&L:** −$936.99 (−1.10%) | **Phase P&L:** −$16,044.79 (−16.04%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| LLY | 0.867 frac | $1,414.10 | $1,320.79 | +$6.32 (+0.48%) | −$80.95 (−6.60%) | none (fractional) ⚠️ SELL PENDING dda0b2a5 |
+| WFC | 0.619 frac | $78.38 | $78.48 | +$0.23 (+0.29%) | +$0.06 (+0.12%) | none (fractional) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $15,950 | ETH $9,402 | SOL $5,427 | LINK $5,598 | Total ~$36,377
+
+**Notes:** Day P&L −$936.99 (−1.10%) driven by crypto sleeve mark-to-market decline since Dec 18 close (last trading day). Stock dust positions unchanged — LLY recovered slightly to $1,320.79 from Dec 18 close $1,315.00, but still −6.60% from entry. LLY sell order dda0b2a5 (DAY market, 0.867 frac shares) placed Dec 21 midday, confirmed pending execution at Dec 22 market open (9:30 AM ET); not yet filled as of this snapshot. Mandatory cut: Dec 18 close $1,315.00 breached −7% floor ($1,315.11). After fill, only WFC dust (~$48) remains as stock exposure. Rule 16 extension + no VIX gate issue today (VIX ~17.72) but Rule 16 blocks all new entries rest of Q4 2026. 0 new entries this week. Rest of Q4: hold-only, monitor LLY fill confirmation.
+
