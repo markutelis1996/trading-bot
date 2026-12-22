@@ -16712,3 +16712,52 @@ CLEAN — no stop-outs today. LLY showed 0% change in regular session (open/clos
 - Phase P&L: ~−$17,174 (−17.17%)
 - **ACTION REQUIRED: LLY cut order must execute at Dec 22 market open (9:30 AM ET)**
 
+---
+
+## 2026-12-21 - Midday Scan
+
+**Portfolio:** $83,430.10 equity (AH) | **Cash:** $46,383.48 (55.6%) | **Stocks:** ~$1,142 dust | **Crypto DCA:** ~$35,905 (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Match? |
+|--------|---------|------------|--------|
+| LLY | 0.867 frac | 0.867498762 | ✓ fractional rounding |
+| WFC | 0.619 frac | 0.618780301 | ✓ fractional rounding |
+
+CLEAN — no stop-outs since market-open. No prior open orders.
+
+### Position Status (AH prices, market closed ~8 PM ET)
+| Ticker | Shares | Entry | Current | P&L% (entry) | −7% Floor | Buffer | Stop | Status |
+|--------|--------|-------|---------|---------------|-----------|--------|------|--------|
+| LLY | 0.867 frac | $1,414.10 | $1,315.85 | −6.948% | $1,315.11 | $0.74 (0.05%) | none (fractional) | SELL ORDER PLACED |
+| WFC | 0.619 frac | $78.38 | $78.25 | −0.17% | $72.89 | $5.36 (6.8%) | none (fractional) | HOLD dust |
+
+### Step 3 — Cut Executed: LLY
+- Dec 18 close $1,315.00 breached −7% floor ($1,315.11) → cut mandated
+- Market-open routine ran late (after 4 PM ET) — cut window was missed
+- Current price −6.948% (barely above −7% floor; $0.74 buffer = one bad tick)
+- **Market sell order placed:** order ID dda0b2a5, qty 0.867498762 frac, DAY order
+- Fills at Dec 22 open (9:30 AM ET); expires Dec 22 4 PM ET
+- Estimated realized P&L: **~−$85.23 (−6.948%)** at ~$1,315.85 expected fill
+
+### Step 4 — Stop Tightening
+None. No position at +15%/+20% threshold.
+
+### Step 5 — Thesis Check
+- **LLY**: Cut executing. Dust position, no meaningful thesis impact.
+- **WFC**: −0.17%, buffer intact. HOLD.
+
+### Step 6 — Research
+No sharp intraday moves requiring investigation. Rule 16 extension + market closed → no new entries.
+
+### Open Positions (pending Dec 22 open)
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | LLY | 0.867 frac | $1,414.10 | $1,315.85 | −6.948% | none | SELL ORDER PENDING (dda0b2a5) — fills Dec 22 open |
+| 2 | WFC | 0.619 frac | $78.38 | $78.25 | −0.17% | none | HOLD dust |
+
+- Trades this week (Dec 21+): 0/7 (LLY sell is an exit, not a new entry)
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- Phase P&L: ~−$17,259 (−17.26%) estimated post-LLY close
+- **LLY sell order dda0b2a5 executes at Dec 22 open — verify fill and log**
+
