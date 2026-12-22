@@ -18162,3 +18162,84 @@ Note: Alpaca AH bid for LLY showed $1,229.93 (Dec 18 21:00 ET) — confirmed as 
 **CUT LLY at market open** — Dec 18 close $1,315.00 triggered −7% hard rule (floor $1,315.11). No automated protection. Execute manual market sell of 0.867 frac shares via Alpaca UI at 9:30 AM ET. Expected proceed ~$1,141 at current level.
 **HOLD WFC dust** — +0.03%, buffer intact.
 **No new entries** — Rule 16 extension active through Dec 31.
+
+---
+
+## 2026-12-22 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Match? | Notes |
+|--------|---------|------------|--------|-------|
+| LLY | 0.867 frac | 0.867498762 | ✓ | fractional rounding |
+| WFC | 0.619 frac | 0.618780301 | ✓ | fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. **LLY sell order dda0b2a5** (DAY market, 0.867498762 frac, placed Dec 21 midday) status: "accepted" — PENDING execution at 9:30 AM ET today. Order expires Dec 22 4 PM ET. Expected fill ~$1,315–$1,340 at open.
+
+### Account Snapshot
+- Portfolio equity: $83,462.92
+- Cash: $46,383.48 (55.5%)
+- Long MV: $37,079.44 (stocks ~$1,208 dust + crypto ~$35,871 UNTOUCHABLE)
+- Reg T buying power: $93,975.21
+- Daytrade count: 0/3
+- Phase P&L: ~−$16,537 (−16.54%)
+- Trades this week (Dec 21+): 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| Brent crude | ~$89.20–90.53 (Dec 21) | +0.6%; elevated on tanker attacks / Hormuz tensions |
+| WTI crude | ~$81.74 (Dec 21) | +0.6%; Jan futures expired Dec 21, now Feb contract |
+| S&P 500 Mar-27 futures (ESH27) | $7,424.75 (+0.13%) | Dec 21 5:31 PM settlement; tech-led recovery |
+| VIX | 17.70 (Yahoo, Dec 22) | Well below Dec peak of 25.40 (Dec 15); −30% over 5 days |
+| 10Y yield | ~5.0% | Fed hiked Dec 9; Jan 2027 hike possible if PCE hot |
+
+**Today's events (Dec 22):**
+- CB Consumer Confidence 10:00 AM ET (est 98.3, prev 103.3)
+- PAYX BMO: EPS est $1.28 / rev $1.62B — labor market read, no position relevance
+- FDA PDUFA decision: MLYS Lorundrostat (hypertension) at 9 AM — binary event, not held
+- KBH earnings AMC — homebuilder, not held, Rule 16 blocks anyway
+
+**Tomorrow Dec 23 — MEGA data day (8:30 AM ET):**
+- Q3 GDP final (est +4.3%)
+- Nov PCE (est +0.2% MoM, 3.7% YoY); Core PCE (est +0.2% MoM, 3.3% YoY) — THE market-mover
+- Durable Goods Orders (est +0.1% MoM)
+- Personal Spending (est +0.3% MoM)
+- If Core PCE hot → Jan 2027 rate hike likely → risk-off for growth/tech
+
+**Dec 24:** Early close 1 PM ET | **Dec 25:** Market closed
+
+### Sector Momentum (YTD through Dec 15–18, 2026)
+1. Energy (XLE): +29–37% YTD — #1; Schwab "More Favored"
+2. Health Care (XLV): +15–30% YTD — strong 3-month momentum
+3. Consumer Staples (XLP): +13–16% YTD
+4. Industrials (XLI): +5–10% YTD
+5. Info Tech (XLK): +2–6% YTD (recent recovery: NVDA +11%, AMD +21%, GEV +17% last week)
+6. Communication Services (XLC): −6–12% YTD — worst sector
+
+### Politician Signals (45-day window Nov 7 – Dec 22; $25K+ trade-date basis)
+- **Pelosi**: Last stock buy Jul 24–28 → 147–152 days ago. FAR outside window. No signal.
+- **Gottheimer (Josh)**: MSFT options BUY Nov 11, filed Dec 15 ($500K–$1M). Trade date Nov 11 → today Dec 22 = 41 days → within window. Size qualifies. Tech/AI sector momentum aligns. **1 whitelist politician + sector momentum = primary catalyst eligible.** HOWEVER: window expires Dec 26 (Nov 11 + 45 days). We cannot trade until Jan 2 at earliest → signal expired by then. NOT actionable. Note expired.
+- **Khanna (Ro)**: NOW buy Nov 9 ($15–50K, straddles $25K minimum) → day 43 → barely within window. Window expires Dec 24. No actionable path before expiry. NOT actionable.
+- **McCaul**: Last qualifying trade Aug 2026 → >110 days. Outside window.
+- **Tuberville, Mast**: No qualifying buys found.
+- **→ NO actionable politician signals.** All signals expire during the Rule 16 blackout before next tradeable date (Jan 2, 2027).
+
+**Congress leaderboard 2026:** Pelosi #1 (5-yr +340.1% vs SPY +71.7%). Whitelist unchanged.
+
+### Trade Ideas
+**No trade ideas.** Two blocking conditions both active:
+1. **Rule 16 extension** — no new entries Dec 21–31. Q4 blackout Dec 26–31 formal; pre-blackout extension blocks entries now. Hard rule, confirmed by Jun/Sep 2026 stop-outs.
+2. **Politician signal expiry** — only qualifying signals (Gottheimer MSFT, Khanna NOW) both expire during the blackout window, before next tradeable date Jan 2.
+
+### Risk Factors
+1. **PCE Dec 23 (8:30 AM ET)**: Core PCE est 3.3% YoY; if hot → Jan 2027 rate hike locked in → growth/tech sell-off
+2. **Holiday thin liquidity**: Dec 24 early close (1 PM), Dec 25 closed; thin markets amplify moves
+3. **Oil ~$90 Brent**: Iranian tanker attacks ongoing; geopolitical risk premium elevated
+4. **10Y at ~5%**: Fed hiking cycle (Dec 9 hike); rate pressure on multiples
+5. **LLY fill risk**: DAY order at open — confirm fill logged; if order fails (rejected/expired), re-place immediately
+
+### Decision
+**LLY sell order dda0b2a5 executes at 9:30 AM ET open** — confirm fill and log realized P&L in TRADE-LOG. Expected realized P&L ~−$67 to −$80 (entry $1,414.10, expected fill $1,315–1,340).
+**HOLD WFC dust** — +0.12%, buffer intact ($72.89 floor vs ~$78.48 price).
+**NO new entries** — Rule 16 extension + Q4 blackout through Dec 31. Next tradeable date: Jan 2, 2027.
