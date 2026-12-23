@@ -18243,3 +18243,7 @@ CLEAN — no stop-outs overnight. **LLY sell order dda0b2a5** (DAY market, 0.867
 **LLY sell order dda0b2a5 executes at 9:30 AM ET open** — confirm fill and log realized P&L in TRADE-LOG. Expected realized P&L ~−$67 to −$80 (entry $1,414.10, expected fill $1,315–1,340).
 **HOLD WFC dust** — +0.12%, buffer intact ($72.89 floor vs ~$78.48 price).
 **NO new entries** — Rule 16 extension + Q4 blackout through Dec 31. Next tradeable date: Jan 2, 2027.
+
+## 2026-12-22 - Midday Addendum
+
+No action. WFC 0.619 frac at $78.34 (−0.05% from entry $78.38) — well above −7% floor ($72.89). No open orders. Crypto sleeve (BTC/ETH/SOL/LINK) filtered — untouchable. Rule 16 blackout active. Next tradeable date: Jan 2, 2027.
