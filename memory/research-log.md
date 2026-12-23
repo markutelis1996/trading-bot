@@ -18247,3 +18247,96 @@ CLEAN — no stop-outs overnight. **LLY sell order dda0b2a5** (DAY market, 0.867
 ## 2026-12-22 - Midday Addendum
 
 No action. WFC 0.619 frac at $78.34 (−0.05% from entry $78.38) — well above −7% floor ($72.89). No open orders. Crypto sleeve (BTC/ETH/SOL/LINK) filtered — untouchable. Rule 16 blackout active. Next tradeable date: Jan 2, 2027.
+
+---
+
+## 2026-12-23 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Match? | Notes |
+|--------|---------|------------|--------|-------|
+| WFC | 0.619 frac | 0.618780301 | ✓ | fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $84,563.20
+- Cash: $47,542.78 (56.2%)
+- Long MV: $37,020.42 (~$48 WFC dust + ~$36,972 crypto UNTOUCHABLE)
+- Reg T buying power: $95,134.28
+- Daytrade count: 0/3
+- Phase P&L: ~−$15,437 (−15.44%)
+- Trades this week (Dec 21+): 0/7
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| Brent crude | ~$93.07 (−0.88%) | Elevated; Hormuz attacks ongoing; Dec 21 $90.53 |
+| WTI crude | ~$83–84 | Elevated; geopolitical premium persists |
+| S&P 500 Mar27 futures (ESH27) | ~7,381–7,394 | SPY +0.13% at 6:40 AM ET; Nasdaq under pressure |
+| VIX | 17.28 (Yahoo, Dec 23 6:34 AM ET) | Normal zone; −27% over 5 days |
+| 10Y yield | ~5.0% | Fed hiked Dec 9 (4.00–4.25%); 80% Jan hike priced |
+| Fear & Greed | ~40 (Fear) | Elevated caution; chip bill overhang |
+
+**Today's data releases (8:30 AM ET):**
+- Final GDP Q3: est 4.3% (prior 4.3% — no revision expected)
+- Core PCE m/m Nov: est 0.2% (prev 0.3%) — THE key release; YoY est ~3.3%
+- Personal Income m/m: est 0.3%
+- Durable Goods m/m: est −0.5%
+- Building Permits: est (8:00 AM ET)
+- **If Core PCE inline/softer → mild risk-on; if hot → risk-off; Jan hike at 80% already priced**
+
+**Today's other catalysts:**
+- **GILD PDUFA Anito-cel**: 9 AM ET — binary event; not held; Rule 16 blocks anyway
+- **Chip Export Bill (Export Controls Modernization Act)**: Passed Congress 331-0 on Dec 21. Trump told WSJ early Dec 23 it would "likely cause a large-scale trade war, and worse" — has NOT signed or vetoed. SMH −4.74% on Dec 22; recovering slightly premarket (−0.65% at 6:40 AM ET). Trump veto = bullish surprise for semis. Signing = further NVDA/AMD/MU pressure.
+- **Rare earths rally**: MP Materials +13.95% Dec 22; +6.47% premarket Dec 23 (China trade-war hedge thesis)
+
+**Market tone:** Holiday thin liquidity. Dec 24 early close 1 PM ET; Dec 25 closed. Nasdaq diverging lower vs Dow/S&P (chip bill + AI hardware pressure). SPY holding near flat.
+
+### Sector Momentum (YTD through Dec 18, 2026)
+1. Energy (XLE): +29–37% YTD — #1
+2. Health Care (XLV): +15–30% YTD
+3. Consumer Staples: +13–16% YTD
+4. Industrials: +5–10% YTD
+5. Info Tech (XLK): +2–6% YTD (recovering; chip bill headwind)
+6. Financials (XLF): underperforming; Fed hiking cycle pressure
+
+### Politician Signals (45-day window Nov 8 – Dec 23; trade-date basis; $25K+ minimum)
+- **Pelosi**: Last qualifying buy = BE Jul 28 (149 days ago). FAR outside 45-day window. Most recent filing Nov 6 (WBD sale only). No new buys. NOT actionable.
+- **Khanna (Ro)**: NOW buy Nov 9 ($15–50K) → day 44 → barely in window. Window expires Dec 24. NOT actionable: Rule 16 blocks until Jan 2; signal expired before next tradeable date. NOT actionable.
+- **Gottheimer**: MSFT options BUY Nov 11 → day 42 → window expires Dec 26. Same issue — expired before Jan 2. NOT actionable.
+- **McCaul**: Last qualifying trade Aug 2026 — 110+ days. Outside window.
+- **Tuberville, Mast**: No qualifying buys found in window.
+- **McConnell WFC Dec 1**: McConnell NOT on whitelist. Skip.
+- **→ NO actionable politician signals.** All signals expire during the Rule 16 blackout before next tradeable date Jan 2, 2027.
+
+### Live Quote — WFC (held position)
+| Ticker | Entry | AH Ask (Dec 22 ~9 PM ET) | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|---------------------------|------|-----------|--------|--------|
+| WFC | $78.38 | $82.63 (AH wide spread) | +5.4% | $72.89 | $9.74 (12.5%) | HOLD dust |
+
+WFC news: JPMorgan upgraded to Overweight (PT $92) Dec 17; Oppenheimer upgraded to Outperform (PT $105) Dec 18; Truist raised PT to $96 Dec 16. All PTs $92–105 vs current ~$78. WFC earnings Jan 13, 2027 (est EPS $1.89). Thesis intact but dust position has negligible impact. 52-week low was Dec 15 ($72.52).
+
+### Trade Ideas
+**No trade ideas.** Two hard blockers:
+1. **Rule 16 extension ACTIVE** — no new entries Dec 21–31, 2026. Q4 blackout Dec 26–31 formal; pre-blackout extension blocks entries now. Next tradeable date: Jan 2, 2027.
+2. **PCE binary at 8:30 AM ET** — even without Rule 16, entering with PCE pending in thin holiday market would violate the macro uncertainty principle.
+
+**Jan 2 watchlist (for next session — bookmarked, NOT trade ideas today):**
+- WFC: accumulate if Rule 16 lifts and Jan hike not 100% locked in; PT consensus $92–105; Q4 earnings Jan 13 catalyst; entry zone ~$78–80
+- MP Materials (MP): China retaliation/rare earth scarcity play; +13.95% Dec 22; watch for pullback to $35–36 entry
+- GILD: if Anito-cel approved today, creates setup for Jan entry with fresh FDA catalyst
+
+### Risk Factors
+1. **PCE hot (>0.2% m/m or YoY >3.4%)**: Jan hike probability spikes above 80% → sharp rate selloff → tech/growth hit
+2. **Chip export bill signed**: Trump signs = further NVDA/AMD/MU leg down; SMH could retest lows
+3. **Trump veto**: Would spike semis (NVDA, MU, AMD) — but we can't enter (Rule 16)
+4. **Holiday thin liquidity**: Dec 24 early close (1 PM ET); vol can amplify moves 2–3x
+5. **WFC dust −7% rule**: floor $72.89; current ~$78–82; ample buffer; no action needed
+6. **Oil ~$93 Brent**: Hormuz risk elevated; positive for energy but macro headwind if $100+
+
+### Decision
+**HOLD WFC dust** — +5.4% buffer, floor intact at $72.89, well clear of −7% cut rule.
+**NO new entries** — Rule 16 extension active through Dec 31. No exceptions.
+**Next tradeable date: Jan 2, 2027** — PCE result today informs the macro backdrop for that session.
