@@ -16840,3 +16840,15 @@ LLY fill verification: cash increased $1,159.34 ($47,542.82 − $46,383.48 prior
 No losers to cut. No stops to tighten. Rule 16 blackout active. No action taken.
 
 ---
+
+### Dec 23 - EOD Snapshot (Day 181, Wednesday)
+**Portfolio:** $84,402.58 | **Cash:** $47,542.82 (56.4%) | **Day P&L:** +$447.37 (+0.53%) | **Phase P&L:** −$15,597.42 (−15.60%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $78.48 | +$0.18 (+0.23%) | +$0.06 (+0.13%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $16,372 | ETH $9,482 | SOL $5,447 | LINK $5,511 | Total ~$36,812
+
+**Notes:** Quiet pre-Christmas session. Rule 16 blackout active through Dec 31 — no new entries. Only stock position is WFC fractional dust (+0.13%). Day P&L +$447 driven entirely by crypto sleeve mark-to-market recovery (ETH +0.90% intraday). No orders placed, no stops to manage. Portfolio: 56.4% cash, ~43.6% crypto DCA, <0.1% stock dust. 0 new entries this week (Rule 16). 0 open orders. Hold everything through year-end; next entry window Jan 2, 2027.
+
