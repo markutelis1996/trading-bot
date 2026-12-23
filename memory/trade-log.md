@@ -16852,3 +16852,41 @@ No losers to cut. No stops to tighten. Rule 16 blackout active. No action taken.
 
 **Notes:** Quiet pre-Christmas session. Rule 16 blackout active through Dec 31 — no new entries. Only stock position is WFC fractional dust (+0.13%). Day P&L +$447 driven entirely by crypto sleeve mark-to-market recovery (ETH +0.90% intraday). No orders placed, no stops to manage. Portfolio: 56.4% cash, ~43.6% crypto DCA, <0.1% stock dust. 0 new entries this week (Rule 16). 0 open orders. Hold everything through year-end; next entry window Jan 2, 2027.
 
+---
+
+## 2026-12-23 - Market-Open Session
+
+**Portfolio:** $84,443.63 equity | **Cash:** $47,542.78 (56.3%) | **Stocks:** ~$49 WFC dust | **Crypto DCA:** ~$36,852 (UNTOUCHABLE)
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Status | Notes |
+|--------|---------|------------|--------|-------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match | fractional rounding |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | filtered | UNTOUCHABLE | |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Live Price Re-verification (Step 1b)
+| Ticker | Entry | Live Ask | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|----------|------|-----------|--------|--------|
+| WFC | $78.38 | $82.65 | +5.4% | $72.89 | $9.76 (12.5%) | HOLD dust |
+
+### Execution Status
+- Orders placed: 0 — Rule 16 extension ACTIVE through Dec 31, 2026 (hard block)
+- No new entries permitted regardless of setup quality or PCE outcome
+
+### Rule Check (Step 3)
+- **Rule 16 extension ACTIVE** — no new entries Dec 21–31. Next tradeable date: Jan 2, 2027.
+- PCE Nov (8:30 AM ET): est 0.2% m/m; binary event would not unlock trading anyway
+- Chip export bill (Trump veto/sign pending): semis volatile; not actionable (Rule 16)
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $82.65 | +5.4% | none (fractional dust) | HOLD |
+
+- Trades this week (Dec 21+): 0 new entries
+- Rule 16 extension: active → no new entries rest of Q4 2026
+- Phase P&L: ~−$15,557 (−15.56%)
+- Next action: Jan 2, 2027 pre-market research
+
