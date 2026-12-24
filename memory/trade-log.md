@@ -16890,3 +16890,17 @@ CLEAN — no stop-outs overnight. No open orders.
 - Phase P&L: ~−$15,557 (−15.56%)
 - Next action: Jan 2, 2027 pre-market research
 
+
+## 2026-12-23 - Midday Scan
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders.
+
+| # | Ticker | Shares | Entry | Midday | P&L% | Action |
+|---|--------|--------|-------|--------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $79.41 | +1.31% | HOLD |
+
+No losers to cut. No stops to tighten (dust, no stop). Rule 16 blackout active. No action taken.
+
+**PCE Nov 2026 (8:30 AM ET):** Core PCE YoY 3.41% (est 3.3%) — slight upside miss; MoM 0.2% in-line. Jan 2027 hike ~85% priced. WFC holds +1.31% well above −7% floor ($72.89). Mildly hawkish macro but negligible impact on dust position.
+
+---

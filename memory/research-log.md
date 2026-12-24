@@ -18340,3 +18340,17 @@ WFC news: JPMorgan upgraded to Overweight (PT $92) Dec 17; Oppenheimer upgraded 
 **HOLD WFC dust** — +5.4% buffer, floor intact at $72.89, well clear of −7% cut rule.
 **NO new entries** — Rule 16 extension active through Dec 31. No exceptions.
 **Next tradeable date: Jan 2, 2027** — PCE result today informs the macro backdrop for that session.
+
+## 2026-12-23 - Midday Addendum
+
+**PCE Nov 2026 actual (8:30 AM ET):**
+- Core PCE YoY: **3.41%** (est 3.3%; prior 3.3%) — slightly hot; highest since Nov 2023
+- Core PCE MoM: **0.2%** (in-line)
+- Headline PCE YoY: **3.8%** (est 3.7%) — slight upside
+- Q3 GDP final: 4.3% (in-line; no revision)
+
+**Market read:** Mildly hawkish. Jan 2027 rate hike probability ~85% (up from ~80% pre-print). Markets absorbing — SPY near flat; WFC +1.31% intraday (higher rates = NIM tailwind for banks).
+
+**No action.** Rule 16 blackout active through Dec 31. WFC dust HOLD. Next tradeable date: Jan 2, 2027.
+
+---
