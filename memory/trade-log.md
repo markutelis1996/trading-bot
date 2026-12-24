@@ -16904,3 +16904,16 @@ No losers to cut. No stops to tighten (dust, no stop). Rule 16 blackout active. 
 **PCE Nov 2026 (8:30 AM ET):** Core PCE YoY 3.41% (est 3.3%) — slight upside miss; MoM 0.2% in-line. Jan 2027 hike ~85% priced. WFC holds +1.31% well above −7% floor ($72.89). Mildly hawkish macro but negligible impact on dust position.
 
 ---
+
+---
+
+### Dec 24 - EOD Snapshot (Day 182, Thursday)
+**Portfolio:** $84,664.62 | **Cash:** $47,542.78 (56.2%) | **Day P&L:** +$262.04 (+0.31%) | **Phase P&L:** −$15,335.38 (−15.33%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $79.65 | +$0.24 (+0.30%) | +$0.79 (+1.62%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $16,425 | ETH $9,518 | SOL $5,522 | LINK $5,608 | Total ~$37,073
+
+**Notes:** Christmas Eve half-day session (market closed 1 PM ET). Rule 16 blackout active through Dec 31 — no new entries. WFC dust +0.30% intraday, +1.62% unrealized. Day P&L +$262 driven by crypto sleeve mark-to-market (BTC +0.10%, ETH −0.50%, SOL/LINK flat). No trades, no orders, no stop adjustments. 0 new entries this week. Portfolio: 56.2% cash, ~43.8% long (crypto DCA + WFC dust). Next tradeable date: Jan 2, 2027.
