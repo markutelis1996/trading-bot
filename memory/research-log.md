@@ -18354,3 +18354,70 @@ WFC news: JPMorgan upgraded to Overweight (PT $92) Dec 17; Oppenheimer upgraded 
 **No action.** Rule 16 blackout active through Dec 31. WFC dust HOLD. Next tradeable date: Jan 2, 2027.
 
 ---
+
+## 2026-12-24 - Pre-market Research (Christmas Eve)
+
+### Reconciliation
+CLEAN — WFC 0.619 frac = broker 0.618780301 (fractional rounding). No stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $85,513.90
+- Cash: $47,542.78 (55.6%)
+- Long MV: $37,971.12 (~$37,922 crypto DCA + ~$49 WFC dust)
+- Buying power (Reg T): $95,134.85
+- Phase P&L: ~−$14,486 (−14.49%)
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| S&P 500 (ESH7) | 7,454.75 +0.18% | Dec 23 close 7,378 (+0.8%); back in black for Dec (+0.5% MTD) |
+| VIX | ~15.56 intraday | Closed ~15.68 Dec 23; below 16 first time since Oct 13; Santa Claus rally window open |
+| Brent crude | $90.15/bbl −0.3% | Trump: "no immediate plan" to strike Iran; geopolitical premium easing |
+| WTI crude | $81.18-81.32/bbl ~flat | 2026 avg $86.59; Dec 8 YTD high was $150 (Hormuz spike) |
+| 10Y yield | ~5.0% | Fed hiked to 4.00-4.25% Dec 9; 2+ more hikes signaled for 2027 |
+
+**Today's session:** Christmas Eve half-day — market closes 1 PM ET. No major news expected.
+
+**Today's economic release:**
+- Initial Jobless Claims 8:30 AM ET: est 190K vs prev 181K (low impact; thin holiday session)
+- No other US data
+
+**Dec 23 recap (after session):** Core PCE YoY 3.41% (hot), yet S&P 500 +0.8% — rally driven by China trade truce headlines late session. All 11 sectors green. VIX -9.6% to 15.68.
+
+### Live Quote — WFC (held position)
+| Ticker | Entry | AH Ask (Dec 23 close) | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|------------------------|------|-----------|--------|--------|
+| WFC | $78.38 | $82.65 (AH, wide spread) | +5.4% | $72.89 | $9.76 (12.5%) | HOLD dust |
+
+WFC: 52-wk range $72.52–$97.76. Earnings Jan 14, 2027. Analyst avg PT $94.10 (JPM Overweight, Oppenheimer Outperform, Truist Buy). RSI 46.81; below 50/200 MA; slowed Q4 buybacks. Down 15% YTD. No stop (fractional dust — Alpaca cannot place trailing on fractional). Thesis intact; hold for Jan 14 earnings catalyst.
+
+### Politician Signals (45-day window: Nov 9 – Dec 24, $25K+ BUY)
+| Politician | Ticker | Type | Size | Trade Date | Days Ago | Signal Level |
+|------------|--------|------|------|------------|----------|--------------|
+| McCaul | AMD | Stock BUY | $1M–$5M | Dec 16 | 8 days | Secondary (1 whitelist) |
+| Tuberville | META | Stock Option BUY | $100K–$250K | ~Dec 4 | 20 days | Watchlist (options, not direct) |
+| Khanna | JNJ | ETF BUY | $500K–$1M | ~Nov 21 | 33 days | Watchlist (ETF, not direct equity) |
+| Pelosi | KO | Corporate Bond BUY | $500K–$1M | Dec 13 | 11 days | NOT actionable (bond, not equity) |
+
+**→ No actionable signals today.** Rule 16 active through Dec 31 blocks all entries. AMD (McCaul $1M+ buy Dec 16) and META (Tuberville buy ~Dec 4) are strong **Jan 2 watchlist candidates** — both qualify as 1 whitelist politician signals, but need sector momentum confirmation at that session.
+
+### Trade Ideas
+**No trade ideas.** Rule 16 extension ACTIVE through Dec 31. No entries permitted. Period.
+
+**Jan 2 watchlist (bookmarked for next tradeable session):**
+- **AMD** ★★ — McCaul $1M-$5M stock BUY Dec 16 (8 days old, strong signal); AI/GPU sector momentum if Santa Claus rally extends; check Jan 2 live quote + sector momentum before entry
+- **WFC** ★ — add to dust if entry zone $78–80 holds; JPM Overweight, avg PT $94; Q4 earnings Jan 14 catalyst; hawkish Fed (NIM tailwind for banks)
+- **META** ★ — Tuberville option buy Dec 4; AI ad-spend thesis; require sector confirmation Jan 2
+
+### Risk Factors
+1. **Fed rate path**: 2+ hikes in 2027 signaled; inflation 3.41-3.8% core — persistent rate pressure on growth stocks
+2. **Holiday thin liquidity**: Half-day session today; Dec 26–Jan 2 volume remains thin; gaps possible on any headline
+3. **WFC −7% floor**: $72.89; current ~$79–83; 12.5% buffer — safe, no action needed
+4. **Oil geopolitical**: Iran risk easing (Trump statement) but Hormuz still a tail risk; watch for reversal
+
+### Decision
+**HOLD WFC dust** — +5.4% unrealized, floor $72.89 intact, no action needed.
+**NO new entries** — Rule 16 extension active through Dec 31. Hard rule, no exceptions.
+**Next tradeable date: Jan 2, 2027** — reassess AMD and META on that session using live quotes.
+
+---
