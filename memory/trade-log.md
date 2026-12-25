@@ -16917,3 +16917,13 @@ No losers to cut. No stops to tighten (dust, no stop). Rule 16 blackout active. 
 **Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $16,425 | ETH $9,518 | SOL $5,522 | LINK $5,608 | Total ~$37,073
 
 **Notes:** Christmas Eve half-day session (market closed 1 PM ET). Rule 16 blackout active through Dec 31 — no new entries. WFC dust +0.30% intraday, +1.62% unrealized. Day P&L +$262 driven by crypto sleeve mark-to-market (BTC +0.10%, ETH −0.50%, SOL/LINK flat). No trades, no orders, no stop adjustments. 0 new entries this week. Portfolio: 56.2% cash, ~43.8% long (crypto DCA + WFC dust). Next tradeable date: Jan 2, 2027.
+
+## 2026-12-24 - Midday Scan (Christmas Eve half-day)
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders.
+
+| # | Ticker | Shares | Entry | Midday | P&L% | Action |
+|---|--------|--------|-------|--------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $79.87 | +1.90% | HOLD |
+
+No losers to cut. No stops to tighten (dust, no GTC stop). Rule 16 blackout active through Dec 31. Market closed 1 PM ET (Christmas Eve half-day). No action taken.
