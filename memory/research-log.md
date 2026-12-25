@@ -18421,3 +18421,97 @@ WFC: 52-wk range $72.52–$97.76. Earnings Jan 14, 2027. Analyst avg PT $94.10 (
 **Next tradeable date: Jan 2, 2027** — reassess AMD and META on that session using live quotes.
 
 ---
+
+## 2026-12-25 - Pre-market Research (Christmas Day — Market CLOSED)
+
+### Reconciliation
+CLEAN — WFC 0.619 frac = broker 0.618780301 (fractional rounding). No stop-outs overnight. No open orders.
+Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
+
+### Account Snapshot
+- Portfolio equity: $86,834.30
+- Cash: $47,542.78 (54.8%)
+- Long MV: $39,291.52 (~$39,242 crypto DCA + ~$49 WFC dust)
+- Buying power (Reg T): $95,134.96
+- Phase P&L: ~−$13,165.70 (−13.17%)
+- Daytrade count: 0/3
+
+### Market Context
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | ~$80.43/bbl | Dec 25 last price (futures closed until Dec 27); WTI futures CLOSED |
+| Brent crude | ~$90.50/bbl | Dec 24 last close; down from $101.81 Dec 2 peak; Trump "no immediate Iran strike" |
+| S&P 500 (last) | ~7,390–7,450 | Dec 23 close; +~6% YTD. Market CLOSED today (Christmas Day) |
+| VIX | ~15.68 | Dec 23 close; well below 20; down from Nov 20 peak 35.89; 2026 avg 18.75 |
+| 10Y yield | ~5.0% | Fed hiked Dec 9 to 4.00–4.25%; 2+ more hikes signaled for 2027 |
+
+**Today's session:** Christmas Day — US markets FULLY CLOSED. No trading.
+**No economic releases today.** Next notable data: thin volume Dec 29–Jan 1 (holiday week). Markets reopen Jan 2.
+
+**Santa Claus Rally window:** Dec 24 – Jan 5 (last 5 trading days of Dec + first 2 of Jan). Historical: ~1.2% avg return, 76% hit rate. Current backdrop: VIX <16, PCE slightly hot (3.41% core), Jan hike ~85% priced.
+
+**Dec 23 recap:** Core PCE YoY 3.41% (hot), yet S&P +0.8% session — driven by China trade truce headlines. Airline stocks led (+2%); chips lagged (export bill headwinds).
+
+### Live Quote — WFC (held position)
+| Ticker | Entry | Last Close (Dec 24) | P&L% | −7% Floor | Buffer | Action |
+|--------|-------|----------------------|------|-----------|--------|--------|
+| WFC | $78.38 | $79.84 | +1.86% | $72.89 | $6.95 (8.8%) | HOLD dust |
+
+**WFC news (Dec 2026):**
+- Q4 2026 EPS est $1.80 (range $1.56–$2.13); earnings Jan 14, 2027 — upcoming catalyst
+- JPMorgan upgraded Dec 17 (Overweight). Avg PT consensus $94–98 vs current $79.84 (18–23% upside potential)
+- 29 analysts consensus Buy; range $79–$110; +23.8% upside potential per Investing.com
+- Cramer exiting Dec 14 (bearish sentiment signal — historically contrarian)
+- Slowed Q4 buybacks; below 50/200 MA (RSI 46.81 — neutral/slightly bearish momentum)
+- Thesis intact: Fed hiking (NIM tailwind), valuation cheap (P/E 11.2x), Jan 14 earnings catalyst
+
+### Sector Momentum (Dec 22, 2026 YTD)
+1. Energy (XLE): **+41.1% YTD** — #1; oil supply disruption all year; attractive valuation (P/E 13x)
+2. Materials (XLB): +15.9% YTD
+3. Health Care (XLV): +14.1% 3-month momentum (strongest short-term); +24.1% YTD
+4. Consumer Staples: +23.1% YTD
+5. Financials (XLF): underperforming / negative momentum; Fed hiking headwind on valuations
+6. Info Tech (XLK): +2–6% YTD; chip export bill drag; semis weak Dec
+7. Consumer Discretionary: −0.3% YTD (weakest sector fund)
+
+### Politician Signals (45-day window: Nov 10 – Dec 25; trade-date basis; $25K+ minimum)
+| Politician | Ticker | Type | Size | Trade Date | Days Ago | Signal Level |
+|------------|--------|------|------|------------|----------|--------------|
+| McCaul | AMD | Stock BUY | $1M–$5M | Dec 16 | 9 days | Secondary (1 whitelist + needs sector momentum Jan 2) |
+| Tuberville | BAC | ETF BUY | $1M–$5M | Dec 9 | 16 days | Watchlist (ETF not direct equity) |
+| Pelosi | Unknown | Stock BUY | $1M–$5M | Nov 15 | 40 days | Watchlist (ticker unconfirmed from Dec 14 filing; expires Jan 29) |
+| Tuberville | NVDA | Stock Option SELL | $500K–$1M | Dec 24 | 1 day | SELLING — bearish/neutral signal |
+| McCaul | NVDA | ETF SWAP | $50K–$100K | Dec 24 | 1 day | SWAP not direct BUY |
+| Khanna | AMZN | Stock Option SELL | $250K–$500K | Dec 23 | 2 days | SELLING — bearish |
+
+**→ One actionable signal for Jan 2: McCaul AMD BUY $1M-5M Dec 16.** Secondary level only — requires AI/semi sector momentum confirmation at Jan 2 session. Wells Fargo named AMD top pick for 2027 on Dec 18 (PT $650). But chip sector under pressure from export bill headwinds and Dec weakness (-1.8% Dec 23). Will verify live quote + sector momentum at Jan 2.
+
+**→ Pelosi Nov 15 buy ($1M-5M):** Ticker unconfirmed from scraped data. If ticker resolves to NVDA/AMZN/INTC area (consistent with her 2026 pattern), could become a watchlist entry for Jan 2. Need to re-verify at next session.
+
+**→ No other actionable signals.** Khanna and Gottheimer both SELLING recently. Tuberville net SELL on NVDA this week.
+
+### Trade Ideas
+**No trade ideas.** Two hard blockers:
+1. **Rule 16 extension ACTIVE** — no new entries Dec 21–31. Hard rule, no exceptions.
+2. **Market CLOSED** — Christmas Day; no execution possible.
+
+**Updated Jan 2 watchlist (for next tradeable session — bookmarked, NOT trade ideas today):**
+- **AMD ★★** — McCaul $1M-5M BUY Dec 16 (9 days old, within window); Wells Fargo top semi pick 2027 (PT $650); verify live quote Jan 2 + AI sector momentum before entry. Chips must recover from export bill weakness.
+- **WFC ★** — Add to position if entry zone ~$78–82; Q4 earnings Jan 14 catalyst; JPMorgan Overweight; avg PT $94–98; Fed hiking = NIM tailwind; already hold fractional dust
+- **META ★** — Tuberville NET SELLING this week (option SELL). Remove from watchlist — negative signal from whitelist politician.
+- **Pelosi unknown ticker** — Confirm ticker at Jan 2 session before evaluating
+
+### Risk Factors
+1. **Fed rate path**: 2+ hikes in 2027 signaled; core PCE 3.41% persistent — rate pressure on growth stocks
+2. **Chip export bill**: Signed/veto pending; NVDA/AMD/MU volatile; semis weak in Dec
+3. **Holiday thin liquidity**: Dec 29–Jan 2 volume remains thin; gaps possible on any headline
+4. **Oil Hormuz**: Iran threat reduced (Trump statement) but tail risk remains; Brent $90 baseline
+5. **WFC −7% floor**: $72.89; current $79.84; 8.8% buffer — safe, no action needed
+6. **AMD momentum**: Down −1.8% Dec 23; needs sector recovery before Jan 2 entry
+
+### Decision
+**HOLD WFC dust** — +1.86% unrealized, floor $72.89 intact, no action needed.
+**NO new entries** — Rule 16 extension active through Dec 31. Hard rule.
+**Next tradeable date: Jan 2, 2027** — verify AMD live quote + sector momentum; check Pelosi ticker; WFC accumulate if in zone.
+
+---
