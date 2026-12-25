@@ -16927,3 +16927,16 @@ No losers to cut. No stops to tighten (dust, no stop). Rule 16 blackout active. 
 | 1 | WFC | 0.619 frac | $78.38 | $79.87 | +1.90% | HOLD |
 
 No losers to cut. No stops to tighten (dust, no GTC stop). Rule 16 blackout active through Dec 31. Market closed 1 PM ET (Christmas Eve half-day). No action taken.
+
+---
+
+### Dec 25 - EOD Snapshot (Day 183, Thursday)
+**Portfolio:** $85,996.38 | **Cash:** $47,542.78 (55.3%) | **Day P&L:** +$1,331.76 (+1.57%) | **Phase P&L:** −$14,003.62 (−14.00%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $79.84 | 0% (closed) | +$0.90 (+1.86%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $17,187 | ETH $9,765 | SOL $5,745 | LINK $5,707 | Total ~$38,404
+
+**Notes:** Christmas Day — market closed. No trades. Day P&L +$1,332 (+1.57%) driven entirely by crypto DCA sleeve mark-to-market: BTC recovered ~+4.7% overnight from Dec 24 close (~$47,100 → $49,339). Rule 16 blackout active through Dec 31 — no new entries. WFC fractional dust only stock holding. Next tradeable date: Jan 2, 2027. 0 trades this week.
