@@ -16940,3 +16940,30 @@ No losers to cut. No stops to tighten (dust, no GTC stop). Rule 16 blackout acti
 **Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $17,187 | ETH $9,765 | SOL $5,745 | LINK $5,707 | Total ~$38,404
 
 **Notes:** Christmas Day — market closed. No trades. Day P&L +$1,332 (+1.57%) driven entirely by crypto DCA sleeve mark-to-market: BTC recovered ~+4.7% overnight from Dec 24 close (~$47,100 → $49,339). Rule 16 blackout active through Dec 31 — no new entries. WFC fractional dust only stock holding. Next tradeable date: Jan 2, 2027. 0 trades this week.
+
+## 2026-12-25 - Market-Open Session (Christmas Day — Market CLOSED)
+
+**Portfolio:** $86,150.36 equity | **Cash:** $47,542.78 (55.2%) | **Stocks:** ~$49 WFC dust | **Crypto DCA:** ~$38,558 (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Execution Status
+- Orders placed: 0 — NYSE/NASDAQ **CLOSED** (Christmas Day)
+- Rule 16 blackout ACTIVE through Dec 31, 2026 — no new entries in any case
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $79.84 (last close) | +1.86% | none (fractional dust) | HOLD |
+
+- Trades this week: 0 new entries
+- Rule 16 extension: active → no new entries through Dec 31
+- Phase P&L: ~−$13,850 (−13.85%)
+- Next tradeable date: Jan 2, 2027
+
