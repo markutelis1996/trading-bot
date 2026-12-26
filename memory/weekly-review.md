@@ -2289,3 +2289,83 @@ Crypto sleeve (all unrealized losses vs cost basis):
 - Crypto DCA sleeve recovery +$1,072 prevented a worse absolute week ↔
 
 ---
+
+## Week ending 2026-12-26
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $84,963.82 (Dec 19 close) |
+| Ending portfolio | $85,645.92 (Dec 26, Alpaca API) |
+| Week return | +$682.10 (+0.80%) |
+| S&P 500 week | +1.78% (7,301→7,430.92, Dec 19–24; market closed Dec 25–26) |
+| Bot vs S&P | −0.98% underperformance |
+| Trades | 1 closed (W:0 / L:1 / open:1 WFC dust) |
+| Win rate | 0% (0/1 closed trades) |
+| Best trade | WFC +1.86% unrealized (fractional dust, open) |
+| Worst trade | LLY −5.5% (−$67, Dec 22 mandatory cut exit) |
+| Net closed P&L | −$67 (LLY dust exit) |
+| Profit factor | N/A (no wins) |
+| Phase P&L | −$14,354.08 (−14.35% from $100K start) |
+
+### Closed Trades
+| Ticker | Shares | Entry | Exit | P&L | Notes |
+|--------|--------|-------|------|-----|-------|
+| LLY | 0.867 frac | $1,414.10 | ~$1,336.57 | ~−$67 (−5.5%) | Mandatory −7% cut; floor $1,315.11 breached Dec 18 close; DAY market order dda0b2a5 placed Dec 21 midday, filled Dec 22 open 9:30 AM ET; recovered slightly intraday from Dec 21 close |
+
+### Open Positions at Week End
+| Ticker | Shares | Entry | Close (Dec 24) | Unrealized | Stop | HWM |
+|--------|--------|-------|----------------|------------|------|-----|
+| WFC | 0.619 frac | $78.38 | $79.84 | +$0.90 (+1.86%) | none (fractional dust) | — |
+
+Stock deployed: $49 / $85,646 = 0.06% | Cash $47,543 (55.5%) | Crypto DCA sleeve ~$38,054 (44.4%) — UNTOUCHABLE
+
+Crypto sleeve (all unrealized losses vs cost basis):
+- BTC: $17,092 MV vs $25,293 cost (−32.42%); +7.2% from Dec 22 open
+- ETH: $9,718 MV vs $13,835 cost (−29.76%); +0.1% intraweek
+- SOL: $5,584 MV vs $8,601 cost (−35.08%); roughly flat
+- LINK: $5,660 MV vs $7,730 cost (−26.78%); −1.7% intraweek
+
+### What Worked
+- LLY mandatory cut executed correctly: order placed Dec 21 (day before breach confirmation), filled Dec 22 open at ~$1,336.57; cleaner than waiting for another close breach; this is the right playbook for fractional dust with no GTC stop capability
+- Rule 16 blackout observed for 5th consecutive week; prevented deploying into holiday-thin liquidity (Dec 22-24 volumes 30-50% below normal)
+- BTC recovery +7.2% ($15,950→$17,092) drove week's portfolio gains; crypto sleeve offset realized LLY loss
+- Portfolio ended positive (+0.80%) despite closed L trade — crypto DCA sleeve functioning as designed
+- WFC dust intact, Jan 14 earnings catalyst still ahead, well above −7% floor ($72.89)
+
+### What Didn't Work
+- S&P underperformance: +0.80% vs +1.78% = −0.98% gap; holiday Santa Claus rally captured only partially (via crypto, not stock picks)
+- 0/1 closed trade win rate; LLY dust exit at −5.5% — position management dragged from Dec 18 stop-out through Dec 22 resolution
+- Zero new stock entries for 5th consecutive week; no alpha generation opportunity during blackout
+- Phase P&L −14.35%; minimal improvement from −15.04% prior week; crypto recovery is the only driver
+- Crypto sleeve cost-basis underwater by −$17,963 total (cost $55,459, MV $38,054, −32.4%); unrealized drag persists
+- API proxy DELETE method still blocked (403/422); confirmed again this week — infrastructure risk entering Jan 2 entry window remains unresolved
+
+### Key Lessons
+- **Fractional dust exit playbook confirmed**: Place DAY market order the session before the mandatory cut date so it fires at the very next open. Dec 21 midday order → Dec 22 9:30 AM fill. No waiting, no retry loops. This handles the API proxy DELETE block limitation effectively.
+- **Holiday thin liquidity benefited LLY exit**: LLY recovered to ~$1,336.57 at Dec 22 open from Dec 18 close $1,315.00; holiday low-vol sessions can produce price recovery in large-cap names; fill quality was acceptable
+- **Crypto sleeve dominance**: With stock sleeve dormant (5 weeks), portfolio returns are almost entirely determined by crypto DCA mark-to-market; this is not by design — the strategy requires active stock entries to demonstrate alpha; Jan 2 is critical
+- **Phase P&L distortion**: −14.35% phase loss = ~$3,500 realized stock losses + ~$17,963 unrealized crypto drawdown minus ~$7,109 crypto recovery from floor prices; do not let phase loss number drive forced entries in Jan; the entry rules exist precisely to avoid compounding losses
+
+### Adjustments for Next Week (Dec 29–Jan 2 2027)
+- **NO NEW ENTRIES Dec 22–31**: Rule 16 blackout through Dec 31. Dec 29–31 are trading days — hold-only. No exceptions.
+- **WFC dust**: hold through year-end. Jan 14 earnings catalyst. Floor $72.89, current buffer 9.5%+. No action.
+- **Fix Alpaca proxy DELETE method before Jan 2**: P0 infrastructure; test stub cancel before entry window opens; without it automated stop management is blocked
+- **Jan 2 watchlist (ranked)**:
+  1. AMD ★★ — McCaul $1M-5M BUY Dec 16 (17 days old Jan 2; well within 45-day window); Wells Fargo top semi pick 2027 (PT $650); verify sector momentum + VIX <20 at session open
+  2. WFC ★ — accumulate if ~$78-82; Q4 earnings Jan 14; JPMorgan Overweight; Fed hiking = NIM tailwind; already hold dust
+  3. Pelosi unknown ticker — confirm ticker before evaluating; Nov 15 trade date = 48 days on Jan 2 (edge of window; verify exact date)
+- **VIX gate for Jan 2**: require VIX <20; Dec holiday thin-volume gaps can spike VIX; do NOT force entries if elevated
+
+### Overall Grade: D+
+- +0.80% week (portfolio positive) ✓
+- −0.98% vs S&P (underperformed on Santa Claus rally) ✗
+- LLY mandatory cut executed correctly via pre-placed order ✓
+- Rule 16 blackout observed; no entries in prohibited window ✓
+- Phase P&L −14.35%; no near-term stock recovery path until Jan 2 ✗
+- 0/1 closed trade win rate ✗
+- API proxy DELETE unresolved entering critical Jan entry window ✗
+- Crypto DCA sleeve partial recovery (+$663 vs prior week) offset realized stock loss ↔
+
+---
+
