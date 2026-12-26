@@ -16979,3 +16979,16 @@ CLEAN — no stop-outs overnight. No open orders.
 No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market closed — Christmas Day. Rule 16 blackout active through Dec 31. No action taken.
 
 ---
+
+### Dec 26 - EOD Snapshot (Day 184, Saturday)
+**Portfolio:** $85,669.88 | **Cash:** $47,542.78 (55.5%) | **Day P&L:** −$326.50 (−0.38%) | **Phase P&L:** −$14,330.12 (−14.33%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $79.84 | 0% (closed) | +$0.90 (+1.86%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $17,043 | ETH $9,780 | SOL $5,598 | LINK $5,660 | Total ~$38,081
+
+**Notes:** Weekend/non-trading day. Day P&L −$326.50 (−0.38%) driven by crypto sleeve decline (BTC −1.19%, ETH −0.96%, LINK −1.70%, SOL −1.57%); no stock positions moved (NYSE closed). WFC fractional dust +1.86% unrealized — no stop, no action. Rule 16 blackout active through Dec 31 — no new entries. 0 trades this week. Next tradeable date: Jan 2, 2027.
+
+---
