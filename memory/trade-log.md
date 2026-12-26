@@ -16967,3 +16967,15 @@ CLEAN — no stop-outs overnight. No open orders.
 - Phase P&L: ~−$13,850 (−13.85%)
 - Next tradeable date: Jan 2, 2027
 
+
+## 2026-12-25 - Midday Scan (Christmas Day — Market CLOSED)
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders.
+
+| # | Ticker | Shares | Entry | Last Close | P&L% | Action |
+|---|--------|--------|-------|------------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $79.84 | +1.86% | HOLD |
+
+No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market closed — Christmas Day. Rule 16 blackout active through Dec 31. No action taken.
+
+---
