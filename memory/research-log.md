@@ -18515,3 +18515,99 @@ Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
 **Next tradeable date: Jan 2, 2027** — verify AMD live quote + sector momentum; check Pelosi ticker; WFC accumulate if in zone.
 
 ---
+
+## 2026-12-28 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE — filtered |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $85,050.46
+- Cash: $47,542.78 (55.9%)
+- Long MV: $37,507.68 (crypto DCA ~$37,458 + WFC dust ~$49)
+- Buying power: $190,308.69
+- Daytrade count: 0/3
+- Phase P&L: ~−$14,950 (−14.95%)
+- Open orders: 0
+
+### WFC Position Update
+| Ticker | Shares | Entry | Last Close | P&L% | −7% Floor | Buffer | Action |
+|--------|--------|-------|------------|------|-----------|--------|--------|
+| WFC | 0.619 frac | $78.38 | $79.84 (Dec 24) | +1.86% | $72.89 | $6.95 (8.8%) | HOLD |
+
+Live quote (Alpaca, weekend spread): bid $75.51 / ask $83.81 — meaningless holiday spread; last close $79.84 is the reference price. No stop (fractional dust).
+
+### Market Context (Dec 28, 2026 — Monday open)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | ~$80.93/bbl (Dec 25 close) | Down from Oct high $150; Trump cooled Iran fears Dec 23 (−3.5% that day) |
+| Brent crude | ~$90.80/bbl (Dec 24 close) | Hormuz transits −41% wk/wk; tail risk remains |
+| S&P 500 futures (Mar27 E-mini) | ~7,490 (Dec 24 close); premarket −0.6% → ~7,445 | Cuba strike + chip bill = dual headwinds |
+| VIX | 14.82 (Dec 24 close, calm zone) | Lowest since Sep 22; Jan VIX futures 19.0 → upcoming volatility expected |
+| 10Y yield | ~5.1% (elevated) | Fed signals 2+ hikes in 2027; core PCE 3.41% YoY (Dec 23) |
+| Gold | ~$4,155+ | Inflation hedge bid active |
+
+**Key macro/geopolitical developments:**
+- **US strikes Cuba** (2:08 AM ET Dec 28): Precision strike on Port of Havana military/naval facility. Trump says no additional strikes expected. Limited market impact — oil rose briefly then gave back gains. SPY was already −0.4% before announcement.
+- **Export Controls Modernization Act** (CRITICAL): Trump confirmed Dec 24 he will NOT veto — bill becomes law. Bans most advanced AI chips to China (H100-class); H200 licensing still possible. NVDA premarket −2.67%, AMD −2.65%. NVDA guidance already assumes $0 China data center revenue → near-term financial impact limited, but China threatening rare-earth retaliation (MP Materials +4% premarket). SPY slipped below 200-day MA (~$737) in premarket. This bill takes effect Jan 1.
+- **Fed path**: Rate hike expected Jan 26–27, 2027. Core PCE 3.41% (Dec 23) = persistent inflation. Jan VIX futures pricing uncertainty.
+- **Sector board (Thu Dec 24 session)**: XLC +1.21% | XLRE +1.19% | XLF +1.04% | XLV +0.96% | XLE +0.88%; tech/semis worst
+
+**Economic calendar today (Dec 28):**
+- 8:30 AM ET: Advance Goods Trade Balance Nov (est −$145.7B, low impact)
+- 8:30 AM ET: Wholesale/Retail Inventories (low-medium impact)
+- 10:30 AM ET: Dallas Fed Manufacturing (low)
+- 11:30 AM ET: 2-Year Note Auction $69B (HIGH — rate signal)
+- 1:00 PM ET: 5-Year Note Auction $70B (HIGH — rate signal)
+**This week:** FOMC minutes Wed Dec 30 (2 PM ET) — KEY; Jobless Claims Thu Dec 31; Markets CLOSED Fri Jan 1
+
+### Politician Signals (45-day window: Nov 13 – Dec 28, $25K+ buys only)
+- **Pelosi**: Unknown $1M–5M BUY Nov 15 (disclosed Dec 14, trade date 43 days ago — just within window). Ticker NOT identified in search (possibly REOF real estate LLC, not a stock). **Watchlist only — cannot evaluate without confirmed ticker.**
+- **Khanna**: Most recent buys all $1K–$15K (below $25K minimum). QCOM SELL Nov 8. UNP BUY Nov 10 (48 days ago — EXPIRED: >45 days). **No qualifying signals.**
+- **Gottheimer**: Latest = MSFT SELL Nov 11 (disclosed Dec 16). Recent buys (BHE, AMAT Oct 12, disclosed Nov 6) — 77 days ago, EXPIRED. **No qualifying signals.**
+- **Tuberville**: No qualifying buys found in window. Prior QCOM/DECK activity all old.
+- **McCaul**: AMD watchlist entry from Dec 25 research — disclosure date Dec 16, trade date unknown. Needs re-verification at Jan 2 session. **Carry forward to Jan 2 watchlist.**
+- **Mast**: No qualifying buys found.
+- **→ NO actionable politician signals this window.** Zero whitelisted buys above $25K with confirmed tickers in the 45-day window.
+
+**Whitelist performance update (5-year, NexusTrade Dec 22):**
+- Pelosi: +319% vs SPY (+399% total) — #1
+- Khanna: +112% AI outperformance YTD (Jan 2024–Apr 2026 window, ProCap Insights)
+- Whitelist remains valid; no roster changes needed this week.
+
+### Sector Momentum (YTD 2026, confirmed Oct 13 data, most recent reliable)
+1. Energy (XLE): +39–45% YTD — dominant
+2. Info Tech (XLK): +24–34% YTD — but chip export bill headwind starting
+3. Materials (XLB): +10–16% YTD
+4. Health Care (XLV): +10–11% YTD; best 3-month momentum
+5. Financials (XLF): −1% to +5% YTD — weakest large sector; but rate hike = NIM tailwind
+- Note: Chips/semis under new pressure from Export Controls Modernization Act (effective Jan 1); de-risk tech exposure for new entries in January
+
+### Trade Ideas
+**NO trade ideas.** Rule 16 blackout ACTIVE through Dec 31 — hard block on all new entries, no exceptions.
+
+**Jan 2 watchlist (carry-forward, NOT trade ideas today):**
+- **AMD ★★** — Chip export law now certain; verify if McCaul $1M-5M trade date within 45-day window; H100 China ban = headline risk but AMD China data center <8% revenue; Wells Fargo top semi pick 2027 (PT $650); only enter if sector stabilizes post-law. Live quote required.
+- **WFC ★** — Add to position (convert dust to full position); Q4 earnings Jan 14 catalyst; JPMorgan Overweight; avg analyst PT $94–98 (+18% upside); Fed hiking = NIM tailwind; asset cap removal potential; entry zone ~$78–82
+- **Defense/Aerospace (LMT, RTX, NOC)** — Cuba strike + geopolitical uncertainty = potential rotation; evaluate Jan 2
+- **Pelosi unknown ticker** — Confirm ticker from Dec 14 disclosure before evaluating
+
+### Risk Factors
+1. **Chip export retaliation**: China rare-earth ban would hit NVDA, AMD, AMAT supply chains; MP Materials is hedge
+2. **Fed Jan 27 hike**: 2+ hikes in 2027 signaled; rate-sensitive growth stocks vulnerable; financials NIM tailwind
+3. **Cuba/geopolitical escalation**: Tail risk — further US military action could spike VIX, oil
+4. **FOMC minutes Wed Dec 30**: Hawkish surprise could push yields higher, hit risk assets into year-end
+5. **Thin holiday liquidity**: Dec 29–Jan 2 volume low; stops/gaps more likely
+6. **WFC -7% floor**: $72.89; current $79.84; 8.8% buffer — safe
+
+### Decision
+**HOLD WFC dust** — +1.86% unrealized, 8.8% buffer above −7% floor, no action needed.
+**NO new entries** — Rule 16 blackout active through Dec 31. Hard rule, no exceptions.
+**Next tradeable date: Jan 2, 2027** — verify AMD trade-date window + live quote; check Pelosi unknown ticker; WFC full position build if entry zone holds.
+
+---
