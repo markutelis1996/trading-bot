@@ -17024,3 +17024,15 @@ CLEAN — no stop-outs overnight. No open orders.
 - Phase P&L: ~−$14,795 (−14.80%)
 - Next tradeable date: Jan 2, 2027
 
+
+## 2026-12-29 - Midday Scan
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders. Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
+
+| # | Ticker | Shares | Entry | Midday | P&L% | Action |
+|---|--------|--------|-------|--------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $79.61 | +1.57% | HOLD |
+
+No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 blackout active through Dec 31. No action taken.
+
+---
