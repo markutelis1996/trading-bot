@@ -18611,3 +18611,119 @@ Live quote (Alpaca, weekend spread): bid $75.51 / ask $83.81 — meaningless hol
 **Next tradeable date: Jan 2, 2027** — verify AMD trade-date window + live quote; check Pelosi unknown ticker; WFC full position build if entry zone holds.
 
 ---
+
+## 2026-12-29 - Pre-market Research
+
+### STEP 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE — filtered |
+
+CLEAN — no stop-outs overnight. No open orders (orders: `[]`).
+
+### Account Snapshot
+- Portfolio equity: $85,045.41
+- Cash: $47,542.78 (55.9%)
+- Long MV: $37,502.63 (crypto DCA ~$37,453 + WFC dust ~$49)
+- Buying power (Reg T): $95,134.75
+- Daytrade count: 0/3
+- Phase P&L: ~−$14,955 (−14.95%)
+- Open orders: 0
+
+### WFC Position
+| Ticker | Shares | Entry | Live (broker) | P&L% | −7% Floor | Buffer | Action |
+|--------|--------|-------|---------------|------|-----------|--------|--------|
+| WFC | 0.619 frac | $78.38 | $79.49 | +1.42% | $72.89 | $6.60 (8.4%) | HOLD |
+
+Alpaca quote (holiday spread): bid $75.14 / ask $83.86 — last close $79.61 reference price. Live broker shows $79.49 (−0.15% intraday). No stop (fractional dust). Floor intact.
+
+### Market Context (Dec 29, 2026)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | ~$83 (Dec avg); near $80-81 today | Brent Dec 23 drop to $91 on Trump Iran de-escalation; Dec avg $93.78; tail risk persists |
+| Brent crude | ~$91-94 | Pulled back from Oct $124 high; Hormuz transit risk remains |
+| S&P 500 | ~−0.16% to −0.35% session | Year-end profit-taking; "Santa Claus rally lost steam" |
+| Nasdaq | −0.38% | AI/tech (NVDA −4.34%) weak; rare-earth miners up (export bill china retaliation) |
+| VIX | 15.43 (+4.12% intraday) | Calm zone; hit 17.29 intraday then settled; 52-wk low 14.21 |
+| 10Y yield | ~5.0-5.1% | Fed rate 4.00-4.25%; Jan 27 hike expected; core PCE 3.41% persistent |
+| Gold | Elevated ~$4,155+ | Inflation hedge bid |
+
+**Today's economic releases:**
+- Consumer Confidence (Conference Board) 10 AM ET — only notable release; low market-moving potential
+- No major earnings BMO or AMC (DJCO AMC, $664M cap, immaterial)
+
+**Key upcoming:**
+- **Dec 30 2 PM ET**: FOMC minutes — KEY; hawkish surprise could push yields higher
+- **Jan 8, 2027**: Jobs Report Dec 2026
+- **Jan 13, 2027**: CPI Dec 2026
+- **Jan 14, 2027**: WFC Q4 2026 earnings (consensus EPS $1.89; prev est $1.80)
+- **Jan 26-27, 2027**: FOMC meeting (hike likely; core PCE 3.41%, Fed funds rate 4.00-4.25%)
+
+**Dec 29 notes:**
+- Year-end profit taking dominant; stocks slide across the board
+- NVDA −4.34% (from Barchart live data) — chip export law + rare-earth retaliation fears persist
+- AVGO +5.54% (bouncing on earnings aftermath / analyst upgrades)
+- Rare-earth miners up on China retaliation threat
+- Crypto: BTC −1.1% intraday; ETH −1.4%; LINK +0.1% (all DCA sleeve, UNTOUCHABLE)
+
+### Politician Signals (45-day window: Nov 14 – Dec 29; $25K+ buys; trade-date basis)
+| Politician | Ticker | Action | Size | Trade Date | Days Ago | Signal Level |
+|------------|--------|--------|------|------------|----------|--------------|
+| Pelosi | REAL ESTATE | BUY condo $1M-5M | Residential | Nov 16 | 43 days | ❌ NOT A STOCK — remove from watchlist permanently |
+| McCaul | AMD | BUY $1M-5M | Disclosed Dec 16 | Unknown (est Dec 1-15) | ~14-28 days | Carry to Jan 2 — verify trade date |
+
+**Pelosi Nov 16 buy — RESOLVED:** Position Tracker confirms this was a "residential investment condominium at 1635 Chestnut Street, San Francisco, CA." NOT a stock trade. Remove from Jan 2 watchlist permanently. No actionable Pelosi signal.
+
+**McCaul AMD Dec 16 disclosure:** Trade date unknown; if Dec 1-15 then 14-28 days old → within 45-day window. Wells Fargo named AMD top pick 2027 (PT $650) on Dec 18. AMD down −1.8% Dec 23 on chip export law. Need Jan 2 live quote + sector momentum confirmation before entry. **Secondary signal — carry to Jan 2.**
+
+**Other whitelist (Khanna, Gottheimer, Tuberville, Mast):** No qualifying new stock buys found in window.
+- Khanna: recent activity mostly sells; no $25K+ stock buys confirmed in window
+- Tuberville: NVDA option SELL Dec 24 (bearish/neutral signal for NVDA)
+- Gottheimer: mostly sells recent
+- Mast: no activity found
+
+**Whitelist performance update (NexusTrade 5-yr as of Dec 2026):**
+- Pelosi #1: +399.1% (5yr), +319.4% vs SPY — whitelist ✓
+- Khanna: +112% AI outperformance (Jan 2024–Apr 2026, ProCap Insights) — whitelist ✓
+- McCaul: #1 by 2026 dollar volume ($138.6M, 722 trades) — high activity but returns unranked in copy-bot list; whitelist maintained
+- Dan Crenshaw: NexusTrade shows "Former" (#4 at +116.9%) — REMOVED (lost seat Mar 2026) ✓
+
+### Sector Momentum (YTD 2026, confirmed through Dec 28 data)
+1. Energy (XLE): **+41.1% YTD** — still #1; oil $70-$124 swing year; Brent ~$94 current
+2. Health Care (XLV): +14.1% YTD (best 3-month momentum); Schwab "More Favored"
+3. Consumer Staples: +23.1% YTD
+4. Materials (XLB): +15.9% YTD
+5. Info Tech (XLK): +2-6% YTD; chip export bill headwind starting Jan 1 — de-risk new semi entries
+6. Financials (XLF): weak YTD; but rate hike = NIM tailwind for banks
+7. Consumer Discretionary: −0.3% YTD (weakest)
+
+**Chip/semi headwind note:** Export Controls Modernization Act in effect Jan 1, 2027. NVDA and AMD under pressure. AMD has limited China data center exposure (<8% revenue) — less impacted than NVDA, which already priced in $0 China data center revenue.
+
+### Trade Ideas
+**NO trade ideas.** Rule 16 blackout ACTIVE through Dec 31 — hard block on all new entries, no exceptions.
+
+**Jan 2, 2027 watchlist (carry-forward — NOT trade ideas today):**
+| Ticker | Signal | Entry Zone | Stop (10%) | Target (+20%) | R:R | Notes |
+|--------|--------|------------|------------|---------------|-----|-------|
+| **AMD ★★** | McCaul $1M-5M Dec 16 (secondary; verify trade date at Jan 2) | Live quote Jan 2 | Live −10% | Live +20% | 2:1 | Wells Fargo top semi pick 2027 (PT $650); verify trade date in 45-day window; AMD China <8% = less chip-law risk; sector must recover Jan 2 |
+| **WFC ★** | Add to full position; Q4 earnings Jan 13-14 catalyst | ~$78-82 | ~$70.20 | ~$96 (analyst PT) | ~2.5:1 | Already hold dust; 21 analysts Buy; JPMorgan "best bank to buy"; Fed hiking = NIM tailwind; asset cap removal potential; EPS est $1.89 Jan 13 |
+| **Defense (LMT/RTX/NOC)** | Cuba strike + geopolitical premium | Live quotes Jan 2 | | | | Evaluate if geopolitical tension persists; check sector momentum Jan 2 |
+
+**Pelosi watchlist entry RESOLVED and REMOVED:** Nov 16 buy = real estate, not a stock.
+
+### Risk Factors
+1. **FOMC minutes Dec 30 2 PM**: Hawkish surprise = yield spike → pressure on financials and growth stocks through year-end
+2. **Chip export retaliation**: China rare-earth ban threat; NVDA/AMD supply chain tail risk; MP Materials hedge if needed
+3. **Holiday thin liquidity**: Dec 29-Jan 2 volume low; wider spreads; gap risk on any headline
+4. **Fed Jan 27 hike**: 2+ hikes in 2027 signaled; rate-sensitive growth stocks vulnerable
+5. **WFC −7% floor**: $72.89; current $79.49; 8.5% buffer — safe
+6. **Crypto DCA sleeve**: BTC −33.6%, ETH −30.2%, SOL −35.4%, LINK −29.6% unrealized — large drawdowns expected; DCA sleeve BUYING MORE into weakness per design; UNTOUCHABLE by stock routines
+
+### Decision
+**HOLD WFC dust** — $79.49 live price, +1.42% from entry, 8.5% buffer above −7% floor ($72.89). No action needed.
+**NO new entries** — Rule 16 blackout ACTIVE through Dec 31. Zero exceptions.
+**Next tradeable date: Jan 2, 2027** — verify McCaul AMD trade date + live quote; evaluate WFC full position add; check defense sector Jan 2 AM.
+**FOMC minutes Dec 30**: watch for hawkish surprise that could affect Jan 2 setups.
+
+---
