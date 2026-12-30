@@ -17061,3 +17061,16 @@ No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 bl
 No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 blackout active through Dec 31. FOMC minutes 2 PM ET today — hawkish surprise risk noted; no position entry possible regardless. No action taken.
 
 ---
+---
+
+### Dec 30 - EOD Snapshot (Day 186, Wednesday)
+**Portfolio:** $84,751.61 | **Cash:** $47,542.78 (56.1%) | **Day P&L:** −$1,004.03 (−1.17%) | **Phase P&L:** −$15,248.39 (−15.25%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $79.00 | −$0.33 (−0.42%) | +$0.38 (+0.79%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $16,673 (−0.35%) | ETH $9,631 (+0.52%) | SOL $5,518 (−0.19%) | LINK $5,338 (0%) | Total ~$37,160
+
+**Notes:** Last trading day of 2026 (Dec 31 is a holiday). Rule 16 blackout active through Dec 31 — no new entries. Zero trades today; zero this week. Day P&L −$1,004 driven entirely by crypto DCA sleeve mark-to-market (BTC and SOL declined, partially offset by ETH gain). WFC fractional dust −0.42% intraday, +0.79% unrealized from entry; no stop, no action. Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots for the week. FOMC minutes released today (2 PM ET) — hawkish tone likely; watch for tech/growth rotation impact at Jan 2 open.
+
