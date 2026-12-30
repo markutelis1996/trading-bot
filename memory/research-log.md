@@ -18727,3 +18727,98 @@ Alpaca quote (holiday spread): bid $75.14 / ask $83.86 — last close $79.61 ref
 **FOMC minutes Dec 30**: watch for hawkish surprise that could affect Jan 2 setups.
 
 ---
+
+## 2026-12-30 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $85,460.82
+- Cash: $47,542.78 (55.7%)
+- Long MV: $37,918.04 (crypto DCA ~$37,869 + WFC ~$49)
+- Buying power (Reg T): $95,134.79
+- Day trades used: 0/3
+- Phase P&L: ~−$14,539 (−14.54%)
+
+### Market Context (pre-open Dec 30)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| WTI crude | ~$79-81/bbl (+~1.2%) | Houthi strikes on Saudi energy sites Dec 29; Feb contract expires today, roll to Mar ~$88.62 |
+| Brent crude | ~$88-91/bbl (+0.8-0.9%) | 2026 Brent +49.6% YTD from $60.85 start; March contract ~$88.62 |
+| S&P 500 futures | flat to +0.1% (Nasdaq +0.3%) | S&P 500 at 7,393.40 (+8% YTD); prior day: Dow -0.1%, S&P -0.3%, Nasdaq -0.6% |
+| VIX | ~15.67 (+0.77%); prior close 15.43 | Calm zone, below 50-day avg 21.21 |
+| 10Y Treasury | ~5.07-5.08% | Near highest year-end since 2001; rising yields headwind for equities |
+
+**Today's events:**
+- 10:30 AM ET: EIA Petroleum Inventories (prior +827K bbl crude build)
+- **2:00 PM ET: FOMC minutes (Dec 8-9 meeting) — HIGH IMPACT**
+  - Dec meeting: hiked +25bps to 4.00-4.25% (12-0 vote)
+  - Dot plot: 9 officials see 2 more hikes in 2027; 8 see 3
+  - Jan 2027 hike ~85% priced. Hawkish text = rate-sensitive headwind; tech/financials at risk
+  - Trump attacked Fed as "our biggest enemy" over weekend; tensions with Powell elevated
+
+**BMO earnings:** No significant US names before the open (holiday week thin calendar).
+
+**WFC news:**
+- Current price: $79.561 (positions API); last close Dec 29: $79.33 (+0.29%)
+- WFC -14.3% YTD from $93.20 start; 52-week range $72.52–$97.76
+- JPMorgan upgraded WFC Dec 17 (best bank in sector); Oppenheimer also upgraded Dec 18
+- Wall Street Zen downgraded to Sell Dec 19 (mixed analyst view)
+- Q4 earnings expected Jan 14, 2027. Avg analyst PT $96.96 (21 Buy/0 Sell); +23% upside
+- WFC frac dust position: entry $78.38, current $79.561, +1.5% unrealized
+- NO GTC stop (fractional dust); -7% floor at $72.89 — 8.5% buffer intact
+
+### Sector Momentum YTD (Dec 2026)
+| Sector | ETF | YTD | 3-Month | Schwab Rating |
+|--------|-----|-----|---------|---------------|
+| Energy | XLE | +37-42% | +13% | More Favored |
+| Health Care | XLV | ~+20-24% | +14% (strongest) | More Favored |
+| Materials | XLB | +15.86% | +3% (fading) | — |
+| Semis (SOX) | SOXX | +36% | — | — |
+| Industrials | XLI | solid | — | More Favored |
+| Financials | XLF | mixed | — | More Favored |
+| Info Tech | XLK | moderate | -0.7% (Tuesday) | — |
+| Comm Services | XLC | -2.3% | — | Least Favored |
+
+S&P 500: +8% YTD price / +9.3% total return (target: beat this in 2027)
+
+### Politician Signals (45-day window: Nov 15 – Dec 30, $25K+ threshold)
+- **Pelosi**: Dec 14 published, **Nov 16 trade**, BUY $1M-5M — ✓ within 44-day window, above threshold. Ticker not confirmed from available data (top of her Dec 14 filing). Flag for Jan 2 research to identify ticker.
+- **Pelosi**: WBD sell Oct 7 (trade date), published Nov 9 — outside window (84 days).
+- **McCaul**: Latest qualifying buy Aug 19-27, 2026 — outside window (~123+ days). Last disclosure Oct 16.
+- **Khanna**: Latest buys Sep 25 (VST, $1K-$15K, below $25K threshold). Outside window and below minimum.
+- **Gottheimer**: Latest activity Sep 25 sell MCD ($1K-$15K). Outside window.
+- **Tuberville / Mast**: No recent qualifying buys found.
+- **→ Pelosi Nov 16 BUY $1M-5M: unconfirmed ticker — research at Jan 2 session.**
+
+### Trade Ideas
+**None — Rule 16 blackout ACTIVE through Dec 31.** No new entries possible.
+
+**For Jan 2, 2027 (first tradeable date):**
+- Identify Pelosi Nov 16 BUY ticker (within window, $1M-5M, strong signal if tech/energy)
+- Evaluate WFC full-lot add if Q4 bank setup supportive ($78.38 entry + flat-to-up Jan 2 open)
+- Monitor FOMC minutes hawkish/dovish tone → shapes Jan 2 sector rotation setup
+- Energy (XLE) thesis remains intact (Houthi strikes, Brent up YTD 50%)
+- Health Care (XLV) 3-month momentum +14% = strongest sector short-term
+
+### Risk Factors
+1. **FOMC minutes (2 PM ET today)**: Hawkish detail → Jan 2027 hike confirmed → financials/tech headwind entering new year
+2. **Thin holiday liquidity**: Low volume amplifies moves; WFC bid was $75.43 AH vs $79.33 close — spreads wide
+3. **10Y yield at 5.07%+**: If ends 2026 above 5% first time since 2001 → structural headwind for growth stocks
+4. **Q-end window closing**: Rule 16 blackout ends Dec 31; Jan 2 open with fresh 7 trade slots but no forced urgency
+5. **WFC -14.3% YTD**: Bank thesis under pressure; rising rates = NIM tailwind but credit quality uncertainty
+
+### Decision
+**HOLD — Rule 16 blackout ACTIVE through Dec 31.** No new entries today.
+- WFC frac dust: HOLD, no stop, +1.5% unrealized, buffer intact
+- Crypto DCA sleeve: UNTOUCHABLE (BTC $16,933 | ETH $9,841 | SOL $5,638 | LINK $5,457 | Total ~$37,869)
+- Watch FOMC minutes at 2 PM ET for Jan 2 setup context
+- **Next tradeable date: Jan 2, 2027** — confirm Pelosi ticker, review Jan macro setup, evaluate WFC add + energy/health care entries
+
+---
