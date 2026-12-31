@@ -17074,3 +17074,15 @@ No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 bl
 
 **Notes:** Last trading day of 2026 (Dec 31 is a holiday). Rule 16 blackout active through Dec 31 — no new entries. Zero trades today; zero this week. Day P&L −$1,004 driven entirely by crypto DCA sleeve mark-to-market (BTC and SOL declined, partially offset by ETH gain). WFC fractional dust −0.42% intraday, +0.79% unrealized from entry; no stop, no action. Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots for the week. FOMC minutes released today (2 PM ET) — hawkish tone likely; watch for tech/growth rotation impact at Jan 2 open.
 
+---
+
+## 2026-12-31 - Midday Scan
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders. Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
+
+| # | Ticker | Shares | Entry | Midday | P&L% | Action |
+|---|--------|--------|-------|--------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $78.54 | +0.21% | HOLD |
+
+No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 blackout active through Dec 31 — no new entries. Market open (Dec 31 is a Thursday; previous EOD "holiday" note was incorrect). No action taken.
+
