@@ -17086,3 +17086,16 @@ No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 bl
 
 No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 blackout active through Dec 31 — no new entries. Market open (Dec 31 is a Thursday; previous EOD "holiday" note was incorrect). No action taken.
 
+
+---
+
+### Dec 31 - EOD Snapshot (Day 187, Thursday)
+**Portfolio:** $87,022.32 | **Cash:** $47,542.78 (54.6%) | **Day P&L:** +$2,250.53 (+2.65%) | **Phase P&L:** −$12,977.68 (−12.98%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $78.45 | −$0.03 (−0.04%) | +$0.04 (+0.09%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $17,783.88 | ETH $10,259.03 | SOL $5,711.35 | LINK $5,676.73 | Total ~$39,431
+
+**Notes:** Final trading day of 2026. Day P&L +$2,250.53 (+2.65%) driven entirely by crypto DCA sleeve mark-to-market (BTC +0.11%; SOL/LINK flat; ETH −0.37%). WFC fractional dust −0.04% intraday, +0.09% unrealized from entry — no stop, no action. Zero trades today; zero this week. Rule 16 blackout active through Dec 31 — final day of restriction. No new entries in any case. Jan 1, 2027 = New Year's Day (market closed). Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots for the week. YE2026 close: portfolio down −12.98% from $100k phase start.
