@@ -18822,3 +18822,97 @@ S&P 500: +8% YTD price / +9.3% total return (target: beat this in 2027)
 - **Next tradeable date: Jan 2, 2027** — confirm Pelosi ticker, review Jan macro setup, evaluate WFC add + energy/health care entries
 
 ---
+
+## 2026-12-31 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $86,896.56
+- Cash: $47,542.78 (54.7%)
+- Long MV: $39,353.78 (crypto DCA ~$39,305 + WFC frac ~$48)
+- Buying power (Reg T): $95,134.10
+- Day trades used: 0/3
+- Phase P&L: ~−$13,103 (−13.10%)
+
+### Market Context (pre-open Dec 31)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| Brent crude | ~$87-89/bbl (+5.5% intraday spike) | Trump/Iran strikes report → oil surged; Strait of Hormuz ~70% pre-war flow |
+| WTI crude | ~$78-87/bbl | WTI Dec 29 close $78.70; Brent-WTI spread wide ~$9 |
+| S&P 500 | 7,393.40 (Dec 29 close); Dec 30 Dow −1% at 49,962.5 | Stocks and bonds fell Dec 31 as oil surged; VIX rising |
+| VIX | 17.80 (+5.83% from prior 16.82) | 5-day return +20%; rising into year-end; below 50-day avg 21.21 |
+| 10Y Treasury | ~5.07-5.08% | Near highest year-end level since 2001; structural headwind for growth |
+| Gold | ~$3,592 | Modest; silver +1.6% Dec 29 |
+
+**Today's economic releases:**
+- 8:30 AM ET: Initial Jobless Claims (est 190K, prior 181K)
+- 10:30 AM ET: EIA Natural Gas Storage
+- **NO major earnings BMO today**
+
+**Key macro overhang:**
+- **FOMC minutes (Dec 30)**: Hawkish — almost all officials see elevated inflation; median = 2 more 25bp hikes in 2027; 8 of 19 members see 3+ hikes; Jan 2027 hike ~85% priced
+- **Chicago PMI Dec**: 53.9 vs est 56.4 (miss); US crude inventories +5M bbl week of Dec 25
+- **Trump/Iran**: US reportedly considering military strikes; oil +5.5% intraday → risk-off into year-end
+- **Year-end liquidity**: Thin; institutional window dressing/tax-loss selling ends today
+
+**WFC live (AH, $75.14 bid Dec 30 21:00 ET — wide AH spread):**
+- Last regular close Dec 30: ~$78.48; Dec 31 Kalshi quote ~$78.50
+- Entry $78.38, current ~$78.50 = +0.15% unrealized. No stop (fractional dust).
+- Q4 earnings: Jan 14, 2027. Est NII ~$13B. Avg analyst PT $96.96 (21 Buy/0 Sell). Investing.com flagged "recent weakness is a buying opportunity."
+
+### S&P 500 Sector Performance YTD Final 2026
+| Sector | ETF | YTD TR | 3-Month | Note |
+|--------|-----|--------|---------|------|
+| Energy | XLE | +44.5% | +13% | #1; oil surge still driving; negative beta vs SPX |
+| Health Care | XLV | +19.9% | +14% | Strongest 3-month momentum; quality play |
+| Consumer Staples | XLP | +19.5% | — | Defensive bid; rate-resilient |
+| Real Estate | XLRE | +17.3% | — | |
+| Industrials | XLI | +12.6% | — | |
+| Info Tech | XLK | +11.9% | −14.2% (Q4) | Q4 rotation OUT of tech; semi export controls |
+| Materials | XLB | +10.8% | +3% | Fading momentum |
+| Utilities | XLU | +4.9% | — | |
+| Financials | XLF | +3.7% | +3.5% | WFC −14.3% drags; rising rate NIM tailwind |
+| Consumer Discretionary | XLY | +2.4% | — | |
+| Comm Services | XLC | −4.5% | −7.9% (Q4) | Least Favored |
+**S&P 500 YTD**: +8.0% price / +9.3% total return (target to beat in 2027)
+
+### Politician Signals (45-day window: Nov 16 – Dec 31, $25K+ threshold)
+- **Pelosi Nov 16 BUY $1M-5M**: **1635 Chestnut Street** — REAL ESTATE PROPERTY purchase (non-equity, N/A ticker). NOT actionable. Closes the open research item from Dec 30.
+- **McCaul**: Latest buy Aug 13 (INTU $1K-15K, disclosed Oct 16) — outside window (139+ days). NOT actionable.
+- **Khanna**: Latest qualifying buy UNP Nov 10 (disclosed Dec 11) — $1K-15K, below $25K minimum. NOT actionable. All other recent buys also sub-threshold.
+- **Gottheimer**: Latest filing Oct 8, 2026 (84 days ago) — outside window. NOT actionable.
+- **Tuberville / Mast**: No qualifying data found.
+- **→ NO actionable politician signals this session.**
+
+### Trade Ideas
+**None — Rule 16 blackout ACTIVE through Dec 31. Hard block, no exceptions.**
+
+No live price lookups for trade ideas (blackout makes them moot). WFC frac dust: no stop, no action, +0.15% unrealized.
+
+### Risk Factors
+1. **Oil surge +5.5% (Brent ~$89)**: Trump/Iran military strike report → risk-off; financials and tech pressure; XLE/energy names may gap up at open
+2. **FOMC minutes hawkish**: Jan 2027 hike ~85% priced; rising yields = headwind for growth/financials entering new year
+3. **VIX +20% five-day return**: Vol expanding into year-end; thin liquidity amplifies stops
+4. **Tech Q4 rotation**: XLK −14.2% Q4; semi export controls bill became law without Trump signature (Dec 29) — NVDA and semis under pressure
+5. **10Y yield at 5.07%+**: Structural headwind; highest year-end since 2001
+
+### Decision
+**HOLD — Rule 16 blackout ACTIVE through Dec 31. No new entries. Zero trades today.**
+- WFC frac dust: HOLD, no stop, +0.15% unrealized; Q4 earnings Jan 14 is next catalyst
+- Crypto DCA sleeve: UNTOUCHABLE (BTC $17,760 | ETH $10,235 | SOL $5,730 | LINK $5,581 | Total ~$39,306)
+- **Pelosi Nov 16 signal RESOLVED**: real estate purchase, not a stock — no follow-up needed
+- **For Jan 2, 2027** (first tradeable day):
+  - Energy (XLE +44.5% YTD) + Health Care (XLV +14% 3-month) = top two momentum sectors for entry candidates
+  - WFC add: evaluate at Jan 2 open if macro stabilizes; Q4 earnings Jan 14 is 8-session catalyst
+  - Confirm Khanna UNP Nov 10 as watchlist item (sub-threshold alone; need sector momentum overlap)
+  - Semi export controls impact: watch NVDA, AMD pre-open; potential oversell bounce or further pressure
+  - 7 fresh trade slots for the week of Jan 5
+
+---
