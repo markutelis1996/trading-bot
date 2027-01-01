@@ -17126,3 +17126,18 @@ Top sectors: Energy (XLE +44.5% YTD) + Health Care (XLV +14% 3-month).
 
 No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market closed — New Year's Day. No action taken.
 Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots for the week.
+
+---
+
+### Jan 01 - EOD Snapshot (Day 188, Friday)
+**Portfolio:** $85,622.22 | **Cash:** $47,542.78 (55.5%) | **Day P&L:** −$1,400.10 (−1.61%) | **Phase P&L:** −$14,377.78 (−14.38%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $78.06 | $0 (0%) | −$0.20 (−0.41%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $17,136 (−0.15%) | ETH $9,942 (+0.09%) | SOL $5,614 (+0.25%) | LINK $5,338 (0%) | Total ~$38,031
+
+**Notes:** New Year's Day — market closed. Day P&L −$1,400.10 (−1.61%) driven entirely by crypto DCA sleeve mark-to-market declining from Dec 31 highs (BTC/ETH/SOL slightly lower overnight). WFC fractional dust unchanged (market closed), unrealized −0.41%. Zero trades today; zero this week. Rule 16 blackout officially lifts — next tradeable date is Jan 2, 2027 with 3 fresh trade slots for the week. Top sectors: Energy (XLE) + Health Care (XLV); will screen for quality setups at Jan 2 pre-market.
+
+---
