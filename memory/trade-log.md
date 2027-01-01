@@ -17141,3 +17141,42 @@ Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots
 **Notes:** New Year's Day — market closed. Day P&L −$1,400.10 (−1.61%) driven entirely by crypto DCA sleeve mark-to-market declining from Dec 31 highs (BTC/ETH/SOL slightly lower overnight). WFC fractional dust unchanged (market closed), unrealized −0.41%. Zero trades today; zero this week. Rule 16 blackout officially lifts — next tradeable date is Jan 2, 2027 with 3 fresh trade slots for the week. Top sectors: Energy (XLE) + Health Care (XLV); will screen for quality setups at Jan 2 pre-market.
 
 ---
+
+## 2027-01-01 - Market-Open Session (New Year's Day — Market CLOSED)
+
+**Portfolio:** $85,078.95 equity | **Cash:** $47,542.78 (55.9%) | **Stocks:** ~$48 WFC dust | **Crypto DCA:** ~$37,488 (UNTOUCHABLE)
+
+### Step 0 — Reconciliation
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Live Data (Step 2)
+- Equity: $85,078.95 | Cash: $47,542.78 (55.9%) | Long MV: $37,536.17
+- Day trades used: 0/3
+- WFC AH quotes: Bid $74.32 / Ask $82.32 (unreliable — wide AH spread, market closed)
+- Crypto DCA: BTC $47,867 | ETH $1,575 | SOL $59.33 | LINK $7.51 | Total ~$37,474 — SKIP
+
+### Step 1b — Price Re-verification
+Market CLOSED — regular-session prices unavailable. AH spreads (WFC $74/$82) too wide to use.
+Will re-verify all planned tickers at Jan 2 open with `bash scripts/alpaca.sh quote` before any order.
+
+### Execution Status
+- Orders placed: **0** — NYSE/NASDAQ **CLOSED** (New Year's Day, Jan 1, 2027)
+- Rule 16 blackout: **LIFTED** (was through Dec 31, 2026)
+- Trades this week: 0
+
+### Open Positions
+| # | Ticker | Shares | Entry | Current | P&L% | Stop | Status |
+|---|--------|--------|-------|---------|------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $78.06 (Dec 31 close) | −0.41% | none (fractional dust) | HOLD |
+
+### Staged for Jan 2 Open (priority order)
+1. **WFC** — full-lot add (165 shares @ ~$78); earnings Jan 14 catalyst (8/8 beat rate, avg PT $96.96); Financials NIM tailwind; 15% × $85,079 = $12,762 notional. Stop = open_price × 0.90.
+2. **FCX** — copper tariff (+15% Jan 1); only if opens ≤ $56 (avoid overbought gap); 15% notional. Stop = open_price × 0.90.
+3. **XOM** — energy sector #1 YTD; lowest priority (sector momentum fading, no near catalyst).
+- Phase P&L: ~−$14,921 (−14.92%)
+- Next tradeable date: **Jan 2, 2027** — first day of week; 7 trade slots fresh
