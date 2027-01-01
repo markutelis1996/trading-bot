@@ -18916,3 +18916,143 @@ No live price lookups for trade ideas (blackout makes them moot). WFC frac dust:
   - 7 fresh trade slots for the week of Jan 5
 
 ---
+
+## 2027-01-01 - Pre-market Research
+
+### Reconciliation (Step 0)
+| Ticker | Log Qty | Broker Qty | Status |
+|--------|---------|------------|--------|
+| WFC | 0.619 frac | 0.618780301 | ✓ Match (fractional rounding) |
+| Crypto (BTC/ETH/SOL/LINK) | DCA sleeve | present | UNTOUCHABLE |
+
+CLEAN — no stop-outs overnight. No open orders.
+
+### Account Snapshot
+- Portfolio equity: $86,057.09
+- Cash: $47,542.78 (55.3%)
+- Long MV: $38,514.31 (crypto DCA ~$38,466 + WFC dust ~$48)
+- Buying power (Reg T): $95,133.86
+- Day trades used: 0/3
+- Phase P&L: ~−$13,943 (−13.94%)
+- Stock deployment: ~0.06% (WFC dust only) — target 75-85%
+- Rule 16 blackout: **LIFTED** (was through Dec 31). Jan 2 is first tradeable date.
+- Trades this week: 0
+
+### Market Context (Jan 1, 2027 — market CLOSED, New Year's Day)
+| Indicator | Level | Note |
+|-----------|-------|------|
+| Brent crude | ~$90.26/bbl (−0.07%) | Per TradingEconomics Jan 1; +48.6% YTD 2026 |
+| WTI crude | ~$80-82/bbl | Jan 2027 futures; steep backwardation (Dec 2027 ~$72) |
+| S&P 500 (E-Mini Mar 2027) | $7,315.50 (−76 AH) | Aries prediction mkt: Jan 4 ~$7,225 (91%); Dec 30 close ~$7,393 |
+| VIX spot | ~14.82-17.69 (various sources) | Jan futures VXF27 ~18.90-19.00; curve in contango |
+| 10Y Treasury | ~5.07-5.08% | Near highest year-end since 2001; structural headwind for growth |
+
+**Key Jan 2027 economic calendar:**
+| Date | Event | Note |
+|------|-------|------|
+| Jan 5 (Tue) | ISM Manufacturing, JOLTS | PMI est 55.1 |
+| Jan 7 (Thu) | ISM Services | est 55.3 |
+| Jan 8 (Fri) | Jobs report (Dec NFP) | Prior: −6K |
+| Jan 13 (Wed) | CPI Dec 2026 | High-impact |
+| Jan 14 (Thu) | PPI + WFC Q4 earnings (BMO) | NII $13B test |
+| Jan 18 (Mon) | MLK Day (market CLOSED) | |
+| Jan 26-27 (Tue-Wed) | FOMC meeting | Jan hike ~85% priced; +25bp to 4.00-4.25% expected |
+| Jan 28 (Thu) | GDP Q4 advance + PCE Dec | Both 8:30 AM ET |
+
+**Notable catalysts:**
+- **Trump copper tariff**: 15% on refined copper (cathodes, billets, alloys) effective Jan 1, 2027; doubles to 30% Jan 1, 2028. FCX surged +12.85% Dec 31 close ($50.03 → $56.46). COMEX copper +11%; LME +9%.
+- **Semi export controls**: Bill became law Dec 29 without Trump signature → NVDA/AMD headwind entering Jan.
+- **FOMC hawkish**: Dec minutes show median = 2 more 25bp hikes in 2027; 8 of 19 members see 3+. Jan hike ~85% priced. Rising yields (10Y ~5.07%) = structural headwind for growth/financials.
+- **S&P 500 targets**: Strategist median 8,150 (Reuters); avg 8,638 (Bloomberg) for 2027. WFC Investment Institute: 8,200-8,400.
+
+### AH Live Quotes (Dec 31, 21:00 ET — UNRELIABLE, wide AH spreads; market closed Jan 1)
+| Ticker | AH Bid | AH Ask | Reference | Notes |
+|--------|--------|--------|-----------|-------|
+| FCX | $53.21 | — | Close ~$56.46 Dec 31 | −5.7% AH giveback; no ask in AH |
+| WFC | $74.32 | $82.32 | Close ~$78.06 | Extremely wide; use $78 range |
+| XOM | $155.13 | $172.77 | Dec close est | Wide; prior Oct high ~$177 |
+
+**Use Jan 2 open prices before any entry decision.**
+
+### Politician Signals (45-day window: Nov 17 – Jan 1, $25K+ threshold)
+- **Pelosi**: LEFT CONGRESS Jan 3, 2027. Last stock buys: INTC + BE Jul 24-28 2026 (trade dates 157+ days ago — outside window). **REMOVE from whitelist — no longer subject to STOCK Act.**
+- **McCaul**: Last buy INTU Aug 13, 2026 (disclosed Oct 16). Trade date 141 days ago — outside window.
+- **Khanna**: Last qualifying buys — UNP Nov 10 ($1K-15K, below $25K minimum). FCX buys last Aug 10 (144 days). NOT actionable.
+- **Gottheimer**: Last filing Oct 8, 2026 (84 days ago) — outside window.
+- **Tuberville**: Nov 30 trades = SELLS only (AAPL $50-100K, GOOGL $15-50K, ORCL $1-15K). No buys.
+- **Mast**: No qualifying buys found.
+- **→ NO actionable politician signals this session.**
+
+**Whitelist note (quarterly update due):** Pelosi left Congress Jan 3 → remove. Per top-performer research: Dan Sullivan (R-AK) #2 overall (+185% copy return, +102.9% vs SPY, 35 purchases) — strong candidate for addition. Khanna's AI stock outperformance 112.1% vs S&P (2024-Apr 2026) confirms keep. Update TRADING-STRATEGY.md at Jan 2 session.
+
+### Sector Momentum (final 2026 YTD)
+| Sector | ETF | YTD | 3-Month | 2027 Setup |
+|--------|-----|-----|---------|------------|
+| Energy | XLE | +42-45% | −3.5% | Crowded; Brent $90 supports; tariff/Iran risk |
+| Health Care | XLV | +19-21% | +11.5% | Strongest 3-month; defensive quality play |
+| Consumer Staples | XLP | +19-21% | +11.5% | Defensive bid; rate-resilient |
+| Materials | XLB | +14.2% | ~0% | FCX tariff catalyst but sector fading |
+| Technology | XLK | +11.2% | −15% | Semi export controls headwind; AI rebound potential |
+| Financials | XLF | +4.2% | +3.5% | Bank earnings Jan 14 could re-rate; rising yields NIM tailwind |
+
+**Best momentum for new entries: Health Care (XLV) — strongest 3-month, defensive, quality earnings.**
+
+### Earnings Watch (Jan 2027)
+- **Jan 5**: RPM International (BMO, ±6.1%); Constellation Brands (AMC, ±5.5%) — not market-moving for us
+- **Jan 8**: WFC BMO (WFC Q4 earnings — our holding)
+  - Actually: **WFC Jan 14 BMO** — consensus EPS $1.85, rev $22.38B; NII $13B test; 8/8 recent beat rate
+- **Jan 14 BMO**: JPMorgan (JPM), TSM, WFC — bank sector re-rate day
+- **Jan 21**: GE Aerospace
+- **Jan 28**: Valero (VLO), Comcast, Intel (INTC) Q4
+
+### Trade Ideas (3 setups for Jan 2 open — prices NOT yet verified at regular-session open)
+**⚠️ All prices below are AH estimates. MUST re-verify with `bash scripts/alpaca.sh quote` at Jan 2 open before placing any order.**
+
+**1. FCX (Freeport-McMoRan) — WATCHLIST / EVALUATE AT OPEN**
+- Catalyst: Trump copper tariff (15% Jan 1 → 30% Jan 2028) — structural, durable policy advantage for largest US domestic copper refiner/smelter. Only 2 US copper smelters; FCX = dominant domestic producer.
+- Live AH bid: $53.21 (close $56.46 Dec 31; AH giveback −5.7%)
+- Entry (at open, need fresh quote): ~$53-56 range
+- Using AH bid $53.21: Stop = $53.21 × 0.90 = **$47.89**; Target = $53.21 × 1.20 = **$63.85** | R:R 2:1
+- Q4 earnings Jan 28 — next catalyst in 18 sessions
+- Sector: Materials (XLB) 3-month fading. Tariff policy catalyst overrides sector momentum.
+- No politician signal. Catalyst is executive policy, not intelligence-based.
+- Risk: Tariff already priced in Dec 31 (+12.85%); import inventory overhang (importers front-ran); 180-day Chile negotiation window; copper demand softer if rates stay elevated; FCX 5-year beta ~1.7 (high vol)
+- **Decision: WATCHLIST.** Verify open price Jan 2. Enter only if opens <$56 with clear support; skip if opens above Dec 31 close (overbought gap risk).
+
+**2. WFC (Wells Fargo) — FULL-LOT ADD (WATCHLIST)**
+- Catalyst: Q4 earnings Jan 14 (BMO) — 8/8 beat rate, consensus $1.85, analyst avg PT $96.96 (+24% upside), NII $13B guidance reaffirmed. Rising rates = NIM tailwind.
+- AH bid $74.32 (unreliable); last regular close ~$78.06
+- Entry: use Jan 2 open price; sizing 15% × $86,057 = $12,909 → $12,909 ÷ $78 = 165 shares (round DOWN = 165 integer shares)
+- Using $78.06: Stop = $78.06 × 0.90 = **$70.25**; Target = $78.06 × 1.20 = **$93.67** | R:R 2:1
+- Analyst average PT $96.96 — implies ~+24% upside vs $78
+- Sector: Financials (XLF) +3.5% 3-month, "More Favored" per Schwab
+- Current: 0.619 frac dust (no stop, −0.41% unrealized). Adding 165 integer shares gives a protected GTC position.
+- Risk: NII misses $13B test (missed Q1 and Q3 2026); Jan 27 FOMC hike could pressure financials; WFC −14.3% in 2026 vs sector; KBW bank index −21% from Aug peak
+- **Decision: WATCHLIST.** Strong earnings catalyst 9 sessions out. Monitor Jan 2 open for entry opportunity.
+
+**3. XOM (ExxonMobil) — WATCHLIST**
+- Catalyst: Energy #1 sector YTD; Brent $90+; geopolitical risk (Iran/Houthi); Q4 earnings Jan 30
+- AH bid $155.13 (unreliable); last regular close est ~$162-165 (AH spread too wide)
+- Using AH bid $155.13: Stop = $155.13 × 0.90 = **$139.62**; Target = $155.13 × 1.20 = **$186.16** | R:R 2:1
+- Sector: Energy (XLE) 3-month slightly fading (−3.5%) but still #1 YTD
+- No politician signal
+- Risk: Oil in backwardation (forward curve declining); OPEC+ delay; demand softer per IEA; XOM below Oct high (~$177)
+- **Decision: WATCHLIST.** Verify price at Jan 2 open. Lower priority than FCX/WFC due to sector momentum fade and no earnings catalyst soon.
+
+### Risk Factors
+1. **FOMC Jan 27**: Jan hike ~85% priced; hawkish text = headwind for financials and growth post-decision
+2. **10Y yield ~5.07%+**: Near 2001 high year-end; structural multiple compression risk
+3. **Semi export controls (law Dec 29)**: NVDA, AMD, SOXX headwind — avoid semis for now
+4. **FCX gap risk**: Copper tariff news already priced +12.85%; potential for sell-the-news on Jan 2
+5. **Thin Jan 2 liquidity**: First day back; holiday-thin; large moves possible in both directions
+6. **NFP Jan 8**: Prior print −6K; weak labor market + hawkish Fed = stagflationary risk
+7. **Crypto DCA sleeve**: BTC −0.15%, ETH +0.09%, SOL +0.25% overnight — minor; UNTOUCHABLE
+
+### Decision
+**HOLD — market closed today (New Year's Day).** No trades possible.
+- WFC frac dust 0.619 sh: HOLD, no stop (fractional), −0.41% unrealized; no action needed
+- Crypto DCA sleeve: UNTOUCHABLE (BTC $17,136 | ETH $9,942 | SOL $5,614 | LINK $5,338 | Total ~$38,031)
+- **3 setups staged for Jan 2 open:** FCX (copper tariff catalyst), WFC full-lot add (earnings Jan 14), XOM (energy sector)
+- **Priority order:** (1) WFC full lot add — clearest earnings catalyst in 9 sessions; (2) FCX — if opens ≤ $56 without overbought gap; (3) XOM — lowest priority
+- **Whitelist update:** remove Pelosi (left Congress), evaluate adding Dan Sullivan (R-AK) at Jan 2 session
+- Rule 16 blackout LIFTED. 7 fresh trade slots for week of Jan 5.
