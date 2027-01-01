@@ -17115,3 +17115,14 @@ No losers to cut. No stops to tighten (fractional dust, no GTC stop). Rule 16 bl
 No planned entries. No stops to place. No orders fired. No notification sent.
 Next tradeable date: Jan 2, 2027. Rule 16 lifts. 3 fresh trade slots for the week.
 Top sectors: Energy (XLE +44.5% YTD) + Health Care (XLV +14% 3-month).
+
+## 2027-01-01 - Midday Scan (New Year's Day — Market CLOSED)
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders. Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
+
+| # | Ticker | Shares | Entry | Last Close | P&L% | Action |
+|---|--------|--------|-------|------------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $78.48 | +0.13% | HOLD |
+
+No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market closed — New Year's Day. No action taken.
+Next tradeable date: Jan 2, 2027 — Rule 16 blackout lifts, 3 fresh trade slots for the week.
