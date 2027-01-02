@@ -17195,3 +17195,16 @@ No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market clo
 
 Next tradeable date: **Mon Jan 5, 2027** — Rule 16 blackout lifted; 3 fresh trade slots.
 Staged setups per Jan 1 pre-market: (1) WFC full-lot add, (2) FCX copper tariff, (3) XOM energy.
+
+### Jan 02 - EOD Snapshot (Day 189, Saturday)
+**Portfolio:** $84,276.36 | **Cash:** $47,542.78 (56.4%) | **Day P&L:** −$1,347.99 (−1.57%) | **Phase P&L:** −$15,723.64 (−15.72%)
+
+| Ticker | Shares | Entry | Close | Day Chg | Unrealized P&L | Stop |
+|--------|--------|-------|-------|---------|----------------|------|
+| WFC | 0.619 frac | $78.38 | $78.06 | $0 (closed) | −$0.20 (−0.41%) | none (fractional dust) |
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $16,456 (−0.00%) | ETH $9,629 (−0.12%) | SOL $5,425 (+0.33%) | LINK $5,174 (+0.58%) | Total ~$36,685
+
+**Notes:** Market closed (Saturday). Day P&L −$1,347.99 (−1.57%) driven by crypto DCA sleeve mark-to-market drift (ETH −0.12% day the primary drag). WFC fractional dust unchanged (market closed), unrealized −0.41%. Zero trades today; zero this week. Rule 16 blackout lifted. Next tradeable date: Mon Jan 5, 2027 — 3 fresh trade slots for the week. Staged setups: (1) WFC full-lot add ~165 shares @ ~$78 (earnings Jan 14 catalyst, 15% notional, stop = open×0.90), (2) FCX copper tariff play only if opens ≤$56, (3) XOM energy sector lowest priority.
+
+---
