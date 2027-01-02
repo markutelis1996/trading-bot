@@ -2290,6 +2290,82 @@ Crypto sleeve (all unrealized losses vs cost basis):
 
 ---
 
+## Week ending 2027-01-02
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $85,645.92 (Dec 26 EOD) |
+| Ending portfolio | $84,089.09 (Jan 2, live broker) |
+| Week return | −$1,556.83 (−1.82%) |
+| S&P 500 week | −2.22% (7,430.92→7,265.61, Dec 29–31) |
+| Bot vs S&P | +0.40% outperformance |
+| Trades | 0 new (W:0 / L:0 / open:1 WFC dust) |
+| Win rate | N/A (no closed trades) |
+| Best trade | WFC −0.41% unrealized (only open position, fractional dust) |
+| Worst trade | N/A |
+| Profit factor | N/A |
+| Phase P&L | −$15,910.91 (−15.91% from $100K start) |
+
+### Closed Trades
+| Ticker | Shares | Entry | Exit | P&L | Notes |
+|--------|--------|-------|------|-----|-------|
+| — | — | — | — | — | No trades closed this week |
+
+### Open Positions at Week End
+| Ticker | Shares | Entry | Close (Dec 31) | Unrealized | Stop | HWM |
+|--------|--------|-------|----------------|------------|------|-----|
+| WFC | 0.619 frac | $78.38 | $78.06 | −$0.20 (−0.41%) | none (fractional dust) | — |
+
+Stock deployed: $48 / $84,089 = 0.06% | Cash $47,543 (56.5%) | Crypto DCA sleeve ~$36,498 (43.4%) — UNTOUCHABLE
+
+Crypto sleeve (all unrealized losses vs cost basis):
+- BTC: $16,363 MV vs $25,293 cost (−35.3%); crypto price decline accelerated Dec 29–Jan 2
+- ETH: $9,571 MV vs $13,835 cost (−30.8%)
+- SOL: $5,402 MV vs $8,601 cost (−37.2%)
+- LINK: $5,163 MV vs $7,730 cost (−33.2%)
+
+### What Worked
+- Rule 16 blackout correctly observed through Dec 31; prevented any entries into a −2.22% S&P week
+- Cash-heavy posture (56% cash) acted as natural buffer — portfolio fell only −1.82% vs S&P −2.22%
+- Dec 31 crypto mark-to-market recovery (+$2,250 in one session) partially offset week's losses
+- No violations: no options, no stop moved down, crypto UNTOUCHED, WFC dust carried cleanly to Jan
+- WFC fractional dust at −0.41% — well above mandatory −7% cut floor ($72.89); Jan 14 earnings catalyst intact
+
+### What Didn't Work
+- Phase P&L deepened to −$15,911 (−15.91%) from −$14,354 (−14.35%) — sixth consecutive week of deterioration
+- Sixth consecutive week of zero new stock entries; no alpha generation; bot strategy produces no edge without active stock positions
+- Stock deployment 0.06% vs 75-85% target — an entire quarter of near-zero deployment
+- Crypto DCA mark-to-market dominance: all portfolio P&L driven by crypto; this is not the strategy's design
+- Only 3 real trading days in the week (Dec 29-31); limited meaningful activity possible
+- Alpaca proxy DELETE method still unresolved entering Jan 5 entry window (P0 blocker for automated stop management)
+
+### Key Lessons
+- **Rule 16 correct outcome confirmed**: Q4 blackout + year-end restriction blocked deployment into a −2.22% week; the rule has paid off multiple times now; do not second-guess it
+- **"Outperformance" is hollow when defensive**: −1.82% vs −2.22% gap comes from cash weighting, not stock-picking skill; this metric only matters when the bot is actively deployed
+- **Six-week dormancy accountability**: Strategy requires 75-85% stock deployment to generate meaningful data; current 0.06% deployment means the "learning phase" has produced almost no trading samples in Q4 2026; Jan 5 entry execution is not optional
+- **Pelosi whitelist removal**: She left Congress Jan 3, 2027 (confirmed in two separate research sessions Dec 31 and Jan 1); no longer subject to STOCK Act; removed from whitelist — see TRADING-STRATEGY.md update below
+- **Jan 5 is a critical inflection point**: Rule 16 lifted, 3 fresh trade slots, established setups (WFC + FCX + possibly AMD McCaul signal); failure to execute week of Jan 5 would make the learning phase data statistically meaningless
+
+### Adjustments for Next Week (Jan 5–9, 2027)
+- **Jan 5 (Monday) priority entries**: (1) WFC full-lot add ~165 shares ~$78 (earnings Jan 14 catalyst, 15% notional, stop = open×0.90); (2) FCX copper tariff only if opens ≤$56; (3) AMD if McCaul Dec 16 signal within 45-day window and VIX <20
+- **Hard gate**: VIX <20 at Jan 5 open required before any entry; do NOT force entries if elevated
+- **Fix Alpaca proxy DELETE method before Jan 5 open**: P0; without this automated close/cancel is impossible; enter with full stop-management capability or don't enter
+- **Politician whitelist update applied**: Pelosi removed; evaluate Dan Sullivan (R-AK) addition when sufficient session data confirms pattern (do not add based on single research note)
+- **Jan 8 NFP / Jan 13 CPI**: Major macro events — if entering week of Jan 5, stops must be set before these prints
+- **Key calendar**: Jan 14 WFC earnings (BMO) — critical test of earnings catalyst thesis; Jan 26-27 FOMC (hike 85% priced)
+
+### Overall Grade: C−
+- +0.40% vs S&P outperformance ✓ (but hollow — cash/crypto defensive positioning, not alpha)
+- −1.82% absolute return ✗
+- Phase P&L −15.91%, worsening for 6th consecutive week ✗
+- 0 trades for 6th consecutive week; no alpha generated ✗ (forced by Rule 16, but now rule lifts)
+- Rule 16 correctly applied; no violations ✓
+- Crypto sleeve mark-to-market −$2,087 week drove most of portfolio decline ↔
+- Strategy update: Pelosi removed from politician whitelist ✓
+
+---
+
 ## Week ending 2026-12-26
 
 ### Stats
