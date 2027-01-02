@@ -17180,3 +17180,18 @@ Will re-verify all planned tickers at Jan 2 open with `bash scripts/alpaca.sh qu
 3. **XOM** — energy sector #1 YTD; lowest priority (sector momentum fading, no near catalyst).
 - Phase P&L: ~−$14,921 (−14.92%)
 - Next tradeable date: **Jan 2, 2027** — first day of week; 7 trade slots fresh
+
+## 2027-01-02 - Midday Scan (Saturday — Market CLOSED)
+
+**Reconciliation:** WFC 0.619 frac ✓ (broker 0.618780301). No stop-outs. No open orders. Crypto DCA sleeve (BTC/ETH/SOL/LINK) present — UNTOUCHABLE.
+
+| # | Ticker | Shares | Entry | Last Close | P&L% | Action |
+|---|--------|--------|-------|------------|------|--------|
+| 1 | WFC | 0.619 frac | $78.38 | $78.06 | −0.41% | HOLD |
+
+No losers to cut. No stops to tighten (fractional dust, no GTC stop). Market closed — Saturday. No action taken.
+
+**Crypto DCA sleeve (UNTOUCHABLE — read only):** BTC $46,803 (−5.0%) | ETH $1,533 (−3.7%) | SOL $57.52 (−4.0%) | LINK $7.12 (−3.6%)
+
+Next tradeable date: **Mon Jan 5, 2027** — Rule 16 blackout lifted; 3 fresh trade slots.
+Staged setups per Jan 1 pre-market: (1) WFC full-lot add, (2) FCX copper tariff, (3) XOM energy.
